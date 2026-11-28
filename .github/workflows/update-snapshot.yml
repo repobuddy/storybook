@@ -3,18 +3,18 @@ on:
   workflow_dispatch:
     inputs:
       build-command:
-        description: "Command to run to build the project"
+        description: 'Command to run to build the project'
         required: true
-        default: "pnpm build"
+        default: 'pnpm build'
       update-snapshot-command:
-        description: "Command to run to update the snapshot"
+        description: 'Command to run to update the snapshot'
         required: true
-        default: "pnpm test -- -u"
+        default: 'pnpm test -- -u'
 jobs:
   update-snapshot:
     runs-on: ubuntu-latest
     env:
-      PLAYWRIGHT_PATH: "~/.cache/ms-playwright"
+      PLAYWRIGHT_PATH: '~/.cache/ms-playwright'
     permissions:
       # Give the default GITHUB_TOKEN write permission to commit and push the
       # added or changed files to the repository.
@@ -61,11 +61,11 @@ jobs:
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
         with:
-          commit-message: "test: update snapshot"
+          commit-message: 'test: update snapshot'
           token: ${{ secrets.CI_GITHUB_TOKEN }}
-          title: "test: update snapshot"
-          body: "This PR updates the snapshot"
+          title: 'test: update snapshot'
+          body: 'This PR updates the snapshot'
           branch: vis-bot/update-snapshot/${{ github.head_ref || github.ref_name }}
           base: ${{ github.base_ref }}
-          labels: "snapshot"
+          labels: 'snapshot'
           draft: false
