@@ -626,7 +626,7 @@
 <main>
   <div class="wrap">
     <div class="note info" style="margin-bottom: 16px;">
-            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.1s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
+            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.2s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
             <pre><code>typescript: {
   reactDocgen: 'react-docgen-typescript',
 }</code></pre>
@@ -8104,11 +8104,16 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const Basic = () =&gt; &lt;SourceCode code={dedent`
+              <pre><code>const Basic = () =&gt; (
+  &lt;SourceCode
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8118,7 +8123,12 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const Json = () =&gt; &lt;SourceCode code={JSON.stringify({ name: &#39;repobuddy&#39;, tags: [&#39;storybook&#39;] }, null, 2)} language=&quot;json&quot; /&gt;;</code></pre>
+              <pre><code>const Json = () =&gt; (
+  &lt;SourceCode
+    code={JSON.stringify({ name: &#39;repobuddy&#39;, tags: [&#39;storybook&#39;] }, null, 2)}
+    language=&quot;json&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8128,11 +8138,17 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const DarkTheme = () =&gt; &lt;SourceCode code={dedent`
+              <pre><code>const DarkTheme = () =&gt; (
+  &lt;SourceCode
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; theme={themes.dark} /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    theme={themes.dark}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8142,11 +8158,17 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const CustomTestId = () =&gt; &lt;SourceCode code={dedent`
+              <pre><code>const CustomTestId = () =&gt; (
+  &lt;SourceCode
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; data-testid=&quot;my-code&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    data-testid=&quot;my-code&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -8243,11 +8265,17 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const Basic = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const Basic = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; data-testid=&quot;card&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    data-testid=&quot;card&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8257,11 +8285,17 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const WithTitle = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const WithTitle = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; title=&quot;hello.ts&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    title=&quot;hello.ts&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8271,11 +8305,18 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const InfoAppearance = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const InfoAppearance = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; appearance=&quot;info&quot; title=&quot;Info card with code&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    appearance=&quot;info&quot;
+    title=&quot;Info card with code&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8285,11 +8326,17 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const CustomClassName = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const CustomClassName = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; className=&quot;rbsb:border-dashed rbsb:border-2&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    className=&quot;rbsb:border-dashed rbsb:border-2&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -8497,7 +8544,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const BasicUsage = () =&gt; &lt;StoryCard&gt;This is a basic story card with default info status.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const BasicUsage = () =&gt; (
+  &lt;StoryCard&gt;
+    This is a basic story card with default info status.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8507,7 +8558,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const WithTitle = () =&gt; &lt;StoryCard title=&quot;Card Title&quot;&gt;This card has a title displayed as a heading.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const WithTitle = () =&gt; (
+  &lt;StoryCard title=&quot;Card Title&quot;&gt;
+    This card has a title displayed as a heading.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8517,7 +8572,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const StatusError = () =&gt; &lt;StoryCard status=&quot;error&quot; title=&quot;Error Card&quot;&gt;This card displays an error status with red background styling.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const StatusError = () =&gt; (
+  &lt;StoryCard status=&quot;error&quot; title=&quot;Error Card&quot;&gt;
+    This card displays an error status with red background styling.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8527,7 +8586,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const StatusWarn = () =&gt; &lt;StoryCard status=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;This card displays a warning status with yellow background styling.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const StatusWarn = () =&gt; (
+  &lt;StoryCard status=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;
+    This card displays a warning status with yellow background styling.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8537,7 +8600,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const StatusInfo = () =&gt; &lt;StoryCard status=&quot;info&quot; title=&quot;Info Card&quot;&gt;This card displays an info status with blue background styling.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const StatusInfo = () =&gt; (
+  &lt;StoryCard status=&quot;info&quot; title=&quot;Info Card&quot;&gt;
+    This card displays an info status with blue background styling.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8547,7 +8614,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceError = () =&gt; &lt;StoryCard appearance=&quot;error&quot; title=&quot;Error Card&quot;&gt;Use appearance=&quot;error&quot; when the card conveys a failure or critical message.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceError = () =&gt; (
+  &lt;StoryCard appearance=&quot;error&quot; title=&quot;Error Card&quot;&gt;
+    Use appearance=&quot;error&quot; when the card conveys a failure or critical message.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8557,7 +8628,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceWarn = () =&gt; &lt;StoryCard appearance=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;Use appearance=&quot;warn&quot; when the card conveys a caution or deprecation.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceWarn = () =&gt; (
+  &lt;StoryCard appearance=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;
+    Use appearance=&quot;warn&quot; when the card conveys a caution or deprecation.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8567,7 +8642,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceInfo = () =&gt; &lt;StoryCard appearance=&quot;info&quot; title=&quot;Info Card&quot;&gt;Use appearance=&quot;info&quot; for neutral context or tips (default).&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceInfo = () =&gt; (
+  &lt;StoryCard appearance=&quot;info&quot; title=&quot;Info Card&quot;&gt;
+    Use appearance=&quot;info&quot; for neutral context or tips (default).
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8577,7 +8656,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceSource = () =&gt; &lt;StoryCard appearance=&quot;source&quot; title=&quot;Source Card&quot;&gt;Use appearance=&quot;source&quot; for code/source blocks that should blend in.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceSource = () =&gt; (
+  &lt;StoryCard appearance=&quot;source&quot; title=&quot;Source Card&quot;&gt;
+    Use appearance=&quot;source&quot; for code/source blocks that should blend in.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8587,7 +8670,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceOutput = () =&gt; &lt;StoryCard appearance=&quot;output&quot; title=&quot;Output Card&quot;&gt;Use appearance=&quot;output&quot; for results or success feedback.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceOutput = () =&gt; (
+  &lt;StoryCard appearance=&quot;output&quot; title=&quot;Output Card&quot;&gt;
+    Use appearance=&quot;output&quot; for results or success feedback.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8624,7 +8711,14 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const CustomClassName = () =&gt; &lt;StoryCard title=&quot;Custom Styled Card&quot; className=&quot;rbsb:border-2 rbsb:border-sky-500&quot;&gt;This card has custom border styling applied via className.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const CustomClassName = () =&gt; (
+  &lt;StoryCard
+    title=&quot;Custom Styled Card&quot;
+    className=&quot;rbsb:border-2 rbsb:border-sky-500&quot;
+  &gt;
+    This card has custom border styling applied via className.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -8655,7 +8749,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const DataTestId = () =&gt; &lt;StoryCard data-testid=&quot;story-card-example&quot; title=&quot;Card with data-testid&quot;&gt;This card has data-testid=&quot;story-card-example&quot; on the root section for testing.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const DataTestId = () =&gt; (
+  &lt;StoryCard data-testid=&quot;story-card-example&quot; title=&quot;Card with data-testid&quot;&gt;
+    This card has data-testid=&quot;story-card-example&quot; on the root section for testing.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -21473,11 +21571,16 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const Basic = () =&gt; &lt;SourceCode code={dedent`
+              <pre><code>const Basic = () =&gt; (
+  &lt;SourceCode
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21487,7 +21590,12 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const Json = () =&gt; &lt;SourceCode code={JSON.stringify({ name: &#39;repobuddy&#39;, tags: [&#39;storybook&#39;] }, null, 2)} language=&quot;json&quot; /&gt;;</code></pre>
+              <pre><code>const Json = () =&gt; (
+  &lt;SourceCode
+    code={JSON.stringify({ name: &#39;repobuddy&#39;, tags: [&#39;storybook&#39;] }, null, 2)}
+    language=&quot;json&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21497,11 +21605,17 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const DarkTheme = () =&gt; &lt;SourceCode code={dedent`
+              <pre><code>const DarkTheme = () =&gt; (
+  &lt;SourceCode
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; theme={themes.dark} /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    theme={themes.dark}
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21511,11 +21625,17 @@ import { themes } from 'storybook/theming';</code></pre>
               </div>
               
               
-              <pre><code>const CustomTestId = () =&gt; &lt;SourceCode code={dedent`
+              <pre><code>const CustomTestId = () =&gt; (
+  &lt;SourceCode
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; data-testid=&quot;my-code&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    data-testid=&quot;my-code&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -21612,11 +21732,17 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const Basic = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const Basic = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; data-testid=&quot;card&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    data-testid=&quot;card&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21626,11 +21752,17 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const WithTitle = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const WithTitle = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; title=&quot;hello.ts&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    title=&quot;hello.ts&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21640,11 +21772,18 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const InfoAppearance = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const InfoAppearance = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; appearance=&quot;info&quot; title=&quot;Info card with code&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    appearance=&quot;info&quot;
+    title=&quot;Info card with code&quot;
+  /&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21654,11 +21793,17 @@ import dedent from 'dedent';</code></pre>
               </div>
               
               
-              <pre><code>const CustomClassName = () =&gt; &lt;SourceCodeCard code={dedent`
+              <pre><code>const CustomClassName = () =&gt; (
+  &lt;SourceCodeCard
+    code={dedent`
 			export function hello(name: string) {
 				return \`Hello \${name}\`
 			}
-		`} language=&quot;ts&quot; className=&quot;rbsb:border-dashed rbsb:border-2&quot; /&gt;;</code></pre>
+		`}
+    language=&quot;ts&quot;
+    className=&quot;rbsb:border-dashed rbsb:border-2&quot;
+  /&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -21754,7 +21899,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const BasicUsage = () =&gt; &lt;StoryCard&gt;This is a basic story card with default info status.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const BasicUsage = () =&gt; (
+  &lt;StoryCard&gt;
+    This is a basic story card with default info status.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21764,7 +21913,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const WithTitle = () =&gt; &lt;StoryCard title=&quot;Card Title&quot;&gt;This card has a title displayed as a heading.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const WithTitle = () =&gt; (
+  &lt;StoryCard title=&quot;Card Title&quot;&gt;
+    This card has a title displayed as a heading.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21774,7 +21927,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const StatusError = () =&gt; &lt;StoryCard status=&quot;error&quot; title=&quot;Error Card&quot;&gt;This card displays an error status with red background styling.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const StatusError = () =&gt; (
+  &lt;StoryCard status=&quot;error&quot; title=&quot;Error Card&quot;&gt;
+    This card displays an error status with red background styling.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21784,7 +21941,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const StatusWarn = () =&gt; &lt;StoryCard status=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;This card displays a warning status with yellow background styling.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const StatusWarn = () =&gt; (
+  &lt;StoryCard status=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;
+    This card displays a warning status with yellow background styling.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21794,7 +21955,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const StatusInfo = () =&gt; &lt;StoryCard status=&quot;info&quot; title=&quot;Info Card&quot;&gt;This card displays an info status with blue background styling.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const StatusInfo = () =&gt; (
+  &lt;StoryCard status=&quot;info&quot; title=&quot;Info Card&quot;&gt;
+    This card displays an info status with blue background styling.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21804,7 +21969,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceError = () =&gt; &lt;StoryCard appearance=&quot;error&quot; title=&quot;Error Card&quot;&gt;Use appearance=&quot;error&quot; when the card conveys a failure or critical message.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceError = () =&gt; (
+  &lt;StoryCard appearance=&quot;error&quot; title=&quot;Error Card&quot;&gt;
+    Use appearance=&quot;error&quot; when the card conveys a failure or critical message.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21814,7 +21983,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceWarn = () =&gt; &lt;StoryCard appearance=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;Use appearance=&quot;warn&quot; when the card conveys a caution or deprecation.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceWarn = () =&gt; (
+  &lt;StoryCard appearance=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;
+    Use appearance=&quot;warn&quot; when the card conveys a caution or deprecation.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21824,7 +21997,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceInfo = () =&gt; &lt;StoryCard appearance=&quot;info&quot; title=&quot;Info Card&quot;&gt;Use appearance=&quot;info&quot; for neutral context or tips (default).&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceInfo = () =&gt; (
+  &lt;StoryCard appearance=&quot;info&quot; title=&quot;Info Card&quot;&gt;
+    Use appearance=&quot;info&quot; for neutral context or tips (default).
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21834,7 +22011,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceSource = () =&gt; &lt;StoryCard appearance=&quot;source&quot; title=&quot;Source Card&quot;&gt;Use appearance=&quot;source&quot; for code/source blocks that should blend in.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceSource = () =&gt; (
+  &lt;StoryCard appearance=&quot;source&quot; title=&quot;Source Card&quot;&gt;
+    Use appearance=&quot;source&quot; for code/source blocks that should blend in.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21844,7 +22025,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const AppearanceOutput = () =&gt; &lt;StoryCard appearance=&quot;output&quot; title=&quot;Output Card&quot;&gt;Use appearance=&quot;output&quot; for results or success feedback.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const AppearanceOutput = () =&gt; (
+  &lt;StoryCard appearance=&quot;output&quot; title=&quot;Output Card&quot;&gt;
+    Use appearance=&quot;output&quot; for results or success feedback.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21881,7 +22066,14 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const CustomClassName = () =&gt; &lt;StoryCard title=&quot;Custom Styled Card&quot; className=&quot;rbsb:border-2 rbsb:border-sky-500&quot;&gt;This card has custom border styling applied via className.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const CustomClassName = () =&gt; (
+  &lt;StoryCard
+    title=&quot;Custom Styled Card&quot;
+    className=&quot;rbsb:border-2 rbsb:border-sky-500&quot;
+  &gt;
+    This card has custom border styling applied via className.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
             <div class="note ok">
@@ -21912,7 +22104,11 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
               </div>
               
               
-              <pre><code>const DataTestId = () =&gt; &lt;StoryCard data-testid=&quot;story-card-example&quot; title=&quot;Card with data-testid&quot;&gt;This card has data-testid=&quot;story-card-example&quot; on the root section for testing.&lt;/StoryCard&gt;;</code></pre>
+              <pre><code>const DataTestId = () =&gt; (
+  &lt;StoryCard data-testid=&quot;story-card-example&quot; title=&quot;Card with data-testid&quot;&gt;
+    This card has data-testid=&quot;story-card-example&quot; on the root section for testing.
+  &lt;/StoryCard&gt;
+);</code></pre>
               
             </div>
         </div>

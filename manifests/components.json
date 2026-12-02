@@ -3,8 +3,8 @@
   "components": {
     "arg-types-fntoargtypes": {
       "id": "arg-types-fntoargtypes",
-      "name": "FnToArgTypes",
       "path": "./src/arg-types/fn-to-arg.types.stories.tsx",
+      "name": "FnToArgTypes",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -25,8 +25,8 @@
     },
     "components-showhtml": {
       "id": "components-showhtml",
-      "name": "ShowHtml",
       "path": "./src/components/show_html.stories.tsx",
+      "name": "ShowHtml",
       "jsDocTags": {},
       "error": {
         "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
@@ -58,8 +58,8 @@
     },
     "components-sourcecode": {
       "id": "components-sourcecode",
-      "name": "SourceCode",
       "path": "./src/components/source_code.stories.tsx",
+      "name": "SourceCode",
       "jsDocTags": {},
       "error": {
         "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
@@ -69,30 +69,30 @@
         {
           "id": "components-sourcecode--basic",
           "name": "Basic",
-          "snippet": "const Basic = () => <SourceCode code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" />;"
+          "snippet": "const Basic = () => (\n  <SourceCode\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n  />\n);"
         },
         {
           "id": "components-sourcecode--json",
           "name": "Json",
-          "snippet": "const Json = () => <SourceCode code={JSON.stringify({ name: 'repobuddy', tags: ['storybook'] }, null, 2)} language=\"json\" />;"
+          "snippet": "const Json = () => (\n  <SourceCode\n    code={JSON.stringify({ name: 'repobuddy', tags: ['storybook'] }, null, 2)}\n    language=\"json\"\n  />\n);"
         },
         {
           "id": "components-sourcecode--dark-theme",
           "name": "Dark Theme",
-          "snippet": "const DarkTheme = () => <SourceCode code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" theme={themes.dark} />;"
+          "snippet": "const DarkTheme = () => (\n  <SourceCode\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    theme={themes.dark}\n  />\n);"
         },
         {
           "id": "components-sourcecode--custom-test-id",
           "name": "Custom Test Id",
-          "snippet": "const CustomTestId = () => <SourceCode code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" data-testid=\"my-code\" />;"
+          "snippet": "const CustomTestId = () => (\n  <SourceCode\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    data-testid=\"my-code\"\n  />\n);"
         }
       ],
       "import": "import { SourceCode } from '#repobuddy/storybook';\nimport dedent from 'dedent';\nimport { themes } from 'storybook/theming';"
     },
     "components-sourcecodecard": {
       "id": "components-sourcecodecard",
-      "name": "SourceCodeCard",
       "path": "./src/components/source_code_card.stories.tsx",
+      "name": "SourceCodeCard",
       "jsDocTags": {},
       "error": {
         "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
@@ -102,30 +102,30 @@
         {
           "id": "components-sourcecodecard--basic",
           "name": "Basic",
-          "snippet": "const Basic = () => <SourceCodeCard code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" data-testid=\"card\" />;"
+          "snippet": "const Basic = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    data-testid=\"card\"\n  />\n);"
         },
         {
           "id": "components-sourcecodecard--with-title",
           "name": "With Title",
-          "snippet": "const WithTitle = () => <SourceCodeCard code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" title=\"hello.ts\" />;"
+          "snippet": "const WithTitle = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    title=\"hello.ts\"\n  />\n);"
         },
         {
           "id": "components-sourcecodecard--info-appearance",
           "name": "Info Appearance",
-          "snippet": "const InfoAppearance = () => <SourceCodeCard code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" appearance=\"info\" title=\"Info card with code\" />;"
+          "snippet": "const InfoAppearance = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    appearance=\"info\"\n    title=\"Info card with code\"\n  />\n);"
         },
         {
           "id": "components-sourcecodecard--custom-class-name",
           "name": "Custom Class Name",
-          "snippet": "const CustomClassName = () => <SourceCodeCard code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`} language=\"ts\" className=\"rbsb:border-dashed rbsb:border-2\" />;"
+          "snippet": "const CustomClassName = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    className=\"rbsb:border-dashed rbsb:border-2\"\n  />\n);"
         }
       ],
       "import": "import { SourceCodeCard } from '#repobuddy/storybook';\nimport dedent from 'dedent';"
     },
     "components-storycard": {
       "id": "components-storycard",
-      "name": "StoryCard",
       "path": "./src/components/story_card.stories.tsx",
+      "name": "StoryCard",
       "jsDocTags": {},
       "error": {
         "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
@@ -135,52 +135,52 @@
         {
           "id": "components-storycard--basic-usage",
           "name": "Basic Usage",
-          "snippet": "const BasicUsage = () => <StoryCard>This is a basic story card with default info status.</StoryCard>;"
+          "snippet": "const BasicUsage = () => (\n  <StoryCard>\n    This is a basic story card with default info status.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--with-title",
           "name": "title: provided",
-          "snippet": "const WithTitle = () => <StoryCard title=\"Card Title\">This card has a title displayed as a heading.</StoryCard>;"
+          "snippet": "const WithTitle = () => (\n  <StoryCard title=\"Card Title\">\n    This card has a title displayed as a heading.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--status-error",
           "name": "status: error",
-          "snippet": "const StatusError = () => <StoryCard status=\"error\" title=\"Error Card\">This card displays an error status with red background styling.</StoryCard>;"
+          "snippet": "const StatusError = () => (\n  <StoryCard status=\"error\" title=\"Error Card\">\n    This card displays an error status with red background styling.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--status-warn",
           "name": "status: warn",
-          "snippet": "const StatusWarn = () => <StoryCard status=\"warn\" title=\"Warning Card\">This card displays a warning status with yellow background styling.</StoryCard>;"
+          "snippet": "const StatusWarn = () => (\n  <StoryCard status=\"warn\" title=\"Warning Card\">\n    This card displays a warning status with yellow background styling.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--status-info",
           "name": "status: info",
-          "snippet": "const StatusInfo = () => <StoryCard status=\"info\" title=\"Info Card\">This card displays an info status with blue background styling.</StoryCard>;"
+          "snippet": "const StatusInfo = () => (\n  <StoryCard status=\"info\" title=\"Info Card\">\n    This card displays an info status with blue background styling.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--appearance-error",
           "name": "appearance: error",
-          "snippet": "const AppearanceError = () => <StoryCard appearance=\"error\" title=\"Error Card\">Use appearance=\"error\" when the card conveys a failure or critical message.</StoryCard>;"
+          "snippet": "const AppearanceError = () => (\n  <StoryCard appearance=\"error\" title=\"Error Card\">\n    Use appearance=\"error\" when the card conveys a failure or critical message.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--appearance-warn",
           "name": "appearance: warn",
-          "snippet": "const AppearanceWarn = () => <StoryCard appearance=\"warn\" title=\"Warning Card\">Use appearance=\"warn\" when the card conveys a caution or deprecation.</StoryCard>;"
+          "snippet": "const AppearanceWarn = () => (\n  <StoryCard appearance=\"warn\" title=\"Warning Card\">\n    Use appearance=\"warn\" when the card conveys a caution or deprecation.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--appearance-info",
           "name": "appearance: info",
-          "snippet": "const AppearanceInfo = () => <StoryCard appearance=\"info\" title=\"Info Card\">Use appearance=\"info\" for neutral context or tips (default).</StoryCard>;"
+          "snippet": "const AppearanceInfo = () => (\n  <StoryCard appearance=\"info\" title=\"Info Card\">\n    Use appearance=\"info\" for neutral context or tips (default).\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--appearance-source",
           "name": "appearance: source",
-          "snippet": "const AppearanceSource = () => <StoryCard appearance=\"source\" title=\"Source Card\">Use appearance=\"source\" for code/source blocks that should blend in.</StoryCard>;"
+          "snippet": "const AppearanceSource = () => (\n  <StoryCard appearance=\"source\" title=\"Source Card\">\n    Use appearance=\"source\" for code/source blocks that should blend in.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--appearance-output",
           "name": "appearance: output",
-          "snippet": "const AppearanceOutput = () => <StoryCard appearance=\"output\" title=\"Output Card\">Use appearance=\"output\" for results or success feedback.</StoryCard>;"
+          "snippet": "const AppearanceOutput = () => (\n  <StoryCard appearance=\"output\" title=\"Output Card\">\n    Use appearance=\"output\" for results or success feedback.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--with-complex-content",
@@ -190,7 +190,7 @@
         {
           "id": "components-storycard--custom-class-name",
           "name": "className: custom",
-          "snippet": "const CustomClassName = () => <StoryCard title=\"Custom Styled Card\" className=\"rbsb:border-2 rbsb:border-sky-500\">This card has custom border styling applied via className.</StoryCard>;"
+          "snippet": "const CustomClassName = () => (\n  <StoryCard\n    title=\"Custom Styled Card\"\n    className=\"rbsb:border-2 rbsb:border-sky-500\"\n  >\n    This card has custom border styling applied via className.\n  </StoryCard>\n);"
         },
         {
           "id": "components-storycard--custom-class-name-function",
@@ -200,15 +200,15 @@
         {
           "id": "components-storycard--data-test-id",
           "name": "data-testid",
-          "snippet": "const DataTestId = () => <StoryCard data-testid=\"story-card-example\" title=\"Card with data-testid\">This card has data-testid=\"story-card-example\" on the root section for testing.</StoryCard>;"
+          "snippet": "const DataTestId = () => (\n  <StoryCard data-testid=\"story-card-example\" title=\"Card with data-testid\">\n    This card has data-testid=\"story-card-example\" on the root section for testing.\n  </StoryCard>\n);"
         }
       ],
       "import": "import { StoryCard } from '#repobuddy/storybook';"
     },
     "decorators-showdocsource": {
       "id": "decorators-showdocsource",
-      "name": "showDocSource",
       "path": "./src/decorators/show_doc_source.stories.tsx",
+      "name": "showDocSource",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -294,8 +294,8 @@
     },
     "decorators-showsource": {
       "id": "decorators-showsource",
-      "name": "showSource",
       "path": "./src/decorators/show_source.stories.tsx",
+      "name": "showSource",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -421,8 +421,8 @@
     },
     "decorators-withstorycard": {
       "id": "decorators-withstorycard",
-      "name": "withStoryCard",
       "path": "./src/decorators/with_story_card.stories.tsx",
+      "name": "withStoryCard",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -518,8 +518,8 @@
     },
     "manager-brandtitle": {
       "id": "manager-brandtitle",
-      "name": "brandTitle",
       "path": "./src/manager/brand_title.stories.tsx",
+      "name": "brandTitle",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -552,8 +552,8 @@
     },
     "parameters-defineactionsparam": {
       "id": "parameters-defineactionsparam",
-      "name": "defineActionsParam",
       "path": "./src/parameters/define_actions_param.stories.tsx",
+      "name": "defineActionsParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -589,8 +589,8 @@
     },
     "parameters-definebackgroundsparam": {
       "id": "parameters-definebackgroundsparam",
-      "name": "defineBackgroundsParam",
       "path": "./src/parameters/define_backgrounds_param.stories.tsx",
+      "name": "defineBackgroundsParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -611,8 +611,8 @@
     },
     "parameters-definedocsparam": {
       "id": "parameters-definedocsparam",
-      "name": "defineDocsParam",
       "path": "./src/parameters/define_docs_param.stories.tsx",
+      "name": "defineDocsParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -640,8 +640,8 @@
     },
     "parameters-definelayoutparam": {
       "id": "parameters-definelayoutparam",
-      "name": "defineLayoutParam",
       "path": "./src/parameters/define_layout_param.stories.tsx",
+      "name": "defineLayoutParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -667,8 +667,8 @@
     },
     "parameters-defineparameters": {
       "id": "parameters-defineparameters",
-      "name": "defineParameters",
       "path": "./src/parameters/define_parameters.stories.tsx",
+      "name": "defineParameters",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -715,8 +715,8 @@
     },
     "parameters-definestorycard": {
       "id": "parameters-definestorycard",
-      "name": "defineStoryCard",
       "path": "./src/parameters/define_story_card_param.stories.tsx",
+      "name": "defineStoryCard",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -775,8 +775,8 @@
     },
     "parameters-definetestparam": {
       "id": "parameters-definetestparam",
-      "name": "defineTestParam",
       "path": "./src/parameters/define_test_param.stories.tsx",
+      "name": "defineTestParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -802,8 +802,8 @@
     },
     "parameters-defineviewportparam": {
       "id": "parameters-defineviewportparam",
-      "name": "defineViewportParam",
       "path": "./src/parameters/define_viewport_param.stories.tsx",
+      "name": "defineViewportParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -838,8 +838,8 @@
     },
     "parameters-storysort": {
       "id": "parameters-storysort",
-      "name": "storySort",
       "path": "./src/parameters/story_sort.stories.tsx",
+      "name": "storySort",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -875,8 +875,8 @@
     },
     "parameters-storysortparam": {
       "id": "parameters-storysortparam",
-      "name": "StorySortParam",
       "path": "./src/parameters/story_sort_param.stories.tsx",
+      "name": "StorySortParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -907,8 +907,8 @@
     },
     "storybook-addon-tag-badges-a11ybadge": {
       "id": "storybook-addon-tag-badges-a11ybadge",
-      "name": "a11yBadge",
       "path": "./src/storybook-addon-tag-badges/a11y_badge.stories.tsx",
+      "name": "a11yBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -924,8 +924,8 @@
     },
     "storybook-addon-tag-badges-alphabadge": {
       "id": "storybook-addon-tag-badges-alphabadge",
-      "name": "alphaBadge",
       "path": "./src/storybook-addon-tag-badges/alpha_badge.stories.tsx",
+      "name": "alphaBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -941,8 +941,8 @@
     },
     "storybook-addon-tag-badges-betabadge": {
       "id": "storybook-addon-tag-badges-betabadge",
-      "name": "betaBadge",
       "path": "./src/storybook-addon-tag-badges/beta_badge.stories.tsx",
+      "name": "betaBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -958,8 +958,8 @@
     },
     "storybook-addon-tag-badges-bugbadge": {
       "id": "storybook-addon-tag-badges-bugbadge",
-      "name": "bugBadge",
       "path": "./src/storybook-addon-tag-badges/bug_badge.stories.tsx",
+      "name": "bugBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -975,8 +975,8 @@
     },
     "storybook-addon-tag-badges-classbadge": {
       "id": "storybook-addon-tag-badges-classbadge",
-      "name": "classBadge",
       "path": "./src/storybook-addon-tag-badges/class_badge.stories.tsx",
+      "name": "classBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -997,8 +997,8 @@
     },
     "storybook-addon-tag-badges-codeonlybadge": {
       "id": "storybook-addon-tag-badges-codeonlybadge",
-      "name": "codeOnlyBadge",
       "path": "./src/storybook-addon-tag-badges/code_only_badge.stories.tsx",
+      "name": "codeOnlyBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1014,8 +1014,8 @@
     },
     "storybook-addon-tag-badges-dangerbadge": {
       "id": "storybook-addon-tag-badges-dangerbadge",
-      "name": "dangerBadge",
       "path": "./src/storybook-addon-tag-badges/danger_badge.stories.tsx",
+      "name": "dangerBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1031,8 +1031,8 @@
     },
     "storybook-addon-tag-badges-deprecatedbadge": {
       "id": "storybook-addon-tag-badges-deprecatedbadge",
-      "name": "deprecatedBadge",
       "path": "./src/storybook-addon-tag-badges/deprecated_badge.stories.tsx",
+      "name": "deprecatedBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1048,8 +1048,8 @@
     },
     "storybook-addon-tag-badges-editorbadge": {
       "id": "storybook-addon-tag-badges-editorbadge",
-      "name": "editorBadge",
       "path": "./src/storybook-addon-tag-badges/editor_badge.stories.tsx",
+      "name": "editorBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1065,8 +1065,8 @@
     },
     "storybook-addon-tag-badges-examplebadge": {
       "id": "storybook-addon-tag-badges-examplebadge",
-      "name": "exampleBadge",
       "path": "./src/storybook-addon-tag-badges/example_badge.stories.tsx",
+      "name": "exampleBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1082,8 +1082,8 @@
     },
     "storybook-addon-tag-badges-experimentbadge": {
       "id": "storybook-addon-tag-badges-experimentbadge",
-      "name": "experimentBadge",
       "path": "./src/storybook-addon-tag-badges/experiment_badge.stories.tsx",
+      "name": "experimentBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1099,8 +1099,8 @@
     },
     "storybook-addon-tag-badges-explorebadge": {
       "id": "storybook-addon-tag-badges-explorebadge",
-      "name": "exploreBadge",
       "path": "./src/storybook-addon-tag-badges/explore_badge.stories.tsx",
+      "name": "exploreBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1116,8 +1116,8 @@
     },
     "storybook-addon-tag-badges-functionbadge": {
       "id": "storybook-addon-tag-badges-functionbadge",
-      "name": "functionBadge",
       "path": "./src/storybook-addon-tag-badges/function_badge.stories.tsx",
+      "name": "functionBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1138,8 +1138,8 @@
     },
     "storybook-addon-tag-badges-integrationbadge": {
       "id": "storybook-addon-tag-badges-integrationbadge",
-      "name": "integrationBadge",
       "path": "./src/storybook-addon-tag-badges/integration_badge.stories.tsx",
+      "name": "integrationBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1155,8 +1155,8 @@
     },
     "storybook-addon-tag-badges-internalbadge": {
       "id": "storybook-addon-tag-badges-internalbadge",
-      "name": "internalBadge",
       "path": "./src/storybook-addon-tag-badges/internal_badge.stories.tsx",
+      "name": "internalBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1172,8 +1172,8 @@
     },
     "storybook-addon-tag-badges-keyboardbadge": {
       "id": "storybook-addon-tag-badges-keyboardbadge",
-      "name": "keyboardBadge",
       "path": "./src/storybook-addon-tag-badges/keyboard_badge.stories.tsx",
+      "name": "keyboardBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1189,8 +1189,8 @@
     },
     "storybook-addon-tag-badges-knownissuebadge": {
       "id": "storybook-addon-tag-badges-knownissuebadge",
-      "name": "knownIssueBadge",
       "path": "./src/storybook-addon-tag-badges/known_issue_badge.stories.tsx",
+      "name": "knownIssueBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1206,8 +1206,8 @@
     },
     "storybook-addon-tag-badges-newbadge": {
       "id": "storybook-addon-tag-badges-newbadge",
-      "name": "newBadge",
       "path": "./src/storybook-addon-tag-badges/new_badge.stories.tsx",
+      "name": "newBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1223,8 +1223,8 @@
     },
     "storybook-addon-tag-badges-outdatedbadge": {
       "id": "storybook-addon-tag-badges-outdatedbadge",
-      "name": "outdatedBadge",
       "path": "./src/storybook-addon-tag-badges/outdated_badge.stories.tsx",
+      "name": "outdatedBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1240,8 +1240,8 @@
     },
     "storybook-addon-tag-badges-perfbadge": {
       "id": "storybook-addon-tag-badges-perfbadge",
-      "name": "perfBadge",
       "path": "./src/storybook-addon-tag-badges/perf_badge.stories.tsx",
+      "name": "perfBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1257,8 +1257,8 @@
     },
     "storybook-addon-tag-badges-playgroundbadge": {
       "id": "storybook-addon-tag-badges-playgroundbadge",
-      "name": "playgroundBadge",
       "path": "./src/storybook-addon-tag-badges/playground_badge.stories.tsx",
+      "name": "playgroundBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1274,8 +1274,8 @@
     },
     "storybook-addon-tag-badges-propsbadge": {
       "id": "storybook-addon-tag-badges-propsbadge",
-      "name": "propsBadge",
       "path": "./src/storybook-addon-tag-badges/props_badge.stories.tsx",
+      "name": "propsBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1291,8 +1291,8 @@
     },
     "storybook-addon-tag-badges-rcbadge": {
       "id": "storybook-addon-tag-badges-rcbadge",
-      "name": "rcBadge",
       "path": "./src/storybook-addon-tag-badges/rc_badge.stories.tsx",
+      "name": "rcBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1308,8 +1308,8 @@
     },
     "storybook-addon-tag-badges-removebadge": {
       "id": "storybook-addon-tag-badges-removebadge",
-      "name": "removeBadge",
       "path": "./src/storybook-addon-tag-badges/remove_badge.stories.tsx",
+      "name": "removeBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1337,8 +1337,8 @@
     },
     "storybook-addon-tag-badges-snapshotbadge": {
       "id": "storybook-addon-tag-badges-snapshotbadge",
-      "name": "snapshotBadge",
       "path": "./src/storybook-addon-tag-badges/snapshot_badge.stories.tsx",
+      "name": "snapshotBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1354,8 +1354,8 @@
     },
     "storybook-addon-tag-badges-sourcebadge": {
       "id": "storybook-addon-tag-badges-sourcebadge",
-      "name": "sourceBadge",
       "path": "./src/storybook-addon-tag-badges/source_badge.stories.tsx",
+      "name": "sourceBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1376,8 +1376,8 @@
     },
     "storybook-addon-tag-badges-specbadge": {
       "id": "storybook-addon-tag-badges-specbadge",
-      "name": "specBadge",
       "path": "./src/storybook-addon-tag-badges/spec_badge.stories.tsx",
+      "name": "specBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1393,8 +1393,8 @@
     },
     "storybook-addon-tag-badges-todobadge": {
       "id": "storybook-addon-tag-badges-todobadge",
-      "name": "todoBadge",
       "path": "./src/storybook-addon-tag-badges/todo_badge.stories.tsx",
+      "name": "todoBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1410,8 +1410,8 @@
     },
     "storybook-addon-tag-badges-typebadge": {
       "id": "storybook-addon-tag-badges-typebadge",
-      "name": "typeBadge",
       "path": "./src/storybook-addon-tag-badges/type_badge.stories.tsx",
+      "name": "typeBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1432,8 +1432,8 @@
     },
     "storybook-addon-tag-badges-types-meta": {
       "id": "storybook-addon-tag-badges-types-meta",
-      "name": "Meta",
       "path": "./src/storybook-addon-tag-badges/types.meta.stories.tsx",
+      "name": "Meta",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1449,8 +1449,8 @@
     },
     "storybook-addon-tag-badges-types-storyobj": {
       "id": "storybook-addon-tag-badges-types-storyobj",
-      "name": "StoryObj",
       "path": "./src/storybook-addon-tag-badges/types.story_obj.stories.tsx",
+      "name": "StoryObj",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1466,8 +1466,8 @@
     },
     "storybook-addon-tag-badges-unitbadge": {
       "id": "storybook-addon-tag-badges-unitbadge",
-      "name": "unitBadge",
       "path": "./src/storybook-addon-tag-badges/unit_badge.stories.tsx",
+      "name": "unitBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1483,8 +1483,8 @@
     },
     "storybook-addon-tag-badges-usecasebadge": {
       "id": "storybook-addon-tag-badges-usecasebadge",
-      "name": "useCaseBadge",
       "path": "./src/storybook-addon-tag-badges/use_case_badge.stories.tsx",
+      "name": "useCaseBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1500,8 +1500,8 @@
     },
     "storybook-addon-tag-badges-varbadge": {
       "id": "storybook-addon-tag-badges-varbadge",
-      "name": "varBadge",
       "path": "./src/storybook-addon-tag-badges/var_badge.stories.tsx",
+      "name": "varBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1522,8 +1522,8 @@
     },
     "storybook-addon-tag-badges-versionbadge": {
       "id": "storybook-addon-tag-badges-versionbadge",
-      "name": "versionBadge",
       "path": "./src/storybook-addon-tag-badges/version_badge.stories.tsx",
+      "name": "versionBadge",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1539,8 +1539,8 @@
     },
     "storybook-dark-mode-definedarkmodeparam": {
       "id": "storybook-dark-mode-definedarkmodeparam",
-      "name": "defineDarkModeParam",
       "path": "./src/storybook-dark-mode/define_dark_mode.stories.tsx",
+      "name": "defineDarkModeParam",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1556,8 +1556,8 @@
     },
     "storybook-dark-mode-withdarkmode": {
       "id": "storybook-dark-mode-withdarkmode",
-      "name": "withDarkMode",
       "path": "./src/storybook-dark-mode/with_dark_mode.stories.tsx",
+      "name": "withDarkMode",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1593,8 +1593,8 @@
     },
     "testing-whenrunningintest": {
       "id": "testing-whenrunningintest",
-      "name": "whenRunningInTest",
       "path": "./src/testing/decorators/when_running_in_test.stories.tsx",
+      "name": "whenRunningInTest",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1620,8 +1620,8 @@
     },
     "types-extendstoryobj": {
       "id": "types-extendstoryobj",
-      "name": "ExtendStoryObj",
       "path": "./src/types/extends_story_obj.stories.tsx",
+      "name": "ExtendStoryObj",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1637,8 +1637,8 @@
     },
     "types-extendmeta": {
       "id": "types-extendmeta",
-      "name": "ExtendMeta",
       "path": "./src/types/extends_meta.stories.tsx",
+      "name": "ExtendMeta",
       "jsDocTags": {},
       "error": {
         "name": "No component found",
@@ -1655,6 +1655,6 @@
   },
   "meta": {
     "docgen": "react-docgen",
-    "durationMs": 102
+    "durationMs": 230
   }
 }
