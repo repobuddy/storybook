@@ -245,8 +245,8 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@storybook-community/storybook-dark-mode':
-        specifier: ^7.1.3
-        version: 7.1.4(@storybook/addon-docs@11.0.0-rc.1(@types/react@19.3.3)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))
+        specifier: ^8.0.0
+        version: 8.0.0(@storybook/addon-docs@11.0.0-rc.1(@types/react@19.3.3)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-a11y':
         specifier: 11.0.0-rc.1
         version: 11.0.0-rc.1(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))
@@ -309,8 +309,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.2(@vitest/browser-playwright@5.1.2)(typescript@7.0.2)(vitest@5.1.2)
       '@storybook-community/storybook-dark-mode':
-        specifier: ^7.1.3
-        version: 7.1.4(@storybook/addon-docs@11.0.0-rc.1(@types/react@19.3.3)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))
+        specifier: ^8.0.0
+        version: 8.0.0(@storybook/addon-docs@11.0.0-rc.1(@types/react@19.3.3)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-a11y':
         specifier: 11.0.0-rc.1
         version: 11.0.0-rc.1(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))
@@ -1661,12 +1661,12 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@storybook-community/storybook-dark-mode@7.1.4':
-    resolution: {integrity: sha512-SQSMNpsabl66emsBCN8Ihc3aEk2T23o1pol1MpXqx6n/x8w3dd9lFXP9vjkfgrSn2HySHeqMZLSsx7mV7Bjcsg==}
+  '@storybook-community/storybook-dark-mode@8.0.0':
+    resolution: {integrity: sha512-3cjKozFIus9mMHNtzH31JRr65X5mbpSmYlM2sg5Vhm1YsBSMZx/hFIkOgyXAOpB7vjIWcfMCaZLEk+P+rBzf/g==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
-      '@storybook/addon-docs': ^10.0.0
-      storybook: ^10.0.0
+      '@storybook/addon-docs': ^11.0.0-0
+      storybook: ^11.0.0-0
     peerDependenciesMeta:
       '@storybook/addon-docs':
         optional: true
@@ -4109,7 +4109,7 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@storybook-community/storybook-dark-mode@7.1.4(@storybook/addon-docs@11.0.0-rc.1(@types/react@19.3.3)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook-community/storybook-dark-mode@8.0.0(@storybook/addon-docs@11.0.0-rc.1(@types/react@19.3.3)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.0-rc.1(@types/react@19.3.3)(react@19.3.1))':
     dependencies:
       '@storybook/icons': 2.1.0(react@19.3.1)
       dequal: 2.0.3
