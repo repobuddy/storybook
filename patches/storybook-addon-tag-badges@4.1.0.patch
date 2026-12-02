@@ -1,0 +1,18 @@
+diff --git a/dist/manager-helpers.js b/dist/manager-helpers.js
+index d599c2383ae078dd76fab821758d6563af289984..5dd38fe77442f7689cc5a005fa5c5d09cb5cf613 100644
+--- a/dist/manager-helpers.js
++++ b/dist/manager-helpers.js
+@@ -11,7 +11,12 @@ import { InvalidBlockOfPropError } from 'storybook/internal/preview-errors';
+ import { NAVIGATE_URL, FORCE_REMOUNT, GLOBALS_UPDATED, STORY_ARGS_UPDATED, UPDATE_STORY_ARGS, RESET_STORY_ARGS } from 'storybook/internal/core-events';
+ import { anchorBlockIdFromId, SourceType, getServiceSubcomponentArgTypes, mergeServiceArgTypes } from 'storybook/internal/docs-tools';
+ import { filterArgTypes, getService } from 'storybook/preview-api';
+-import { getPrintHole, selectLiveSnippetForStory, seedQueryState, selectStoryDoc } from 'storybook/open-service';
++import { selectLiveSnippetForStory, seedQueryState, selectStoryDoc } from 'storybook/open-service';
++// storybook 11.0.0 no longer exports getPrintHole; inlined from 11.0.0-rc.1.
++function getPrintHole(parameters) {
++  let print = parameters?.docs?.source?.printHole;
++  return typeof print == "function" ? print : void 0;
++}
+ import { addons, Tag } from 'storybook/internal/preview-api';
+ 
+ var CustomBadge = (props) => {

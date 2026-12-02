@@ -49,8 +49,26 @@ minimumReleaseAgeExclude:
   - '@mocktomata/*'
   - '@repobuddy/*'
   - '@unional/*'
+  # min-release-age: exempt storybook@11.0.0 until 2026-12-02T16:00:00Z
+  - 'storybook@11.0.0'
+  # min-release-age: exempt @storybook/addon-a11y@11.0.0 until 2026-12-02T16:00:00Z
+  - '@storybook/addon-a11y@11.0.0'
+  # min-release-age: exempt @storybook/addon-docs@11.0.0 until 2026-12-02T16:00:00Z
+  - '@storybook/addon-docs@11.0.0'
+  # min-release-age: exempt @storybook/addon-vitest@11.0.0 until 2026-12-02T16:00:00Z
+  - '@storybook/addon-vitest@11.0.0'
+  # min-release-age: exempt @storybook/builder-vite@11.0.0 until 2026-12-02T16:00:00Z
+  - '@storybook/builder-vite@11.0.0'
+  # min-release-age: exempt @storybook/react-vite@11.0.0 until 2026-12-02T16:00:00Z
+  - '@storybook/react-vite@11.0.0'
+  # min-release-age: exempt @storybook/react@11.0.0 until 2026-12-02T16:00:00Z
+  - '@storybook/react@11.0.0'
 overrides:
   # GHSA: Rollup 4 arbitrary file write via path traversal, fixed in 4.59.0.
   # rollup is only here as @storybook/csf-plugin's optional `*` peer, so no
   # manifest declares it and `pnpm update` cannot move it.
   rollup: '^4.63.1'
+# storybook 11.0.0 removed getPrintHole from storybook/open-service, which
+# storybook-addon-tag-badges@4.1.0 imports. Drop once the addon ships a fix.
+patchedDependencies:
+  storybook-addon-tag-badges@4.1.0: patches/storybook-addon-tag-badges@4.1.0.patch
