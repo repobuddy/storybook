@@ -27,62 +27,10 @@
       "id": "components-showhtml",
       "name": "ShowHtml",
       "path": "./src/components/show_html.stories.tsx",
-      "jsDocTags": {
-        "param": [
-          "selector - CSS selector to find the subject element. Defaults to '[data-testid=\"subject\"]'",
-          "config - Configuration options passed to htmlfy's prettify function",
-          "props - Additional props (className, style) passed to the pre element"
-        ],
-        "returns": [
-          "A pre element containing the formatted HTML"
-        ]
-      },
-      "description": "A component that displays the HTML of a subject element.\nUses `htmlfy` internally to format and prettify the HTML output.",
-      "reactDocgen": {
-        "description": "A component that displays the HTML of a subject element.\nUses `htmlfy` internally to format and prettify the HTML output.\n\n@param selector - CSS selector to find the subject element. Defaults to '[data-testid=\"subject\"]'\n@param config - Configuration options passed to htmlfy's prettify function\n@param props - Additional props (className, style) passed to the pre element\n@returns A pre element containing the formatted HTML",
-        "methods": [],
-        "displayName": "ShowHtml",
-        "definedInFile": "/home/runner/work/storybook/storybook/libs/storybook/src/components/show_html.tsx",
-        "actualName": "ShowHtml",
-        "exportName": "ShowHtml",
-        "props": {
-          "selector": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "string | undefined",
-              "elements": [
-                {
-                  "name": "string"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "",
-            "defaultValue": {
-              "value": "'[data-testid=\"subject\"]'",
-              "computed": false
-            }
-          },
-          "config": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "UserConfig | undefined",
-              "elements": [
-                {
-                  "name": "UserConfig"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": ""
-          }
-        }
+      "jsDocTags": {},
+      "error": {
+        "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
+        "message": "Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.\n\nIf package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook's peer dependency. Add `typescript@^6` to the devDependencies in package.json.\n\nIf your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:\n\n  \"@typescript/native\": \"npm:typescript@^7.0.2\",\n  \"typescript\": \"npm:@typescript/typescript6@^6.0.2\"\n\n`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.\n\nThen install dependencies and restart Storybook.\n\nMore info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7\n"
       },
       "stories": [
         {
@@ -112,135 +60,10 @@
       "id": "components-sourcecode",
       "name": "SourceCode",
       "path": "./src/components/source_code.stories.tsx",
-      "jsDocTags": {
-        "param": [
-          "props.code - Source code to display",
-          "props.language - Language used for syntax highlighting",
-          "props.theme - Storybook theme to use",
-          "props.dark - Initial dark mode state"
-        ],
-        "returns": [
-          "The highlighted source code wrapped in a `ThemeProvider`"
-        ]
-      },
-      "description": "A component that displays source code with Storybook's syntax highlighter.\nIt follows the dark mode of `@storybook-community/storybook-dark-mode` when `theme` is not set.",
-      "reactDocgen": {
-        "description": "A component that displays source code with Storybook's syntax highlighter.\nIt follows the dark mode of `@storybook-community/storybook-dark-mode` when `theme` is not set.\n\n@param props.code - Source code to display\n@param props.language - Language used for syntax highlighting\n@param props.theme - Storybook theme to use\n@param props.dark - Initial dark mode state\n@returns The highlighted source code wrapped in a `ThemeProvider`",
-        "methods": [],
-        "displayName": "SourceCode",
-        "definedInFile": "/home/runner/work/storybook/storybook/libs/storybook/src/components/source_code.tsx",
-        "actualName": "SourceCode",
-        "exportName": "SourceCode",
-        "props": {
-          "code": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "string | undefined",
-              "elements": [
-                {
-                  "name": "string"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Source code to display."
-          },
-          "language": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "'json' | 'md' | 'html' | 'css' | 'js' | 'ts' | (string & {}) | undefined",
-              "elements": [
-                {
-                  "name": "literal",
-                  "value": "'json'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'md'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'html'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'css'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'js'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'ts'"
-                },
-                {
-                  "name": "unknown"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Language used for syntax highlighting."
-          },
-          "theme": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "ThemeVars | undefined",
-              "elements": [
-                {
-                  "name": "ThemeVars"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Storybook theme to use.\nWhen not set, the light or dark theme is picked based on the current dark mode."
-          },
-          "dark": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "boolean | undefined",
-              "elements": [
-                {
-                  "name": "boolean"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.\nUpdates from `@storybook-community/storybook-dark-mode` take over after the first render."
-          },
-          "data-testid": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "string | undefined",
-              "elements": [
-                {
-                  "name": "string"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Test identifier for the code block. Defaults to `'source-content'`.",
-            "defaultValue": {
-              "value": "'source-content'",
-              "computed": false
-            }
-          }
-        }
+      "jsDocTags": {},
+      "error": {
+        "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
+        "message": "Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.\n\nIf package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook's peer dependency. Add `typescript@^6` to the devDependencies in package.json.\n\nIf your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:\n\n  \"@typescript/native\": \"npm:typescript@^7.0.2\",\n  \"typescript\": \"npm:@typescript/typescript6@^6.0.2\"\n\n`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.\n\nThen install dependencies and restart Storybook.\n\nMore info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7\n"
       },
       "stories": [
         {
@@ -270,38 +93,10 @@
       "id": "components-sourcecodecard",
       "name": "SourceCodeCard",
       "path": "./src/components/source_code_card.stories.tsx",
-      "jsDocTags": {
-        "param": [
-          "props.code - Source code to display",
-          "props.language - Language used for syntax highlighting",
-          "props.theme - Storybook theme to use for the code",
-          "props.dark - Initial dark mode state",
-          "props.title - Optional title displayed in the card",
-          "props.appearance - Appearance of the card. Defaults to `'source'`",
-          "props.className - Class name to apply to the card",
-          "props['data-testid'] - Test identifier for the card"
-        ],
-        "returns": [
-          "A card containing the highlighted source code"
-        ]
-      },
-      "description": "A card that displays source code with Storybook's syntax highlighter.\nIt combines {@link StoryCard} with {@link SourceCode}, using the `'source'` appearance by default.",
-      "reactDocgen": {
-        "description": "A card that displays source code with Storybook's syntax highlighter.\nIt combines {@link StoryCard} with {@link SourceCode}, using the `'source'` appearance by default.\n\n@param props.code - Source code to display\n@param props.language - Language used for syntax highlighting\n@param props.theme - Storybook theme to use for the code\n@param props.dark - Initial dark mode state\n@param props.title - Optional title displayed in the card\n@param props.appearance - Appearance of the card. Defaults to `'source'`\n@param props.className - Class name to apply to the card\n@param props['data-testid'] - Test identifier for the card\n@returns A card containing the highlighted source code",
-        "methods": [],
-        "displayName": "SourceCodeCard",
-        "definedInFile": "/home/runner/work/storybook/storybook/libs/storybook/src/components/source_code_card.tsx",
-        "actualName": "SourceCodeCard",
-        "exportName": "SourceCodeCard",
-        "props": {
-          "appearance": {
-            "defaultValue": {
-              "value": "'source'",
-              "computed": false
-            },
-            "required": false
-          }
-        }
+      "jsDocTags": {},
+      "error": {
+        "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
+        "message": "Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.\n\nIf package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook's peer dependency. Add `typescript@^6` to the devDependencies in package.json.\n\nIf your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:\n\n  \"@typescript/native\": \"npm:typescript@^7.0.2\",\n  \"typescript\": \"npm:@typescript/typescript6@^6.0.2\"\n\n`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.\n\nThen install dependencies and restart Storybook.\n\nMore info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7\n"
       },
       "stories": [
         {
@@ -331,155 +126,10 @@
       "id": "components-storycard",
       "name": "StoryCard",
       "path": "./src/components/story_card.stories.tsx",
-      "jsDocTags": {
-        "param": [
-          "props - StoryCard component props"
-        ],
-        "returns": [
-          "A section element containing the card content"
-        ]
-      },
-      "description": "A card component that displays information with optional title and appearance styling.",
-      "reactDocgen": {
-        "description": "A card component that displays information with optional title and appearance styling.\n\n@param props - StoryCard component props\n@returns A section element containing the card content",
-        "methods": [],
-        "displayName": "StoryCard",
-        "definedInFile": "/home/runner/work/storybook/storybook/libs/storybook/src/components/story_card.tsx",
-        "actualName": "StoryCard",
-        "exportName": "StoryCard",
-        "props": {
-          "title": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "ReactNode | undefined",
-              "elements": [
-                {
-                  "name": "ReactNode"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Optional title displayed as a heading in the card.\nCan be any React node (string, JSX, etc.)."
-          },
-          "status": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "'error' | 'warn' | 'info' | undefined",
-              "elements": [
-                {
-                  "name": "literal",
-                  "value": "'error'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'warn'"
-                },
-                {
-                  "name": "literal",
-                  "value": "'info'"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "@deprecated Use `appearance` instead. When set, behaves like `appearance` for the same value."
-          },
-          "appearance": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "StoryCardAppearance | undefined",
-              "elements": [
-                {
-                  "name": "union",
-                  "raw": "'error' | 'warn' | 'info' | 'source' | 'output'",
-                  "elements": [
-                    {
-                      "name": "literal",
-                      "value": "'error'"
-                    },
-                    {
-                      "name": "literal",
-                      "value": "'warn'"
-                    },
-                    {
-                      "name": "literal",
-                      "value": "'info'"
-                    },
-                    {
-                      "name": "literal",
-                      "value": "'source'"
-                    },
-                    {
-                      "name": "literal",
-                      "value": "'output'"
-                    }
-                  ]
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Appearance of the card, affecting its background and border color.\n- `'error'`: Red\n- `'warn'`: Yellow\n- `'info'`: Blue (default when neither appearance nor status is set)\n- `'source'`: Transparent\n- `'output'`: Green"
-          },
-          "className": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "| ((state: Pick<StoryCardProps, 'status' | 'appearance'> & { defaultClassName: string }) => string)\n| string\n| undefined",
-              "elements": [
-                {
-                  "name": "unknown"
-                },
-                {
-                  "name": "string"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Additional CSS classes or a function to compute classes.\n\nIf a string is provided, it will be merged with the default classes.\nIf a function is provided, it receives the card state and default className,\nand should return the final className string."
-          },
-          "children": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "ReactNode | undefined",
-              "elements": [
-                {
-                  "name": "ReactNode"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Content to display in the card body.\nCan be any React node (string, JSX, etc.)."
-          },
-          "data-testid": {
-            "required": false,
-            "tsType": {
-              "name": "union",
-              "raw": "string | undefined",
-              "elements": [
-                {
-                  "name": "string"
-                },
-                {
-                  "name": "undefined"
-                }
-              ]
-            },
-            "description": "Test identifier for the card."
-          }
-        }
+      "jsDocTags": {},
+      "error": {
+        "name": "SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)",
+        "message": "Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.\n\nIf package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook's peer dependency. Add `typescript@^6` to the devDependencies in package.json.\n\nIf your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:\n\n  \"@typescript/native\": \"npm:typescript@^7.0.2\",\n  \"typescript\": \"npm:@typescript/typescript6@^6.0.2\"\n\n`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.\n\nThen install dependencies and restart Storybook.\n\nMore info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7\n"
       },
       "stories": [
         {
@@ -2005,6 +1655,6 @@
   },
   "meta": {
     "docgen": "react-docgen",
-    "durationMs": 402
+    "durationMs": 116
   }
 }
