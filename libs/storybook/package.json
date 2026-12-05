@@ -115,7 +115,7 @@
 		"storybook": "11.0.2",
 		"storybook-addon-code-editor": "^6.2.0",
 		"storybook-addon-tag-badges": "^4.0.1",
-		"storybook-addon-vis": "^4.3.2",
+		"storybook-addon-vis": "^5.0.0",
 		"tsdown": "^0.23.0",
 		"vite": "^8.0.13",
 		"vitest": "^5.0.2"

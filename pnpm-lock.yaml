@@ -366,8 +366,8 @@ importers:
         specifier: ^4.0.1
         version: 4.1.0(patch_hash=88e8b27d670244237f427a1ef674e37455fbf45b49f37cae831b64183e9ce43a)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))
       storybook-addon-vis:
-        specifier: ^4.3.2
-        version: 4.8.0(@storybook/addon-vitest@11.0.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2))(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)(vitest@5.1.2)
+        specifier: ^5.0.0
+        version: 5.0.0(@storybook/addon-vitest@11.0.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2))(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)(vitest@5.1.2)
       tsdown:
         specifier: ^0.23.0
         version: 0.23.8(oxc-resolver@11.24.2)(typescript@7.0.2)
@@ -2473,16 +2473,8 @@ packages:
   map-or-similar@1.5.0:
     resolution: {integrity: sha512-0aF7ZmVon1igznGI4VS30yugpduQW3y3GkcgGJOp7d8x8QrizhigUxjI/m2UojsXXto+jLAH3KSz+xOJTiORjg==}
 
-  memoize@11.0.0:
-    resolution: {integrity: sha512-cjsfZaC9b1clqPeIVMbb5dLHSXgdgGWGxdAU3oTUUkHiwWTKTBNnSmcqWJncNjYtBi3S8Rp0c5GIiyGztR8TRA==}
-    engines: {node: '>=22'}
-
   memoizerific@1.11.3:
     resolution: {integrity: sha512-/EuHYwAPdLtXwAwSZkh/Gutery6pD2KYd44oQLhAvQp/50mpyduZh8Q7PYHXTCJ+wuXxt7oij2LXyIJOOYFPog==}
-
-  mimic-function@5.0.1:
-    resolution: {integrity: sha512-VP79XUPxV2CigYP3jWwAUFSku2aKqBH7uTAapFWCBqutsbmDo96KY5o8uh6U+/YSIn5OxJnXp73beVkpqMIGhA==}
-    engines: {node: '>=18'}
 
   minimatch@11.0.10:
     resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
@@ -2598,8 +2590,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  pixelmatch@7.2.0:
-    resolution: {integrity: sha512-xhcb4yHu9sM/G7foGzoLtXYcC0zHEaOXXjRKhGup0fw78Nf2Tkiapv4EQyMzrbcmQPsllAI7DbFY2UT7PlI9Pg==}
+  pixelmatch@8.0.0:
+    resolution: {integrity: sha512-cIqOLfh5k52us715qf3B3+kTOxZv+WDv77HN7xokLScYQGYQHi4m/ynoDIPpvF2LvCyUJGyvzY64i0QCXtzu1g==}
     hasBin: true
 
   playwright-core@1.65.2:
@@ -2748,13 +2740,13 @@ packages:
     peerDependencies:
       storybook: ^11.0.0-beta.3
 
-  storybook-addon-vis@4.8.0:
-    resolution: {integrity: sha512-5E2MH3HRL5kXVnD71cIbHC7q0xBW1zssWB/S1orHZY8ncXFEeHyCwj7gFXM4Zo7kqQise5JkgUC5qZpUG3CIlw==}
+  storybook-addon-vis@5.0.0:
+    resolution: {integrity: sha512-fDpY7OQ8wMQEdqYTgiaCdlOsnwKAHht18NM1JNTa0rYKnCzdQu2EEAS40v0uUQpJoeeAojApXuhKbJREcuJ2lQ==}
     hasBin: true
     peerDependencies:
-      '@storybook/addon-vitest': ^10.1.10
+      '@storybook/addon-vitest': ^11.0.0
       '@vitest/browser': ^4
-      storybook: ^10.1.10
+      storybook: ^11.0.0
       vitest: ^4
 
   storybook@11.0.2:
@@ -2945,8 +2937,8 @@ packages:
       yaml:
         optional: true
 
-  vitest-plugin-vis@5.7.0:
-    resolution: {integrity: sha512-FpAvoVajcQhg8Oe3fLMaYZxZTDugWS003i/rpaXiMSZH7M/I2unPteCebBLnf+3nzGr4+5zGM9hrMPaIVbXpLA==}
+  vitest-plugin-vis@6.0.0:
+    resolution: {integrity: sha512-WzvJNL9KNENwT84JFE6+ZZZb89/xj8fgkpAYKGCbooGW7gWPJLFepjtcLAa9oM2uAzQXG+ChWi4AAW/tHgIFhQ==}
     hasBin: true
     peerDependencies:
       '@vitest/browser': ^4
@@ -4691,15 +4683,9 @@ snapshots:
 
   map-or-similar@1.5.0: {}
 
-  memoize@11.0.0:
-    dependencies:
-      mimic-function: 5.0.1
-
   memoizerific@1.11.3:
     dependencies:
       map-or-similar: 1.5.0
-
-  mimic-function@5.0.1: {}
 
   minimatch@11.0.10:
     dependencies:
@@ -4867,7 +4853,7 @@ snapshots:
 
   pidtree@1.0.0: {}
 
-  pixelmatch@7.2.0:
+  pixelmatch@8.0.0:
     dependencies:
       pngjs: 7.0.0
 
@@ -4995,7 +4981,7 @@ snapshots:
       memoizerific: 1.11.3
       storybook: 11.0.2(@types/react@19.3.3)(react@19.3.1)
 
-  storybook-addon-vis@4.8.0(@storybook/addon-vitest@11.0.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2))(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)(vitest@5.1.2):
+  storybook-addon-vis@5.0.0(@storybook/addon-vitest@11.0.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2))(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(typescript@7.0.2)(vitest@5.1.2):
     dependencies:
       '@just-web/react-image-compare': 0.1.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@storybook/addon-vitest': 11.0.2(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))(vitest@5.1.2)
@@ -5003,12 +4989,11 @@ snapshots:
       '@vitest/browser': 5.1.2(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       glob: 14.0.7
       is-ci: 4.1.0
-      memoize: 11.0.0
       pathe: 2.0.3
       storybook: 11.0.2(@types/react@19.3.3)(react@19.3.1)
       type-plus: 8.0.1(typescript@7.0.2)
       vitest: 5.1.2(@types/node@26.6.11)(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      vitest-plugin-vis: 5.7.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(typescript@7.0.2)(vitest@5.1.2)
+      vitest-plugin-vis: 6.0.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(typescript@7.0.2)(vitest@5.1.2)
     transitivePeerDependencies:
       - '@vitest/browser-playwright'
       - '@vitest/browser-webdriverio'
@@ -5176,7 +5161,7 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitest-plugin-vis@5.7.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(typescript@7.0.2)(vitest@5.1.2):
+  vitest-plugin-vis@6.0.0(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(typescript@7.0.2)(vitest@5.1.2):
     dependencies:
       '@vitest/browser': 5.1.2(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       dedent: 1.7.2
@@ -5184,7 +5169,7 @@ snapshots:
       is-ci: 4.1.0
       mkdirp: 3.0.1
       pathe: 2.0.3
-      pixelmatch: 7.2.0
+      pixelmatch: 8.0.0
       pngjs: 7.0.0
       rimraf: 6.1.4
       ssim.js: 3.5.0
