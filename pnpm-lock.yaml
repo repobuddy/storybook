@@ -360,8 +360,8 @@ importers:
         specifier: 11.0.2
         version: 11.0.2(@types/react@19.3.3)(react@19.3.1)
       storybook-addon-code-editor:
-        specifier: ^6.2.0
-        version: 6.2.0(@types/react@19.3.3)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))
+        specifier: ^7.0.0
+        version: 7.0.0(@types/react@19.3.3)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))
       storybook-addon-tag-badges:
         specifier: ^4.0.1
         version: 4.1.0(patch_hash=88e8b27d670244237f427a1ef674e37455fbf45b49f37cae831b64183e9ce43a)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1))
@@ -2732,12 +2732,12 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  storybook-addon-code-editor@6.2.0:
-    resolution: {integrity: sha512-dHbDqc+vfGig2amh/4XoAiGBxUr26wj1uVwpYv35RyjlDP/w+Maa5INHCkH9Y1sattHTBx6wfG5PGVuYOgg3RA==}
+  storybook-addon-code-editor@7.0.0:
+    resolution: {integrity: sha512-A0EjCO+HGjTPBYBu43j7ZGXC+qlNNgEpGgaux118ZtagYXMxqFgSdZz5fLVzt9IkoB3cNSq7XahW7YNVeqz4JQ==}
     peerDependencies:
       '@types/react': 17.x.x || 18.x.x || 19.x.x
       react: 17.x.x || 18.x.x || 19.x.x
-      storybook: 10.x.x
+      storybook: ^11.0.0-0
     peerDependenciesMeta:
       '@types/react':
         optional: true
@@ -4981,7 +4981,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  storybook-addon-code-editor@6.2.0(@types/react@19.3.3)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1)):
+  storybook-addon-code-editor@7.0.0(@types/react@19.3.3)(react@19.3.1)(storybook@11.0.2(@types/react@19.3.3)(react@19.3.1)):
     dependencies:
       '@babel/standalone': 7.29.8
       monaco-editor: 0.52.2

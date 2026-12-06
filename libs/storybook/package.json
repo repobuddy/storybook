@@ -113,7 +113,7 @@
 		"react-dom": "^19.2.0",
 		"rimraf": "^6.1.0",
 		"storybook": "11.0.2",
-		"storybook-addon-code-editor": "^6.2.0",
+		"storybook-addon-code-editor": "^7.0.0",
 		"storybook-addon-tag-badges": "^4.0.1",
 		"storybook-addon-vis": "^4.3.2",
 		"tsdown": "^0.23.0",
