@@ -1,0 +1,145 @@
+libs/storybook/src/storybook-addon-tag-badges/unit_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/types/extends_meta.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/src/decorators/with_story_card.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 3-4
+libs/storybook/src/storybook-addon-tag-badges/outdated_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/code_only_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/bug_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/integration_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/props_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/decorators/show_doc_source.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/components/source_code_card.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 3-4
+libs/storybook/src/parameters/define_viewport_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/src/parameters/define_backgrounds_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/src/storybook-addon-tag-badges/todo_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/source_badge.mdx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 14
+libs/storybook/src/storybook-addon-tag-badges/version_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/keyboard_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/testing/decorators/when_running_in_test.stories.tsx
+  s_f1c449ccd63d9c::t_2f848bcefed34d 5
+  s_f1c449ccd63d9c::t_e34c9b6bf88865 3
+libs/storybook/src/storybook-addon-tag-badges/snapshot_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/types.meta.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/arg-types/fn-to-arg.types.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/src/storybook-addon-tag-badges/remove_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/use_case_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/perf_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/spec_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/deprecated_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/class_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/new_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/parameters/define_docs_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/storybook-addon-tag-badges/function_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/known_issue_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/decorators/show_source.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 5-6
+libs/storybook/src/storybook-addon-tag-badges/editor_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/types.extend_story_obj.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/storybook-addon-tag-badges/playground_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/danger_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/types.story_obj.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/storybook-addon-tag-badges/explore_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/example_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/types/extends_story_obj.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/tsdown.config.ts
+  s_f1c449ccd63d9c::t_9d4b054e6c509e 36-38
+  s_f1c449ccd63d9c::t_a8c5962727da6e 34-35
+libs/storybook/src/storybook-addon-tag-badges/alpha_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/parameters/story_sort.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/src/parameters/story_sort_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+.changeset/preview-entry.md
+  s_f1c449ccd63d9c::t_2346fd259baedb 2
+  s_f1c449ccd63d9c::t_d1e7c1d62e643f 1,3-7
+libs/storybook/src/parameters/define_story_card_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/storybook-addon-tag-badges/a11y_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-dark-mode/define_dark_mode.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/preview/index.ts
+  s_f1c449ccd63d9c::t_0213eca0a058c9 1-7
+libs/storybook/src/storybook-addon-tag-badges/internal_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/source_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/var_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/rc_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/storybook-addon-tag-badges/type_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/parameters/define_parameters.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 6-7
+libs/storybook/src/components/story_card.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+libs/storybook/src/storybook-addon-tag-badges/experiment_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/components/source_code.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 4-5
+libs/storybook/src/components/show_html.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 1-2
+libs/storybook/package.json
+  s_f1c449ccd63d9c::t_9d4b054e6c509e 29,41-46
+  s_f1c449ccd63d9c::t_5720b2e861974c 47
+libs/storybook/src/parameters/define_actions_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 3-4
+libs/storybook/src/storybook-addon-tag-badges/beta_badge.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2
+libs/storybook/src/parameters/define_test_param.stories.tsx
+  s_f1c449ccd63d9c::t_0213eca0a058c9 2-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "23bf0a167678a6850426029fd97ce57b5e326c39",
+  "prompts": {},
+  "sessions": {
+    "s_f1c449ccd63d9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "397374b3-f44c-41f3-853b-5267341f047a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "unional <homawong@gmail.com>"
+    }
+  }
+}
