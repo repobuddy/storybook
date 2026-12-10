@@ -1,5 +1,6 @@
 import { themes } from 'storybook/theming'
-import { defineDocsParam, showDocSource, withStoryCard } from '#repobuddy/storybook'
+import { defineDocsParam } from '#repobuddy/storybook'
+import { showDocSource, withStoryCard } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 // Simple demo component for testing the decorator

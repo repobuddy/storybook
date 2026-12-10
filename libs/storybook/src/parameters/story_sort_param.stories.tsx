@@ -3,7 +3,8 @@
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from '@storybook/react-vite'
 import dedent from 'dedent'
-import { defineDocsParam, defineParameters, type StorySortParam, showSource } from '#repobuddy/storybook'
+import { defineDocsParam, defineParameters, type StorySortParam } from '#repobuddy/storybook'
+import { showSource } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({

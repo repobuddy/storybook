@@ -26,6 +26,7 @@
 	"imports": {
 		"#repobuddy/storybook": "./src/index.ts",
 		"#repobuddy/storybook/manager": "./src/manager/index.ts",
+		"#repobuddy/storybook/preview": "./src/preview/index.ts",
 		"#repobuddy/storybook/storybook-addon-tag-badges": "./src/storybook-addon-tag-badges/index.ts",
 		"#repobuddy/storybook/storybook-dark-mode": "./src/storybook-dark-mode/index.ts"
 	},
@@ -36,6 +37,13 @@
 				"./src/index.ts"
 			],
 			"default": "./esm/index.js"
+		},
+		"./preview": {
+			"types": [
+				"./esm/preview/index.d.ts",
+				"./src/preview/index.ts"
+			],
+			"default": "./esm/preview/index.js"
 		},
 		"./manager": {
 			"types": "./esm/manager/index.d.ts",

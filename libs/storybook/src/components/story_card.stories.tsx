@@ -1,5 +1,6 @@
 import { expect } from 'storybook/test'
-import { defineDocsParam, StoryCard, withStoryCard } from '#repobuddy/storybook'
+import { defineDocsParam } from '#repobuddy/storybook'
+import { StoryCard, withStoryCard } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({
