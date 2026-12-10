@@ -1,0 +1,25 @@
+libs/storybook/src/components/source_code.tsx
+  s_f1c449ccd63d9c::t_20325f10b63ffe 4-5
+libs/storybook/src/decorators/show_source.tsx
+  s_f1c449ccd63d9c::t_20325f10b63ffe 6
+libs/storybook/vitest.config.browser.ts
+  s_f1c449ccd63d9c::t_20325f10b63ffe 24
+.changeset/theming-emotion-node-import.md
+  s_f1c449ccd63d9c::t_5c200e560854d8 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "812da2bc8ebc987b92c5289ce2568aa21cb7dd2f",
+  "prompts": {},
+  "sessions": {
+    "s_f1c449ccd63d9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "397374b3-f44c-41f3-853b-5267341f047a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "unional <homawong@gmail.com>"
+    }
+  }
+}
