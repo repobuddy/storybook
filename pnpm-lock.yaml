@@ -217,7 +217,7 @@ importers:
         version: 9.1.7
       knip:
         specifier: ^6.0.0
-        version: 6.54.0(@clack/prompts@1.9.0)
+        version: 6.55.0(@clack/prompts@1.9.0)
       playwright:
         specifier: ^1.57.0
         version: 1.65.2
@@ -2157,6 +2157,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2369,8 +2370,8 @@ packages:
   jsonc-parser@3.3.1:
     resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
 
-  knip@6.54.0:
-    resolution: {integrity: sha512-RRTgdAqE2ejZCX/6MnYhL6Id/orW4ZFPawukRbO6NKcuTyxBWnw2t8JOX2PfIhf+N2cBOGlMmochxVLJl1GMlg==}
+  knip@6.55.0:
+    resolution: {integrity: sha512-in9W70/o85y4Ogy060DARmwvzVkvqfurrVX0yOyOFyMV2qlqVXIAt9GumiG5pIH1WfK5ZjUZllLNQ253N5HxXQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -4599,7 +4600,7 @@ snapshots:
 
   jsonc-parser@3.3.1: {}
 
-  knip@6.54.0(@clack/prompts@1.9.0):
+  knip@6.55.0(@clack/prompts@1.9.0):
     dependencies:
       formatly: 0.12.3(@clack/prompts@1.9.0)
       get-tsconfig: 4.14.6
