@@ -1,5 +1,17 @@
 # @repobuddy/storybook
 
+## 3.0.0
+
+### Major Changes
+
+- [#954](https://github.com/repobuddy/storybook/pull/954) [`23bf0a1`](https://github.com/repobuddy/storybook/commit/23bf0a167678a6850426029fd97ce57b5e326c39) Thanks [@unional](https://github.com/unional)! - Move the browser-only components and decorators (`ShowHtml`, `SourceCode`, `SourceCodeCard`, `StoryCard`, `showSource`, `showDocSource`, `withStoryCard`) from `@repobuddy/storybook` to the new `@repobuddy/storybook/preview` entry, following the Storybook addon layout (`preview` for browser code, `manager` for the manager UI). The root entry now contains only code that is safe to import in plain Node, such as parameters, types, and test helpers.
+  
+  Migration: change `import { showSource } from '@repobuddy/storybook'` to `import { showSource } from '@repobuddy/storybook/preview'`.
+
+### Patch Changes
+
+- [#954](https://github.com/repobuddy/storybook/pull/954) [`812da2b`](https://github.com/repobuddy/storybook/commit/812da2bc8ebc987b92c5289ce2568aa21cb7dd2f) Thanks [@unional](https://github.com/unional)! - Fix importing `@repobuddy/storybook` in plain Node under Storybook 11. `ThemeProvider` and `convert` are now imported from `storybook/theming/emotion`, because a plain Node import of `storybook/theming` resolves to the create entry, which lacks them.
+
 ## 2.35.0
 
 ### Minor Changes
