@@ -626,7 +626,7 @@
 <main>
   <div class="wrap">
     <div class="note info" style="margin-bottom: 16px;">
-            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.2s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
+            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.1s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
             <pre><code>typescript: {
   reactDocgen: 'react-docgen-typescript',
 }</code></pre>
@@ -682,7 +682,7 @@
 
 ./src/storybook-addon-tag-badges/a11y_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -794,7 +794,7 @@ export const A11yBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/alpha_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -906,7 +906,7 @@ export const AlphaBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/beta_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -1278,7 +1278,7 @@ export const WithSvgIcon = meta.story({
 
 ./src/storybook-addon-tag-badges/bug_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -1390,7 +1390,7 @@ export const BugBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/class_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -1517,7 +1517,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/code_only_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -1629,7 +1629,7 @@ export const CodeOnlyBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/danger_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -1743,7 +1743,8 @@ export const DangerousBadge = meta.story({
 ./src/parameters/define_actions_param.stories.tsx:
 import dedent from &#39;dedent&#39;
 import { fn } from &#39;storybook/test&#39;
-import { defineActionsParam, defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineActionsParam, defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -1953,7 +1954,8 @@ to automatically match event handler props.</div>
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineBackgroundsParam, defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineBackgroundsParam, defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -2096,7 +2098,8 @@ export const SetBackgroundOptions = meta.story({
 
 ./src/storybook-dark-mode/define_dark_mode.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import { defineDarkModeParam } from &#39;#repobuddy/storybook/storybook-dark-mode&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
@@ -2217,7 +2220,8 @@ export const TypicalTailwindCSSUsage = meta.story({
 
 ./src/parameters/define_docs_param.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -2515,7 +2519,8 @@ export const Centered = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { type ActionsParam, defineParameters, showSource } from &#39;#repobuddy/storybook&#39;
+import { type ActionsParam, defineParameters } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -2807,7 +2812,8 @@ export const ComposingParameters = meta.story({
 
 ./src/parameters/define_story_card_param.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineStoryCardParam, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineStoryCardParam } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -3187,7 +3193,8 @@ export const DecoratorPropsOverride = meta.story({
 
 ./src/parameters/define_test_param.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineTestParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineTestParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -3367,7 +3374,8 @@ export const MinimalConfig = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineViewportParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineViewportParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -3587,7 +3595,7 @@ export const SpecificViewport = meta.story({
 
 ./src/storybook-addon-tag-badges/deprecated_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -3699,7 +3707,7 @@ export const DeprecatedBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/editor_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -3811,7 +3819,7 @@ export const EditorBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/example_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -3923,7 +3931,7 @@ export const ExampleBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/experiment_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -4036,7 +4044,7 @@ export const ExperimentBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/explore_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -4153,7 +4161,8 @@ import dedent from &#39;dedent&#39;
 import type { Component } from &#39;react&#39;
 import { testType } from &#39;type-plus/testing&#39;
 import type { ExtendsMeta } from &#39;#repobuddy/storybook&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import type { Meta, TagNames } from &#39;#repobuddy/storybook/storybook-addon-tag-badges&#39;
 import preview from &#39;../../.storybook/preview&#39;
 import type { ExtractStringLiterals } from &#39;./_extract_string_literals.js&#39;
@@ -4292,7 +4301,8 @@ import dedent from &#39;dedent&#39;
 import type { Component } from &#39;react&#39;
 import { testType } from &#39;type-plus/testing&#39;
 import type { ExtendsStoryObj } from &#39;#repobuddy/storybook&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 import type { ExtractStringLiterals } from &#39;./_extract_string_literals.js&#39;
 
@@ -4432,7 +4442,8 @@ import { makeLiveEditStory } from &#39;storybook-addon-code-editor&#39;
 import { testType } from &#39;type-plus/testing&#39;
 import type { FnToArgTypes } from &#39;#repobuddy/storybook&#39;
 import * as repobuddyStorybook from &#39;#repobuddy/storybook&#39;
-import { defineDocsParam, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import type { Meta } from &#39;#repobuddy/storybook/storybook-addon-tag-badges&#39;
 import * as repobuddyStorybookTagBadges from &#39;#repobuddy/storybook/storybook-addon-tag-badges&#39;
 import preview from &#39;../../.storybook/preview&#39;
@@ -4637,7 +4648,7 @@ makeLiveEditStory(VariadicFunction.input, {
 
 ./src/storybook-addon-tag-badges/function_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -4764,7 +4775,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/integration_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -4877,7 +4888,7 @@ export const IntegrationTestBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/internal_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -4990,7 +5001,7 @@ export const InternalBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/keyboard_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5102,7 +5113,7 @@ export const KeyboardBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/known_issue_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5216,7 +5227,8 @@ export const KnownIssueBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/types.meta.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5330,7 +5342,7 @@ export const TypicalUsage = meta.story({
 
 ./src/storybook-addon-tag-badges/new_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5442,7 +5454,7 @@ export const NewBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/outdated_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5555,7 +5567,7 @@ export const OutdatedBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/perf_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5703,7 +5715,7 @@ export const PerfBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/playground_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5816,7 +5828,7 @@ export const PlaygroundBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/props_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -5928,7 +5940,7 @@ export const PropsBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/rc_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -6040,7 +6052,7 @@ export const RcBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/remove_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -6212,7 +6224,8 @@ export const RemoveInNext = meta.story({
 
 ./src/decorators/show_doc_source.stories.tsx:
 import { themes } from &#39;storybook/theming&#39;
-import { defineDocsParam, showDocSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showDocSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 // Simple demo component for testing the decorator
@@ -6808,7 +6821,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { ShowHtml } from '#repobuddy/storybook';</code></pre>
+                <pre><code>import { ShowHtml } from '#repobuddy/storybook/preview';</code></pre>
               </div>
           
           
@@ -6915,7 +6928,8 @@ import dedent from &#39;dedent&#39;
 import { expect } from &#39;storybook/test&#39;
 import { themes } from &#39;storybook/theming&#39;
 import { twJoin } from &#39;tailwind-merge&#39;
-import { defineDocsParam, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 // Simple demo component for testing the decorator
@@ -7820,7 +7834,7 @@ export const TwoWithStoryCardTwoShowSource = meta.story({
 
 ./src/storybook-addon-tag-badges/snapshot_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -7932,7 +7946,7 @@ export const SnapshotBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/source_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -8091,7 +8105,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { SourceCode } from '#repobuddy/storybook';
+                <pre><code>import { SourceCode } from '#repobuddy/storybook/preview';
 import dedent from 'dedent';
 import { themes } from 'storybook/theming';</code></pre>
               </div>
@@ -8253,7 +8267,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { SourceCodeCard } from '#repobuddy/storybook';
+                <pre><code>import { SourceCodeCard } from '#repobuddy/storybook/preview';
 import dedent from 'dedent';</code></pre>
               </div>
           
@@ -8390,7 +8404,7 @@ import dedent from 'dedent';</code></pre>
 
 ./src/storybook-addon-tag-badges/spec_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -8533,7 +8547,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { StoryCard } from '#repobuddy/storybook';</code></pre>
+                <pre><code>import { StoryCard } from '#repobuddy/storybook/preview';</code></pre>
               </div>
           
           
@@ -8807,7 +8821,8 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
 
 ./src/storybook-addon-tag-badges/types.story_obj.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -8924,7 +8939,8 @@ export const TypicalUsage = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineParameters, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineParameters } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const fullImpl = dedent`// storySort must be a self-contained inline function — Storybook 10+ performs
@@ -9259,7 +9275,8 @@ export const WildcardPositioning = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineParameters, type StorySortParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineParameters, type StorySortParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -9478,7 +9495,7 @@ export const CustomSortFunction = meta.story({
 
 ./src/storybook-addon-tag-badges/todo_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -9591,7 +9608,7 @@ export const TodoBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/type_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -9718,7 +9735,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/unit_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -9830,7 +9847,7 @@ export const UnitTestBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/use_case_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -9942,7 +9959,7 @@ export const UseCaseBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/var_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -10074,7 +10091,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/version_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -10188,8 +10205,9 @@ export const VersionBadge = meta.story({
 ./src/testing/decorators/when_running_in_test.stories.tsx:
 import { isRunningInTest } from &#39;@repobuddy/vitest&#39;
 import { expect } from &#39;storybook/test&#39;
-import { showSource, whenRunningInTest } from &#39;#repobuddy/storybook&#39;
+import { whenRunningInTest } from &#39;#repobuddy/storybook&#39;
 import preview from &#39;../../../.storybook/preview&#39;
+import { showSource } from &#39;../../preview/index.ts&#39;
 import { ctx } from &#39;./when_running_in_text.ctx.js&#39;
 
 const meta = preview.meta({
@@ -10688,7 +10706,8 @@ export const WithBodyTarget = meta.story({
 ./src/decorators/with_story_card.stories.tsx:
 import { expect } from &#39;storybook/test&#39;
 import { twMerge } from &#39;tailwind-merge&#39;
-import { defineDocsParam, isRunningInTest, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, isRunningInTest } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -11422,7 +11441,7 @@ export const ControlsRedrawnWhenArgsChange = meta.story({
 
 ./src/storybook-addon-tag-badges/a11y_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -11534,7 +11553,7 @@ export const A11yBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/alpha_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -11646,7 +11665,7 @@ export const AlphaBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/beta_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12018,7 +12037,7 @@ export const WithSvgIcon = meta.story({
 
 ./src/storybook-addon-tag-badges/bug_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12130,7 +12149,7 @@ export const BugBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/class_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12257,7 +12276,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/code_only_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12369,7 +12388,7 @@ export const CodeOnlyBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/danger_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12483,7 +12502,8 @@ export const DangerousBadge = meta.story({
 ./src/parameters/define_actions_param.stories.tsx:
 import dedent from &#39;dedent&#39;
 import { fn } from &#39;storybook/test&#39;
-import { defineActionsParam, defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineActionsParam, defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12693,7 +12713,8 @@ to automatically match event handler props.</div>
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineBackgroundsParam, defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineBackgroundsParam, defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -12836,7 +12857,8 @@ export const SetBackgroundOptions = meta.story({
 
 ./src/storybook-dark-mode/define_dark_mode.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import { defineDarkModeParam } from &#39;#repobuddy/storybook/storybook-dark-mode&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
@@ -12957,7 +12979,8 @@ export const TypicalTailwindCSSUsage = meta.story({
 
 ./src/parameters/define_docs_param.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -13255,7 +13278,8 @@ export const Centered = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { type ActionsParam, defineParameters, showSource } from &#39;#repobuddy/storybook&#39;
+import { type ActionsParam, defineParameters } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -13547,7 +13571,8 @@ export const ComposingParameters = meta.story({
 
 ./src/parameters/define_story_card_param.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineStoryCardParam, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineStoryCardParam } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -13927,7 +13952,8 @@ export const DecoratorPropsOverride = meta.story({
 
 ./src/parameters/define_test_param.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineTestParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineTestParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14107,7 +14133,8 @@ export const MinimalConfig = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineViewportParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineViewportParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14327,7 +14354,7 @@ export const SpecificViewport = meta.story({
 
 ./src/storybook-addon-tag-badges/deprecated_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14439,7 +14466,7 @@ export const DeprecatedBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/editor_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14551,7 +14578,7 @@ export const EditorBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/example_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14663,7 +14690,7 @@ export const ExampleBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/experiment_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14776,7 +14803,7 @@ export const ExperimentBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/explore_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -14893,7 +14920,8 @@ import dedent from &#39;dedent&#39;
 import type { Component } from &#39;react&#39;
 import { testType } from &#39;type-plus/testing&#39;
 import type { ExtendsMeta } from &#39;#repobuddy/storybook&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import type { Meta, TagNames } from &#39;#repobuddy/storybook/storybook-addon-tag-badges&#39;
 import preview from &#39;../../.storybook/preview&#39;
 import type { ExtractStringLiterals } from &#39;./_extract_string_literals.js&#39;
@@ -15032,7 +15060,8 @@ import dedent from &#39;dedent&#39;
 import type { Component } from &#39;react&#39;
 import { testType } from &#39;type-plus/testing&#39;
 import type { ExtendsStoryObj } from &#39;#repobuddy/storybook&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 import type { ExtractStringLiterals } from &#39;./_extract_string_literals.js&#39;
 
@@ -15172,7 +15201,8 @@ import { makeLiveEditStory } from &#39;storybook-addon-code-editor&#39;
 import { testType } from &#39;type-plus/testing&#39;
 import type { FnToArgTypes } from &#39;#repobuddy/storybook&#39;
 import * as repobuddyStorybook from &#39;#repobuddy/storybook&#39;
-import { defineDocsParam, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import type { Meta } from &#39;#repobuddy/storybook/storybook-addon-tag-badges&#39;
 import * as repobuddyStorybookTagBadges from &#39;#repobuddy/storybook/storybook-addon-tag-badges&#39;
 import preview from &#39;../../.storybook/preview&#39;
@@ -15377,7 +15407,7 @@ makeLiveEditStory(VariadicFunction.input, {
 
 ./src/storybook-addon-tag-badges/function_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -15504,7 +15534,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/integration_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -15617,7 +15647,7 @@ export const IntegrationTestBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/internal_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -15730,7 +15760,7 @@ export const InternalBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/keyboard_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -15842,7 +15872,7 @@ export const KeyboardBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/known_issue_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -15956,7 +15986,8 @@ export const KnownIssueBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/types.meta.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16070,7 +16101,7 @@ export const TypicalUsage = meta.story({
 
 ./src/storybook-addon-tag-badges/new_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16182,7 +16213,7 @@ export const NewBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/outdated_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16295,7 +16326,7 @@ export const OutdatedBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/perf_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16443,7 +16474,7 @@ export const PerfBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/playground_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16556,7 +16587,7 @@ export const PlaygroundBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/props_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16668,7 +16699,7 @@ export const PropsBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/rc_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16780,7 +16811,7 @@ export const RcBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/remove_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -16952,7 +16983,8 @@ export const RemoveInNext = meta.story({
 
 ./src/decorators/show_doc_source.stories.tsx:
 import { themes } from &#39;storybook/theming&#39;
-import { defineDocsParam, showDocSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showDocSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 // Simple demo component for testing the decorator
@@ -17520,7 +17552,8 @@ import dedent from &#39;dedent&#39;
 import { expect } from &#39;storybook/test&#39;
 import { themes } from &#39;storybook/theming&#39;
 import { twJoin } from &#39;tailwind-merge&#39;
-import { defineDocsParam, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 // Simple demo component for testing the decorator
@@ -18425,7 +18458,7 @@ export const TwoWithStoryCardTwoShowSource = meta.story({
 
 ./src/storybook-addon-tag-badges/snapshot_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -18537,7 +18570,7 @@ export const SnapshotBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/source_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -18665,7 +18698,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/spec_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -18777,7 +18810,8 @@ export const SpecBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/types.story_obj.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -18894,7 +18928,8 @@ export const TypicalUsage = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineParameters, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineParameters } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const fullImpl = dedent`// storySort must be a self-contained inline function — Storybook 10+ performs
@@ -19229,7 +19264,8 @@ export const WildcardPositioning = meta.story({
 // `parameters` object is widened with `as Parameters`.
 import type { Parameters } from &#39;@storybook/react-vite&#39;
 import dedent from &#39;dedent&#39;
-import { defineDocsParam, defineParameters, type StorySortParam, showSource } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, defineParameters, type StorySortParam } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -19448,7 +19484,7 @@ export const CustomSortFunction = meta.story({
 
 ./src/storybook-addon-tag-badges/todo_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -19561,7 +19597,7 @@ export const TodoBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/type_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -19688,7 +19724,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/unit_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -19800,7 +19836,7 @@ export const UnitTestBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/use_case_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -19912,7 +19948,7 @@ export const UseCaseBadge = meta.story({
 
 ./src/storybook-addon-tag-badges/var_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -20044,7 +20080,7 @@ export const DummyStory = meta.story({
 
 ./src/storybook-addon-tag-badges/version_badge.stories.tsx:
 import dedent from &#39;dedent&#39;
-import { showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -20158,8 +20194,9 @@ export const VersionBadge = meta.story({
 ./src/testing/decorators/when_running_in_test.stories.tsx:
 import { isRunningInTest } from &#39;@repobuddy/vitest&#39;
 import { expect } from &#39;storybook/test&#39;
-import { showSource, whenRunningInTest } from &#39;#repobuddy/storybook&#39;
+import { whenRunningInTest } from &#39;#repobuddy/storybook&#39;
 import preview from &#39;../../../.storybook/preview&#39;
+import { showSource } from &#39;../../preview/index.ts&#39;
 import { ctx } from &#39;./when_running_in_text.ctx.js&#39;
 
 const meta = preview.meta({
@@ -20658,7 +20695,8 @@ export const WithBodyTarget = meta.story({
 ./src/decorators/with_story_card.stories.tsx:
 import { expect } from &#39;storybook/test&#39;
 import { twMerge } from &#39;tailwind-merge&#39;
-import { defineDocsParam, isRunningInTest, showSource, withStoryCard } from &#39;#repobuddy/storybook&#39;
+import { defineDocsParam, isRunningInTest } from &#39;#repobuddy/storybook&#39;
+import { showSource, withStoryCard } from &#39;#repobuddy/storybook/preview&#39;
 import preview from &#39;../../.storybook/preview&#39;
 
 const meta = preview.meta({
@@ -21423,7 +21461,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { ShowHtml } from '#repobuddy/storybook';</code></pre>
+                <pre><code>import { ShowHtml } from '#repobuddy/storybook/preview';</code></pre>
               </div>
           
           
@@ -21558,7 +21596,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { SourceCode } from '#repobuddy/storybook';
+                <pre><code>import { SourceCode } from '#repobuddy/storybook/preview';
 import dedent from 'dedent';
 import { themes } from 'storybook/theming';</code></pre>
               </div>
@@ -21720,7 +21758,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { SourceCodeCard } from '#repobuddy/storybook';
+                <pre><code>import { SourceCodeCard } from '#repobuddy/storybook/preview';
 import dedent from 'dedent';</code></pre>
               </div>
           
@@ -21888,7 +21926,7 @@ More info: https://storybook.js.org/docs/configure/integration/typescript?ref=er
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { StoryCard } from '#repobuddy/storybook';</code></pre>
+                <pre><code>import { StoryCard } from '#repobuddy/storybook/preview';</code></pre>
               </div>
           
           
@@ -23300,7 +23338,7 @@ Use the **source** badge to indicate stories that show source code in the docs. 
 Add the `source` tag to your story and use the `showSource()` decorator so the story&#39;s source is visible in the docs.
 
 ```tsx
-import { showSource } from &#39;#repobuddy/storybook&#39;
+import { showSource } from &#39;#repobuddy/storybook/preview&#39;
 
 export const YourStory = {
 	tags: [&#39;source&#39;],

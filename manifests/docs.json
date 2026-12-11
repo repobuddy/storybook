@@ -196,7 +196,7 @@
       "name": "Overview",
       "path": "./src/storybook-addon-tag-badges/source_badge.mdx",
       "title": "storybook-addon-tag-badges/sourceBadge",
-      "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/sourceBadge\" />\n\n# Source badge\n\nUse the **source** badge to indicate stories that show source code in the docs. The badge displays `</>` with a \"Source Code\" tooltip.\n\n## Usage\n\nAdd the `source` tag to your story and use the `showSource()` decorator so the story's source is visible in the docs.\n\n```tsx\nimport { showSource } from '#repobuddy/storybook'\n\nexport const YourStory = {\n\ttags: ['source'],\n\tdecorators: [showSource()],\n\trender: () => <YourComponent />\n}\n```\n\nStories tagged with `source` will show the `</>` badge in the sidebar and docs.\n",
+      "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/sourceBadge\" />\n\n# Source badge\n\nUse the **source** badge to indicate stories that show source code in the docs. The badge displays `</>` with a \"Source Code\" tooltip.\n\n## Usage\n\nAdd the `source` tag to your story and use the `showSource()` decorator so the story's source is visible in the docs.\n\n```tsx\nimport { showSource } from '#repobuddy/storybook/preview'\n\nexport const YourStory = {\n\ttags: ['source'],\n\tdecorators: [showSource()],\n\trender: () => <YourComponent />\n}\n```\n\nStories tagged with `source` will show the `</>` badge in the sidebar and docs.\n",
       "summary": "# Source badge Use the **source** badge to indicate stories that show source code in the d..."
     },
     "storybook-addon-tag-badges-todobadge--overview": {
