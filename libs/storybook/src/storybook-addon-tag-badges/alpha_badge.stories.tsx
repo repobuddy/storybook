@@ -1,5 +1,5 @@
 import dedent from 'dedent'
-import { showSource, withStoryCard } from '#repobuddy/storybook'
+import { showSource, withStoryCard } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({

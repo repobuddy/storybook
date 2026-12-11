@@ -1,6 +1,7 @@
 import { expect } from 'storybook/test'
 import { twMerge } from 'tailwind-merge'
-import { defineDocsParam, isRunningInTest, showSource, withStoryCard } from '#repobuddy/storybook'
+import { defineDocsParam, isRunningInTest } from '#repobuddy/storybook'
+import { showSource, withStoryCard } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({
