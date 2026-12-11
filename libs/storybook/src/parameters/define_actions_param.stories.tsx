@@ -1,6 +1,7 @@
 import dedent from 'dedent'
 import { fn } from 'storybook/test'
-import { defineActionsParam, defineDocsParam, showSource } from '#repobuddy/storybook'
+import { defineActionsParam, defineDocsParam } from '#repobuddy/storybook'
+import { showSource } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({

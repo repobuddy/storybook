@@ -33,6 +33,11 @@ export default defineConfig([
 	},
 	{
 		...commonConfig,
+		entry: ['./src/preview/index.ts'],
+		outDir: './esm/preview'
+	},
+	{
+		...commonConfig,
 		entry: ['./src/manager/index.ts'],
 		outDir: './esm/manager'
 	},

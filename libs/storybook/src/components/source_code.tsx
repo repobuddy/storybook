@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { type SupportedLanguage, SyntaxHighlighter } from 'storybook/internal/components'
 import { addons } from 'storybook/preview-api'
-import { convert, ThemeProvider, type ThemeVars, themes } from 'storybook/theming'
+import type { ThemeVars } from 'storybook/theming'
+import { convert, ThemeProvider, themes } from 'storybook/theming/emotion'
 
 const channel = addons.getChannel()
 
