@@ -3,7 +3,7 @@ import { type ReactNode, useCallback, useEffect, useMemo, useState } from 'react
 import { SyntaxHighlighter } from 'storybook/internal/components'
 import type { Args, DecoratorFunction, Renderer } from 'storybook/internal/csf'
 import { addons } from 'storybook/preview-api'
-import { convert, ThemeProvider, themes } from 'storybook/theming'
+import { convert, ThemeProvider, themes } from 'storybook/theming/emotion'
 import { twJoin } from 'tailwind-merge'
 import { StoryCard, type StoryCardProps } from '../components/story_card'
 import { StoryCardScope } from '../contexts/_story_card_scope'
