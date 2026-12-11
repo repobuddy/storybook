@@ -1,5 +1,6 @@
 import dedent from 'dedent'
-import { defineDocsParam, defineTestParam, showSource } from '#repobuddy/storybook'
+import { defineDocsParam, defineTestParam } from '#repobuddy/storybook'
+import { showSource } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({

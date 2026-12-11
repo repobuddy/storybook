@@ -1,5 +1,6 @@
 import dedent from 'dedent'
-import { defineDocsParam, showSource } from '#repobuddy/storybook'
+import { defineDocsParam } from '#repobuddy/storybook'
+import { showSource } from '#repobuddy/storybook/preview'
 import { defineDarkModeParam } from '#repobuddy/storybook/storybook-dark-mode'
 import preview from '../../.storybook/preview'
 

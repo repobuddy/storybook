@@ -1,7 +1,8 @@
 import dedent from 'dedent'
 import { expect } from 'storybook/test'
 import { themes } from 'storybook/theming'
-import { defineDocsParam, SourceCode } from '#repobuddy/storybook'
+import { defineDocsParam } from '#repobuddy/storybook'
+import { SourceCode } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({

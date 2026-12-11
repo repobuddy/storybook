@@ -2,7 +2,8 @@ import dedent from 'dedent'
 import { expect } from 'storybook/test'
 import { themes } from 'storybook/theming'
 import { twJoin } from 'tailwind-merge'
-import { defineDocsParam, showSource, withStoryCard } from '#repobuddy/storybook'
+import { defineDocsParam } from '#repobuddy/storybook'
+import { showSource, withStoryCard } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 // Simple demo component for testing the decorator

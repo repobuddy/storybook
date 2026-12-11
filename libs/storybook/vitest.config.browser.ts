@@ -21,6 +21,7 @@ export default defineProject({
 			'storybook-addon-vis/vitest-setup',
 			'@storybook/addon-docs/blocks',
 			'storybook/theming',
+			'storybook/theming/emotion',
 			'react',
 			'@storybook-community/storybook-dark-mode',
 			'@just-web/css'

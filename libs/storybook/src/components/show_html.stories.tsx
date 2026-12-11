@@ -1,4 +1,5 @@
-import { defineDocsParam, ShowHtml, withStoryCard } from '#repobuddy/storybook'
+import { defineDocsParam } from '#repobuddy/storybook'
+import { ShowHtml, withStoryCard } from '#repobuddy/storybook/preview'
 import preview from '../../.storybook/preview'
 
 const meta = preview.meta({

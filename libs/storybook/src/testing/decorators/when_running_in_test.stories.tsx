@@ -1,7 +1,8 @@
 import { isRunningInTest } from '@repobuddy/vitest'
 import { expect } from 'storybook/test'
-import { showSource, whenRunningInTest } from '#repobuddy/storybook'
+import { whenRunningInTest } from '#repobuddy/storybook'
 import preview from '../../../.storybook/preview'
+import { showSource } from '../../preview/index.ts'
 import { ctx } from './when_running_in_text.ctx.js'
 
 const meta = preview.meta({
