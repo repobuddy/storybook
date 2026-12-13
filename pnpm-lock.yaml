@@ -251,8 +251,8 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0(@storybook/addon-docs@11.0.5(@types/react@19.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-a11y':
-        specifier: 11.0.4
-        version: 11.0.4(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
+        specifier: 11.0.5
+        version: 11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-docs':
         specifier: 11.0.5
         version: 11.0.5(@types/react@19.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
@@ -315,8 +315,8 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0(@storybook/addon-docs@11.0.5(@types/react@19.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1)))(react@19.3.1)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-a11y':
-        specifier: 11.0.4
-        version: 11.0.4(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
+        specifier: 11.0.5
+        version: 11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
       '@storybook/addon-docs':
         specifier: 11.0.5
         version: 11.0.5(@types/react@19.3.3)(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))
@@ -1668,10 +1668,10 @@ packages:
       '@storybook/addon-docs':
         optional: true
 
-  '@storybook/addon-a11y@11.0.4':
-    resolution: {integrity: sha512-8xfQd7OPnVwWCCWOaGKn3vkIHttHJZ9Y+5Vbq16yxNcQ6IV9jhiAmvnni6kMSki+EfvDSA8q3GdeibmhplpFWA==}
+  '@storybook/addon-a11y@11.0.5':
+    resolution: {integrity: sha512-8jO/Y4x1JMP+gEIFRFx+dus85Iq1Jf/bPrdK8YvO3a1Hk/bhDBd2fR8cQX78kG3KeHMKNdaWCSA5Mw8n4KaMqQ==}
     peerDependencies:
-      storybook: ^11.0.4
+      storybook: ^11.0.5
 
   '@storybook/addon-docs@11.0.5':
     resolution: {integrity: sha512-MANvB0OXJ2sqKGcdX9nDe9Q1rmjSrhg+iQAysaydPDSiKQrs0M0u6xS5hdwcgzBHZcmomlqy+EtrfC4riGKvZw==}
@@ -4112,7 +4112,7 @@ snapshots:
     transitivePeerDependencies:
       - react
 
-  '@storybook/addon-a11y@11.0.4(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))':
+  '@storybook/addon-a11y@11.0.5(storybook@11.0.5(@types/react@19.3.3)(react@19.3.1))':
     dependencies:
       axe-core: 4.13.0
       storybook: 11.0.5(@types/react@19.3.3)(react@19.3.1)
