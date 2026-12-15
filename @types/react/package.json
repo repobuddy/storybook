@@ -1,6 +1,6 @@
 {
     "name": "@types/react",
-    "version": "19.3.3",
+    "version": "19.3.4",
     "description": "TypeScript definitions for react",
     "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react",
     "license": "MIT",
@@ -205,6 +205,6 @@
         "csstype": "^3.2.2"
     },
     "peerDependencies": {},
-    "typesPublisherContentHash": "ba695a30903e0aa9375f9e12c78f1b1a778635089ee1ed107ee7a4391a697abf",
+    "typesPublisherContentHash": "50352d950d5309c5f0654650249b74cf57f6a597b72f59c671021bacc2b3966a",
     "typeScriptVersion": "5.6"
 }

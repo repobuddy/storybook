@@ -8,7 +8,7 @@ This package contains type definitions for react (https://react.dev/).
 Files were exported from https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react.
 
 ### Additional Details
- * Last updated: Wed, 25 Nov 2026 14:32:38 GMT
+ * Last updated: Mon, 14 Dec 2026 16:35:09 GMT
  * Dependencies: [csstype](https://npmjs.com/package/csstype)
 
 # Credits
