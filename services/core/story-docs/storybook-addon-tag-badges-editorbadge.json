@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-editorbadge": {
+      "id": "storybook-addon-tag-badges-editorbadge",
+      "name": "editorBadge",
+      "path": "./src/storybook-addon-tag-badges/editor_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-editorbadge--editor-badge": {
+          "id": "storybook-addon-tag-badges-editorbadge--editor-badge",
+          "name": "Editor Badge",
+          "snippet": "const EditorBadge = () => <></>;",
+          "template": [
+            "const EditorBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

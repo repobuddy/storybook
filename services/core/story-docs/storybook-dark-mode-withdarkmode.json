@@ -1,0 +1,52 @@
+{
+  "components": {
+    "storybook-dark-mode-withdarkmode": {
+      "id": "storybook-dark-mode-withdarkmode",
+      "name": "withDarkMode",
+      "path": "./src/storybook-dark-mode/with_dark_mode.stories.tsx",
+      "stories": {
+        "storybook-dark-mode-withdarkmode--with-class-name": {
+          "id": "storybook-dark-mode-withdarkmode--with-class-name",
+          "name": "With Class Name",
+          "snippet": "const WithClassName = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.documentElement.classList.remove(\n\t\t\t\t'rbsb:bg-green-800',\n\t\t\t\t'rbsb:bg-red-800',\n\t\t\t\t'rbsb:font-extrabold',\n\t\t\t\t'rbsb:font-extralight'\n\t\t\t)\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div className=\"rbsb:p-4\">\n\t\t\t<p>The background color will turn green in dark mode and red in light mode.</p>\n\t\t</div>\n\t)\n};",
+          "template": [
+            "const WithClassName = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.documentElement.classList.remove(\n\t\t\t\t'rbsb:bg-green-800',\n\t\t\t\t'rbsb:bg-red-800',\n\t\t\t\t'rbsb:font-extrabold',\n\t\t\t\t'rbsb:font-extralight'\n\t\t\t)\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div className=\"rbsb:p-4\">\n\t\t\t<p>The background color will turn green in dark mode and red in light mode.</p>\n\t\t</div>\n\t)\n};"
+          ]
+        },
+        "storybook-dark-mode-withdarkmode--with-style": {
+          "id": "storybook-dark-mode-withdarkmode--with-style",
+          "name": "With Style",
+          "snippet": "const WithStyle = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.documentElement.style.removeProperty('background-color')\n\t\t\tdocument.documentElement.style.removeProperty('color')\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div className=\"rbsb:p-4\">\n\t\t\t<p>The background color will turn green in dark mode and red in light mode.</p>\n\t\t</div>\n\t)\n};",
+          "template": [
+            "const WithStyle = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.documentElement.style.removeProperty('background-color')\n\t\t\tdocument.documentElement.style.removeProperty('color')\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div className=\"rbsb:p-4\">\n\t\t\t<p>The background color will turn green in dark mode and red in light mode.</p>\n\t\t</div>\n\t)\n};"
+          ]
+        },
+        "storybook-dark-mode-withdarkmode--body-class": {
+          "id": "storybook-dark-mode-withdarkmode--body-class",
+          "name": "bodyClass",
+          "snippet": "const BodyClass = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.body.classList.remove('rbsb:bg-red-800', 'rbsb:font-extralight')\n\t\t\tdocument.body.classList.remove('rbsb:dark:bg-green-800', 'rbsb:dark:font-extrabold')\n\t\t},\n\t\t[]\n\t)\n\treturn <div>The background color will turn green in dark mode and red in light mode.</div>\n};",
+          "template": [
+            "const BodyClass = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.body.classList.remove('rbsb:bg-red-800', 'rbsb:font-extralight')\n\t\t\tdocument.body.classList.remove('rbsb:dark:bg-green-800', 'rbsb:dark:font-extrabold')\n\t\t},\n\t\t[]\n\t)\n\treturn <div>The background color will turn green in dark mode and red in light mode.</div>\n};"
+          ]
+        },
+        "storybook-dark-mode-withdarkmode--body-style": {
+          "id": "storybook-dark-mode-withdarkmode--body-style",
+          "name": "bodyStyle",
+          "snippet": "const BodyStyle = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.body.style.removeProperty('background-color')\n\t\t\tdocument.body.style.removeProperty('color')\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div>\n\t\t\t`bodyStyle` is useful for applying styles to the body element with CSS variables that changes value with\n\t\t\tdifferent color theme.\n\t\t</div>\n\t)\n};",
+          "template": [
+            "const BodyStyle = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.body.style.removeProperty('background-color')\n\t\t\tdocument.body.style.removeProperty('color')\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div>\n\t\t\t`bodyStyle` is useful for applying styles to the body element with CSS variables that changes value with\n\t\t\tdifferent color theme.\n\t\t</div>\n\t)\n};"
+          ]
+        },
+        "storybook-dark-mode-withdarkmode--with-body-target": {
+          "id": "storybook-dark-mode-withdarkmode--with-body-target",
+          "name": "With Body Target",
+          "snippet": "const WithBodyTarget = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.body.classList.remove('rbsb:bg-green-800', 'rbsb:font-extrabold')\n\t\t\tdocument.body.classList.remove('rbsb:bg-red-800', 'rbsb:font-extralight')\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div className=\"rbsb:p-4\">\n\t\t\t<p>The background color will turn green in dark mode and red in light mode.</p>\n\t\t</div>\n\t)\n};",
+          "template": [
+            "const WithBodyTarget = () => {\n\tuseEffect(\n\t\t() => () => {\n\t\t\tdocument.body.classList.remove('rbsb:bg-green-800', 'rbsb:font-extrabold')\n\t\t\tdocument.body.classList.remove('rbsb:bg-red-800', 'rbsb:font-extralight')\n\t\t},\n\t\t[]\n\t)\n\treturn (\n\t\t<div className=\"rbsb:p-4\">\n\t\t\t<p>The background color will turn green in dark mode and red in light mode.</p>\n\t\t</div>\n\t)\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

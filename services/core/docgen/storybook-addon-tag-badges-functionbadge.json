@@ -1,0 +1,14 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-functionbadge": {
+      "id": "storybook-addon-tag-badges-functionbadge",
+      "path": "./src/storybook-addon-tag-badges/function_badge.stories.tsx",
+      "name": "functionBadge",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/storybook-addon-tag-badges/function_badge.stories.tsx: (5:0)\n> 5 | const meta = preview.meta({\n    | ^\n\n./src/storybook-addon-tag-badges/function_badge.stories.tsx:\nimport dedent from 'dedent'\nimport { showSource, withStoryCard } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'storybook-addon-tag-badges/functionBadge',\n\ttags: ['var', '!snapshot', 'version:2.16'],\n\trender: () => <></>\n})\n\nexport const FunctionBadge = meta.story({\n\ttags: ['func'],\n\tdecorators: [\n\t\twithStoryCard({\n\t\t\tcontent: (\n\t\t\t\t<p>\n\t\t\t\t\tStory that showcases or documents functions. In the sidebar it appears as <code>ƒ(x)</code>.\n\t\t\t\t</p>\n\t\t\t)\n\t\t}),\n\t\tshowSource({\n\t\t\tsource: dedent`export const YourStory = {\n\t\t\t\ttags: ['func'],\n\t\t\t\trender: () => <YourComponent />\n\t\t\t}`\n\t\t})\n\t]\n})\n\nexport const DummyStory = meta.story({\n\ttags: ['unit'],\n\trender: () => <div>Dummy story to force badge to show in story and not hoisted up</div>\n})\n"
+      }
+    }
+  }
+}

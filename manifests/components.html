@@ -620,19 +620,14 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">59/59 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">59/59 infos</a><span class="filter-pill ok" aria-disabled="true">183 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">31 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">55/59 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">55/59 infos</a><span class="filter-pill ok" aria-disabled="true">184 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">31 docs ok</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
-    <div class="note info" style="margin-bottom: 16px;">
-            <strong>Tip:</strong> You are using <code>react-docgen</code> (the default). Generation took <strong>0.2s</strong>. For higher quality prop types, consider switching to <code>react-docgen-typescript</code> in your <code>main.ts</code>:
-            <pre><code>typescript: {
-  reactDocgen: 'react-docgen-typescript',
-}</code></pre>
-            Note: <code>react-docgen-typescript</code> can be slower. If performance is acceptable for your project, it generally produces better results.
-            <a href="https://storybook.js.org/docs/api/main-config/main-config-typescript#reactdocgen" target="_blank">Learn more</a>
-          </div>
+    <div class="note ok" style="margin-bottom: 16px;">
+              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
+            </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
       
@@ -4337,7 +4332,7 @@ export const ExtendsTagLiterals = meta.story({
       <div class="badges">
         <label for="c-23-types-extendstoryobj-err" class="badge err as-toggle">API error</label>
         <label for="c-23-types-extendstoryobj-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-23-types-extendstoryobj-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-23-types-extendstoryobj-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -4449,6 +4444,16 @@ export const ExtendsTagLiterals = meta.story({
           
           
           
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Typical Usage</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const TypicalUsage = () =&gt; &lt;&gt;&lt;/&gt;;</code></pre>
+              
+            </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Extends Tag Literals</span>
@@ -6864,8 +6869,8 @@ export const TwoWithStoryCardTwoShowDocSource = meta.story({
 <article
   id="components-showhtml"
   class="card 
-  has-error
-  has-info
+  no-error
+  no-info
   no-story-error
   no-story-warning
   
@@ -6874,10 +6879,10 @@ export const TwoWithStoryCardTwoShowDocSource = meta.story({
   aria-label="ShowHtml">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> ShowHtml</h2>
+      <h2><span class="status-dot dot-ok"></span> ShowHtml</h2>
       <div class="badges">
-        <label for="c-39-components-showhtml-err" class="badge err as-toggle">API error</label>
-        <label for="c-39-components-showhtml-info" class="badge info as-toggle">1 info</label>
+        <label for="c-39-components-showhtml-props" class="badge ok as-toggle">4 prop types</label>
+        
         <label for="c-39-components-showhtml-stories" class="badge ok as-toggle">4 stories</label>
         
         
@@ -6885,50 +6890,40 @@ export const TwoWithStoryCardTwoShowDocSource = meta.story({
     </div>
     <div class="meta" title="./src/components/show_html.stories.tsx">components-showhtml · ./src/components/show_html.stories.tsx</div>
     
-    
-    
+    <div class="hint">A component that displays the HTML of a subject element.
+Uses `htmlfy` internally to format and prettify the HTML output.</div>
+    <div class="kv"><span class="chip">param: selector - CSS selector to find the subject element. Defaults to &#39;[data-testid=&quot;subject&quot;]&#39;</span><span class="chip">param: config - Configuration options passed to htmlfy&#39;s prettify function</span><span class="chip">param: props - Additional props (className, style) passed to the pre element</span><span class="chip">returns: A pre element containing the formatted HTML</span></div>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-39-components-showhtml-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-39-components-showhtml-info" class="tg tg-info" type="checkbox" hidden />
+  
+  
   <input id="c-39-components-showhtml-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  
+  <input id="c-39-components-showhtml-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
     
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
     
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/preview/index.ts::ShowHtml</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>className?: string
+
+config?: UserConfig
+
+selector?: string = &#39;[data-testid=&quot;subject&quot;]&#39;
+
+style?: Properties&lt;0 | (string &amp; {}), string &amp; {}&gt;</code></pre>
+          </div>
+        </div>
     
         <div class="panel panel-stories">
           
@@ -8157,8 +8152,8 @@ export const DummyStory = meta.story({
 <article
   id="components-sourcecode"
   class="card 
-  has-error
-  has-info
+  no-error
+  no-info
   no-story-error
   no-story-warning
   
@@ -8167,10 +8162,10 @@ export const DummyStory = meta.story({
   aria-label="SourceCode">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> SourceCode</h2>
+      <h2><span class="status-dot dot-ok"></span> SourceCode</h2>
       <div class="badges">
-        <label for="c-43-components-sourcecode-err" class="badge err as-toggle">API error</label>
-        <label for="c-43-components-sourcecode-info" class="badge info as-toggle">1 info</label>
+        <label for="c-43-components-sourcecode-props" class="badge ok as-toggle">5 prop types</label>
+        
         <label for="c-43-components-sourcecode-stories" class="badge ok as-toggle">4 stories</label>
         
         
@@ -8178,50 +8173,59 @@ export const DummyStory = meta.story({
     </div>
     <div class="meta" title="./src/components/source_code.stories.tsx">components-sourcecode · ./src/components/source_code.stories.tsx</div>
     
-    
-    
+    <div class="hint">A component that displays source code with Storybook&#39;s syntax highlighter.
+It follows the dark mode of `@storybook-community/storybook-dark-mode` when `theme` is not set.</div>
+    <div class="kv"><span class="chip">param: props.code - Source code to display</span><span class="chip">param: props.language - Language used for syntax highlighting</span><span class="chip">param: props.theme - Storybook theme to use</span><span class="chip">param: props.dark - Initial dark mode state</span><span class="chip">returns: The highlighted source code wrapped in a `ThemeProvider`</span></div>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-43-components-sourcecode-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-43-components-sourcecode-info" class="tg tg-info" type="checkbox" hidden />
+  
+  
   <input id="c-43-components-sourcecode-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  
+  <input id="c-43-components-sourcecode-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
     
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
     
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">5 prop types</span>
+            </div>
+            <pre><code>Component: src/preview/index.ts::SourceCode</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * Source code to display.
+ */
+code?: string
+
+/**
+ * Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.
+ * Updates from `@storybook-community/storybook-dark-mode` take over after the first render.
+ */
+dark?: boolean
+
+/**
+ * Test identifier for the code block. Defaults to `&#39;source-content&#39;`.
+ */
+data-testid?: string
+
+/**
+ * Language used for syntax highlighting.
+ */
+language?: &quot;css&quot; | &quot;html&quot; | &quot;js&quot; | &quot;json&quot; | &quot;md&quot; | &quot;ts&quot; | (string &amp; {}) | undefined
+
+/**
+ * Storybook theme to use.
+ * When not set, the light or dark theme is picked based on the current dark mode.
+ */
+theme?: ThemeVars</code></pre>
+          </div>
+        </div>
     
         <div class="panel panel-stories">
           
@@ -8319,8 +8323,8 @@ import { themes } from 'storybook/theming';</code></pre>
 <article
   id="components-sourcecodecard"
   class="card 
-  has-error
-  has-info
+  no-error
+  no-info
   no-story-error
   no-story-warning
   
@@ -8329,10 +8333,10 @@ import { themes } from 'storybook/theming';</code></pre>
   aria-label="SourceCodeCard">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> SourceCodeCard</h2>
+      <h2><span class="status-dot dot-ok"></span> SourceCodeCard</h2>
       <div class="badges">
-        <label for="c-44-components-sourcecodecard-err" class="badge err as-toggle">API error</label>
-        <label for="c-44-components-sourcecodecard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-44-components-sourcecodecard-props" class="badge ok as-toggle">8 prop types</label>
+        
         <label for="c-44-components-sourcecodecard-stories" class="badge ok as-toggle">4 stories</label>
         
         
@@ -8340,50 +8344,84 @@ import { themes } from 'storybook/theming';</code></pre>
     </div>
     <div class="meta" title="./src/components/source_code_card.stories.tsx">components-sourcecodecard · ./src/components/source_code_card.stories.tsx</div>
     
-    
-    
+    <div class="hint">A card that displays source code with Storybook&#39;s syntax highlighter.
+It combines {@link StoryCard} with {@link SourceCode}, using the `&#39;source&#39;` appearance by default.</div>
+    <div class="kv"><span class="chip">param: props.code - Source code to display</span><span class="chip">param: props.language - Language used for syntax highlighting</span><span class="chip">param: props.theme - Storybook theme to use for the code</span><span class="chip">param: props.dark - Initial dark mode state</span><span class="chip">param: props.title - Optional title displayed in the card</span><span class="chip">param: props.appearance - Appearance of the card. Defaults to `&#39;source&#39;`</span><span class="chip">param: props.className - Class name to apply to the card</span><span class="chip">param: props[&#39;data-testid&#39;] - Test identifier for the card</span><span class="chip">returns: A card containing the highlighted source code</span></div>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-44-components-sourcecodecard-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-44-components-sourcecodecard-info" class="tg tg-info" type="checkbox" hidden />
+  
+  
   <input id="c-44-components-sourcecodecard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  
+  <input id="c-44-components-sourcecodecard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
     
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
     
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">8 prop types</span>
+            </div>
+            <pre><code>Component: src/preview/index.ts::SourceCodeCard</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * Appearance of the card, affecting its background and border color.
+ * - `&#39;error&#39;`: Red
+ * - `&#39;warn&#39;`: Yellow
+ * - `&#39;info&#39;`: Blue (default when neither appearance nor status is set)
+ * - `&#39;source&#39;`: Transparent
+ * - `&#39;output&#39;`: Green
+ */
+appearance?: &quot;error&quot; | &quot;warn&quot; | &quot;info&quot; | &quot;source&quot; | &quot;output&quot; = &#39;source&#39;
+
+/**
+ * Additional CSS classes or a function to compute classes.
+ * 
+ * If a string is provided, it will be merged with the default classes.
+ * If a function is provided, it receives the card state and default className,
+ * and should return the final className string.
+ */
+className?: string | ((state: Pick&lt;StoryCardProps, &quot;appearance&quot; | &quot;status&quot;&gt; &amp; { defaultClassName: string; }) =&gt; string) | undefined
+
+/**
+ * Source code to display.
+ */
+code?: string
+
+/**
+ * Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.
+ * Updates from `@storybook-community/storybook-dark-mode` take over after the first render.
+ */
+dark?: boolean
+
+/**
+ * Test identifier for the card.
+ */
+data-testid?: string
+
+/**
+ * Language used for syntax highlighting.
+ */
+language?: &quot;css&quot; | &quot;html&quot; | &quot;js&quot; | &quot;json&quot; | &quot;md&quot; | &quot;ts&quot; | (string &amp; {}) | undefined
+
+/**
+ * Storybook theme to use.
+ * When not set, the light or dark theme is picked based on the current dark mode.
+ */
+theme?: ThemeVars
+
+/**
+ * Optional title displayed as a heading in the card.
+ * Can be any React node (string, JSX, etc.).
+ */
+title?: ReactNode</code></pre>
+          </div>
+        </div>
     
         <div class="panel panel-stories">
           
@@ -8602,8 +8640,8 @@ export const SpecBadge = meta.story({
 <article
   id="components-storycard"
   class="card 
-  has-error
-  has-info
+  no-error
+  no-info
   no-story-error
   no-story-warning
   
@@ -8612,10 +8650,10 @@ export const SpecBadge = meta.story({
   aria-label="StoryCard">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> StoryCard</h2>
+      <h2><span class="status-dot dot-ok"></span> StoryCard</h2>
       <div class="badges">
-        <label for="c-46-components-storycard-err" class="badge err as-toggle">API error</label>
-        <label for="c-46-components-storycard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-46-components-storycard-props" class="badge ok as-toggle">6 prop types</label>
+        
         <label for="c-46-components-storycard-stories" class="badge ok as-toggle">14 stories</label>
         
         
@@ -8623,50 +8661,69 @@ export const SpecBadge = meta.story({
     </div>
     <div class="meta" title="./src/components/story_card.stories.tsx">components-storycard · ./src/components/story_card.stories.tsx</div>
     
-    
-    
+    <div class="hint">A card component that displays information with optional title and appearance styling.</div>
+    <div class="kv"><span class="chip">param: props - StoryCard component props</span><span class="chip">returns: A section element containing the card content</span></div>
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-46-components-storycard-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-46-components-storycard-info" class="tg tg-info" type="checkbox" hidden />
+  
+  
   <input id="c-46-components-storycard-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  
+  <input id="c-46-components-storycard-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
     
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
     
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">6 prop types</span>
+            </div>
+            <pre><code>Component: src/preview/index.ts::StoryCard</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * Appearance of the card, affecting its background and border color.
+ * - `&#39;error&#39;`: Red
+ * - `&#39;warn&#39;`: Yellow
+ * - `&#39;info&#39;`: Blue (default when neither appearance nor status is set)
+ * - `&#39;source&#39;`: Transparent
+ * - `&#39;output&#39;`: Green
+ */
+appearance?: &quot;error&quot; | &quot;warn&quot; | &quot;info&quot; | &quot;source&quot; | &quot;output&quot;
+
+/**
+ * Content to display in the card body.
+ * Can be any React node (string, JSX, etc.).
+ */
+children?: ReactNode
+
+/**
+ * Additional CSS classes or a function to compute classes.
+ * 
+ * If a string is provided, it will be merged with the default classes.
+ * If a function is provided, it receives the card state and default className,
+ * and should return the final className string.
+ */
+className?: string | ((state: Pick&lt;StoryCardProps, &quot;appearance&quot; | &quot;status&quot;&gt; &amp; { defaultClassName: string; }) =&gt; string) | undefined
+
+/**
+ * Test identifier for the card.
+ */
+data-testid?: string
+
+status?: &quot;error&quot; | &quot;warn&quot; | &quot;info&quot;
+
+/**
+ * Optional title displayed as a heading in the card.
+ * Can be any React node (string, JSX, etc.).
+ */
+title?: ReactNode</code></pre>
+          </div>
+        </div>
     
         <div class="panel panel-stories">
           
@@ -15261,7 +15318,7 @@ export const ExtendsTagLiterals = meta.story({
       <div class="badges">
         <label for="c-error-23-types-extendstoryobj-err" class="badge err as-toggle">API error</label>
         <label for="c-error-23-types-extendstoryobj-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-23-types-extendstoryobj-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-23-types-extendstoryobj-stories" class="badge ok as-toggle">2 stories</label>
         
         
       </div>
@@ -15373,6 +15430,16 @@ export const ExtendsTagLiterals = meta.story({
           
           
           
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Typical Usage</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const TypicalUsage = () =&gt; &lt;&gt;&lt;/&gt;;</code></pre>
+              
+            </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">Extends Tag Literals</span>
@@ -21697,786 +21764,6 @@ export const ControlsRedrawnWhenArgsChange = meta.story({
               
               
               <pre><code>const ControlsRedrawnWhenArgsChange = (args) =&gt; &lt;p data-testid=&quot;label&quot;&gt;{String((args as { label: string }).label)}&lt;/p&gt;;</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article></div>
-        </section>
-      
-        <section class="group">
-          <input id="sb-core-common-0034-typescriptwithoutcompilerapierror--toggle" class="group-tg" type="checkbox" hidden />
-          <label for="sb-core-common-0034-typescriptwithoutcompilerapierror--toggle" class="group-header">
-            <span class="caret">▸</span>
-            <span class="group-title">SB_CORE-COMMON_0034 (TypeScriptWithoutCompilerApiError)</span>
-            <span class="group-count">4</span>
-          </label>
-          <div class="group-cards">
-<article
-  
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="ShowHtml">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> ShowHtml</h2>
-      <div class="badges">
-        <label for="c-error-0-components-showhtml-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-0-components-showhtml-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-0-components-showhtml-stories" class="badge ok as-toggle">4 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/components/show_html.stories.tsx">components-showhtml · ./src/components/show_html.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-0-components-showhtml-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-0-components-showhtml-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-0-components-showhtml-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { ShowHtml } from '#repobuddy/storybook/preview';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Default Subject</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const DefaultSubject = () =&gt; (
-	&lt;div className=&quot;rbsb:flex rbsb:flex-col rbsb:gap-4&quot;&gt;
-		&lt;div data-testid=&quot;subject&quot;&gt;
-			&lt;button type=&quot;button&quot; className=&quot;rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:p-2&quot;&gt;
-				This is a button
-			&lt;/button&gt;
-		&lt;/div&gt;
-		&lt;ShowHtml /&gt;
-	&lt;/div&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">No Subject Found</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const NoSubjectFound = () =&gt; &lt;ShowHtml selector=&quot;not-exist&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Customize With Class Name</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const CustomizeWithClassName = () =&gt; &lt;ShowHtml className=&quot;rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:p-2&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Customize With Style</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const CustomizeWithStyle = () =&gt; &lt;ShowHtml style={{ backgroundColor: &#39;darkred&#39;, color: &#39;white&#39; }} /&gt;;</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="SourceCode">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> SourceCode</h2>
-      <div class="badges">
-        <label for="c-error-1-components-sourcecode-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-1-components-sourcecode-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-1-components-sourcecode-stories" class="badge ok as-toggle">4 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/components/source_code.stories.tsx">components-sourcecode · ./src/components/source_code.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-1-components-sourcecode-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-1-components-sourcecode-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-1-components-sourcecode-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { SourceCode } from '#repobuddy/storybook/preview';
-import dedent from 'dedent';
-import { themes } from 'storybook/theming';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Basic</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Basic = () =&gt; (
-  &lt;SourceCode
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Json</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Json = () =&gt; (
-  &lt;SourceCode
-    code={JSON.stringify({ name: &#39;repobuddy&#39;, tags: [&#39;storybook&#39;] }, null, 2)}
-    language=&quot;json&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Dark Theme</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const DarkTheme = () =&gt; (
-  &lt;SourceCode
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-    theme={themes.dark}
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Custom Test Id</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const CustomTestId = () =&gt; (
-  &lt;SourceCode
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-    data-testid=&quot;my-code&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="SourceCodeCard">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> SourceCodeCard</h2>
-      <div class="badges">
-        <label for="c-error-2-components-sourcecodecard-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-2-components-sourcecodecard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-2-components-sourcecodecard-stories" class="badge ok as-toggle">4 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/components/source_code_card.stories.tsx">components-sourcecodecard · ./src/components/source_code_card.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-2-components-sourcecodecard-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-2-components-sourcecodecard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-2-components-sourcecodecard-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { SourceCodeCard } from '#repobuddy/storybook/preview';
-import dedent from 'dedent';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Basic</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Basic = () =&gt; (
-  &lt;SourceCodeCard
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-    data-testid=&quot;card&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">With Title</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const WithTitle = () =&gt; (
-  &lt;SourceCodeCard
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-    title=&quot;hello.ts&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Info Appearance</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const InfoAppearance = () =&gt; (
-  &lt;SourceCodeCard
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-    appearance=&quot;info&quot;
-    title=&quot;Info card with code&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Custom Class Name</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const CustomClassName = () =&gt; (
-  &lt;SourceCodeCard
-    code={dedent`
-			export function hello(name: string) {
-				return \`Hello \${name}\`
-			}
-		`}
-    language=&quot;ts&quot;
-    className=&quot;rbsb:border-dashed rbsb:border-2&quot;
-  /&gt;
-);</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="StoryCard">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> StoryCard</h2>
-      <div class="badges">
-        <label for="c-error-3-components-storycard-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-3-components-storycard-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-3-components-storycard-stories" class="badge ok as-toggle">14 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/components/story_card.stories.tsx">components-storycard · ./src/components/story_card.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-3-components-storycard-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-3-components-storycard-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-3-components-storycard-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>Storybook found TypeScript 7.0.2 as the `typescript` package. TypeScript 7 does not include the compiler API that Storybook uses to read your component types for Controls and the Docs args table.
-
-If package.json has no `typescript` entry, your package manager installed TypeScript 7 for Storybook&#39;s peer dependency. Add `typescript@^6` to the devDependencies in package.json.
-
-If your project uses TypeScript 7, install TypeScript 7 and TypeScript 6 side by side. In package.json, replace the `typescript` entry in devDependencies with these two entries:
-
-  &quot;@typescript/native&quot;: &quot;npm:typescript@^7.0.2&quot;,
-  &quot;typescript&quot;: &quot;npm:@typescript/typescript6@^6.0.2&quot;
-
-`tsc` stays on TypeScript 7, and the `typescript` package is TypeScript 6. Both entries are necessary.
-
-Then install dependencies and restart Storybook.
-
-More info: https://storybook.js.org/docs/configure/integration/typescript?ref=error#typescript-7
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { StoryCard } from '#repobuddy/storybook/preview';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Basic Usage</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const BasicUsage = () =&gt; (
-  &lt;StoryCard&gt;
-    This is a basic story card with default info status.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">title: provided</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const WithTitle = () =&gt; (
-  &lt;StoryCard title=&quot;Card Title&quot;&gt;
-    This card has a title displayed as a heading.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">status: error</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const StatusError = () =&gt; (
-  &lt;StoryCard status=&quot;error&quot; title=&quot;Error Card&quot;&gt;
-    This card displays an error status with red background styling.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">status: warn</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const StatusWarn = () =&gt; (
-  &lt;StoryCard status=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;
-    This card displays a warning status with yellow background styling.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">status: info</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const StatusInfo = () =&gt; (
-  &lt;StoryCard status=&quot;info&quot; title=&quot;Info Card&quot;&gt;
-    This card displays an info status with blue background styling.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">appearance: error</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const AppearanceError = () =&gt; (
-  &lt;StoryCard appearance=&quot;error&quot; title=&quot;Error Card&quot;&gt;
-    Use appearance=&quot;error&quot; when the card conveys a failure or critical message.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">appearance: warn</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const AppearanceWarn = () =&gt; (
-  &lt;StoryCard appearance=&quot;warn&quot; title=&quot;Warning Card&quot;&gt;
-    Use appearance=&quot;warn&quot; when the card conveys a caution or deprecation.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">appearance: info</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const AppearanceInfo = () =&gt; (
-  &lt;StoryCard appearance=&quot;info&quot; title=&quot;Info Card&quot;&gt;
-    Use appearance=&quot;info&quot; for neutral context or tips (default).
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">appearance: source</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const AppearanceSource = () =&gt; (
-  &lt;StoryCard appearance=&quot;source&quot; title=&quot;Source Card&quot;&gt;
-    Use appearance=&quot;source&quot; for code/source blocks that should blend in.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">appearance: output</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const AppearanceOutput = () =&gt; (
-  &lt;StoryCard appearance=&quot;output&quot; title=&quot;Output Card&quot;&gt;
-    Use appearance=&quot;output&quot; for results or success feedback.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">children: complex content</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const WithComplexContent = () =&gt; (
-	&lt;StoryCard title=&quot;Complex Content Example&quot;&gt;
-		&lt;div className=&quot;rbsb:flex rbsb:flex-col rbsb:gap-2&quot;&gt;
-			&lt;p&gt;This card contains multiple elements:&lt;/p&gt;
-			&lt;ul className=&quot;rbsb:list-disc rbsb:list-inside rbsb:ml-4&quot;&gt;
-				&lt;li&gt;List item one&lt;/li&gt;
-				&lt;li&gt;List item two&lt;/li&gt;
-				&lt;li&gt;List item three&lt;/li&gt;
-			&lt;/ul&gt;
-			&lt;button
-				type=&quot;button&quot;
-				className=&quot;rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:px-4 rbsb:py-2 rbsb:self-start&quot;
-			&gt;
-				Action Button
-			&lt;/button&gt;
-		&lt;/div&gt;
-	&lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">className: custom</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const CustomClassName = () =&gt; (
-  &lt;StoryCard
-    title=&quot;Custom Styled Card&quot;
-    className=&quot;rbsb:border-2 rbsb:border-sky-500&quot;
-  &gt;
-    This card has custom border styling applied via className.
-  &lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">className: function</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const CustomClassNameFunction = () =&gt; (
-	&lt;StoryCard
-		title=&quot;Function-based className&quot;
-		appearance=&quot;warn&quot;
-		className={({ appearance, defaultClassName }) =&gt; {
-			const borderColor = appearance === &#39;warn&#39; ? &#39;rbsb:border-yellow-500&#39; : &#39;rbsb:border-gray-500&#39;
-			return `${defaultClassName} rbsb:border-2 ${borderColor} rbsb:shadow-lg`
-		}}
-	&gt;
-		This card uses a function to compute className based on the card state.
-	&lt;/StoryCard&gt;
-);</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">data-testid</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const DataTestId = () =&gt; (
-  &lt;StoryCard data-testid=&quot;story-card-example&quot; title=&quot;Card with data-testid&quot;&gt;
-    This card has data-testid=&quot;story-card-example&quot; on the root section for testing.
-  &lt;/StoryCard&gt;
-);</code></pre>
               
             </div>
         </div>

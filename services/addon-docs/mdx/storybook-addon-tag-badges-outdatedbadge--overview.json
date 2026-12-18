@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-outdatedbadge--overview": {
+      "id": "storybook-addon-tag-badges-outdatedbadge--overview",
+      "name": "storybook-addon-tag-badges-outdatedbadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-outdatedbadge--overview": {
+          "id": "storybook-addon-tag-badges-outdatedbadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/outdated_badge.mdx",
+          "title": "storybook-addon-tag-badges/outdatedBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/outdatedBadge\" />\n\n# Outdated badge\n\nUse the **outdated** badge for components with design changes that were not yet implemented, which can incur extra development costs to your users. The badge displays ⚠️ with an \"Outdated\" tooltip.\n\n## Usage\n\nAdd the `outdated` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['outdated'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Outdated badge Use the **outdated** badge for components with design changes that were n..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-propsbadge--overview": {
+      "id": "storybook-addon-tag-badges-propsbadge--overview",
+      "name": "storybook-addon-tag-badges-propsbadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-propsbadge--overview": {
+          "id": "storybook-addon-tag-badges-propsbadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/props_badge.mdx",
+          "title": "storybook-addon-tag-badges/propsBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/propsBadge\" />\n\n# Props badge\n\nUse the **props** badge to indicate stories focused on component props. The badge displays 🔧 with a \"Props\" tooltip.\n\n## Usage\n\nAdd the `props` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['props'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Props badge Use the **props** badge to indicate stories focused on component props. The ..."
+        }
+      }
+    }
+  }
+}

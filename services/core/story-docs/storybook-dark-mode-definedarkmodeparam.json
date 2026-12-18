@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-dark-mode-definedarkmodeparam": {
+      "id": "storybook-dark-mode-definedarkmodeparam",
+      "name": "defineDarkModeParam",
+      "path": "./src/storybook-dark-mode/define_dark_mode.stories.tsx",
+      "stories": {
+        "storybook-dark-mode-definedarkmodeparam--typical-tailwind-css-usage": {
+          "id": "storybook-dark-mode-definedarkmodeparam--typical-tailwind-css-usage",
+          "name": "Typical Tailwind CSS Usage",
+          "snippet": "const TypicalTailwindCSSUsage = () => <></>;",
+          "template": [
+            "const TypicalTailwindCSSUsage = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

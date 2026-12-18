@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-keyboardbadge": {
+      "id": "storybook-addon-tag-badges-keyboardbadge",
+      "name": "keyboardBadge",
+      "path": "./src/storybook-addon-tag-badges/keyboard_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-keyboardbadge--keyboard-badge": {
+          "id": "storybook-addon-tag-badges-keyboardbadge--keyboard-badge",
+          "name": "Keyboard Badge",
+          "snippet": "const KeyboardBadge = () => <></>;",
+          "template": [
+            "const KeyboardBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

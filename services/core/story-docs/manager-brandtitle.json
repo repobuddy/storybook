@@ -1,0 +1,46 @@
+{
+  "components": {
+    "manager-brandtitle": {
+      "id": "manager-brandtitle",
+      "name": "brandTitle",
+      "path": "./src/manager/brand_title.stories.tsx",
+      "stories": {
+        "manager-brandtitle--simple-string": {
+          "id": "manager-brandtitle--simple-string",
+          "name": "Simple String",
+          "snippet": "const SimpleString = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: 'My Storybook'\n\t\t\t})\n\t\t}}\n\t/>\n);",
+          "template": [
+            "const SimpleString = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: 'My Storybook'\n\t\t\t})\n\t\t}}\n\t/>\n);"
+          ],
+          "description": "Basic example showing how to create a brand title with just text"
+        },
+        "manager-brandtitle--in-html": {
+          "id": "manager-brandtitle--in-html",
+          "name": "In Html",
+          "snippet": "const InHtml = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: '<span style=\"color: #ff4785;\">My Storybook</span>'\n\t\t\t})\n\t\t}}\n\t/>\n);",
+          "template": [
+            "const InHtml = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: '<span style=\"color: #ff4785;\">My Storybook</span>'\n\t\t\t})\n\t\t}}\n\t/>\n);"
+          ]
+        },
+        "manager-brandtitle--with-emoji": {
+          "id": "manager-brandtitle--with-emoji",
+          "name": "With Emoji",
+          "snippet": "const WithEmoji = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: 'My Storybook 🚀'\n\t\t\t})\n\t\t}}\n\t/>\n);",
+          "template": [
+            "const WithEmoji = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: 'My Storybook 🚀'\n\t\t\t})\n\t\t}}\n\t/>\n);"
+          ]
+        },
+        "manager-brandtitle--with-svg-icon": {
+          "id": "manager-brandtitle--with-svg-icon",
+          "name": "With Svg Icon",
+          "snippet": "const WithSvgIcon = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: 'My Storybook',\n\t\t\t\tlogo: '<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"8\" fill=\"#ff4785\"/></svg>'\n\t\t\t})\n\t\t}}\n\t/>\n);",
+          "template": [
+            "const WithSvgIcon = () => (\n\t<div\n\t\t// biome-ignore lint/security/noDangerouslySetInnerHtml: on purpose\n\t\tdangerouslySetInnerHTML={{\n\t\t\t__html: brandTitle({\n\t\t\t\ttitle: 'My Storybook',\n\t\t\t\tlogo: '<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><circle cx=\"8\" cy=\"8\" r=\"8\" fill=\"#ff4785\"/></svg>'\n\t\t\t})\n\t\t}}\n\t/>\n);"
+          ],
+          "description": "Example showing how to add an icon to the brand title"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

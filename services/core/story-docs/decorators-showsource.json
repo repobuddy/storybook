@@ -1,0 +1,196 @@
+{
+  "components": {
+    "decorators-showsource": {
+      "id": "decorators-showsource",
+      "name": "showSource",
+      "path": "./src/decorators/show_source.stories.tsx",
+      "stories": {
+        "decorators-showsource--show-docs-source-code": {
+          "id": "decorators-showsource--show-docs-source-code",
+          "name": "Show docs.source.code",
+          "snippet": "const ShowDocsSourceCode = () => <></>;",
+          "template": [
+            "const ShowDocsSourceCode = () => <></>;"
+          ]
+        },
+        "decorators-showsource--show-story-source": {
+          "id": "decorators-showsource--show-story-source",
+          "name": "Show Story Source",
+          "snippet": "const ShowStorySource = () => <></>;",
+          "template": [
+            "const ShowStorySource = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-language-json": {
+          "id": "decorators-showsource--with-language-json",
+          "name": "With docs.source.language: json",
+          "snippet": "const WithLanguageJson = () => <></>;",
+          "template": [
+            "const WithLanguageJson = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-language-md": {
+          "id": "decorators-showsource--with-language-md",
+          "name": "With docs.source.language: md",
+          "snippet": "const WithLanguageMd = () => <></>;",
+          "template": [
+            "const WithLanguageMd = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-docs-theme": {
+          "id": "decorators-showsource--with-docs-theme",
+          "name": "With docs.theme: dark",
+          "snippet": "const WithDocsTheme = () => <></>;",
+          "template": [
+            "const WithDocsTheme = () => <></>;"
+          ]
+        },
+        "decorators-showsource--language-json": {
+          "id": "decorators-showsource--language-json",
+          "name": "language: json",
+          "snippet": "const LanguageJson = () => <></>;",
+          "template": [
+            "const LanguageJson = () => <></>;"
+          ]
+        },
+        "decorators-showsource--language-md": {
+          "id": "decorators-showsource--language-md",
+          "name": "language: md",
+          "snippet": "const LanguageMd = () => <></>;",
+          "template": [
+            "const LanguageMd = () => <></>;"
+          ]
+        },
+        "decorators-showsource--language-html": {
+          "id": "decorators-showsource--language-html",
+          "name": "language: html",
+          "snippet": "const LanguageHtml = () => <></>;",
+          "template": [
+            "const LanguageHtml = () => <></>;"
+          ]
+        },
+        "decorators-showsource--language-css": {
+          "id": "decorators-showsource--language-css",
+          "name": "language: css",
+          "snippet": "const LanguageCss = () => <></>;",
+          "template": [
+            "const LanguageCss = () => <></>;"
+          ]
+        },
+        "decorators-showsource--language-js": {
+          "id": "decorators-showsource--language-js",
+          "name": "language: js",
+          "snippet": "const LanguageJs = () => <></>;",
+          "template": [
+            "const LanguageJs = () => <></>;"
+          ]
+        },
+        "decorators-showsource--language-ts": {
+          "id": "decorators-showsource--language-ts",
+          "name": "language: ts",
+          "snippet": "const LanguageTs = () => <></>;",
+          "template": [
+            "const LanguageTs = () => <></>;"
+          ]
+        },
+        "decorators-showsource--show-original-source": {
+          "id": "decorators-showsource--show-original-source",
+          "name": "showOriginalSource: true",
+          "snippet": "const ShowOriginalSource = () => <></>;",
+          "template": [
+            "const ShowOriginalSource = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-class-name-string": {
+          "id": "decorators-showsource--with-class-name-string",
+          "name": "className: string",
+          "snippet": "const WithClassNameString = () => <></>;",
+          "template": [
+            "const WithClassNameString = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-class-name-function": {
+          "id": "decorators-showsource--with-class-name-function",
+          "name": "className: function",
+          "snippet": "const WithClassNameFunction = () => <></>;",
+          "template": [
+            "const WithClassNameFunction = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-class-name-conditional": {
+          "id": "decorators-showsource--with-class-name-conditional",
+          "name": "className: conditional function",
+          "snippet": "const WithClassNameConditional = () => <></>;",
+          "template": [
+            "const WithClassNameConditional = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-source-string": {
+          "id": "decorators-showsource--with-source-string",
+          "name": "source: string",
+          "snippet": "const WithSourceString = () => <></>;",
+          "template": [
+            "const WithSourceString = () => <></>;"
+          ]
+        },
+        "decorators-showsource--with-source-function": {
+          "id": "decorators-showsource--with-source-function",
+          "name": "source: function",
+          "snippet": "const WithSourceFunction = () => <></>;",
+          "template": [
+            "const WithSourceFunction = () => <></>;"
+          ]
+        },
+        "decorators-showsource--placement-before": {
+          "id": "decorators-showsource--placement-before",
+          "name": "placement: before",
+          "snippet": "const PlacementBefore = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const PlacementBefore = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showsource--placement-after": {
+          "id": "decorators-showsource--placement-after",
+          "name": "placement: after",
+          "snippet": "const PlacementAfter = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const PlacementAfter = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showsource--data-test-id": {
+          "id": "decorators-showsource--data-test-id",
+          "name": "data-testid",
+          "snippet": "const DataTestId = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const DataTestId = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showsource--two-show-source-before": {
+          "id": "decorators-showsource--two-show-source-before",
+          "name": "two showSource (placement: 'before')",
+          "snippet": "const TwoShowSourceBefore = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const TwoShowSourceBefore = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showsource--two-show-source-after": {
+          "id": "decorators-showsource--two-show-source-after",
+          "name": "two showSource (placement: 'after')",
+          "snippet": "const TwoShowSourceAfter = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const TwoShowSourceAfter = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showsource--two-with-story-card-two-show-source": {
+          "id": "decorators-showsource--two-with-story-card-two-show-source",
+          "name": "two withStoryCard + two showSource",
+          "snippet": "const TwoWithStoryCardTwoShowSource = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const TwoWithStoryCardTwoShowSource = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

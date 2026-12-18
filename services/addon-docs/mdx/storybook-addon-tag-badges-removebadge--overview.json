@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-removebadge--overview": {
+      "id": "storybook-addon-tag-badges-removebadge--overview",
+      "name": "storybook-addon-tag-badges-removebadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-removebadge--overview": {
+          "id": "storybook-addon-tag-badges-removebadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/remove_badge.mdx",
+          "title": "storybook-addon-tag-badges/removeBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/removeBadge\" />\n\n# Remove badge\n\nUse the **remove** badge (☠️) to indicate that a feature, component, or behavior will be removed in a future version.\n\n- **Next release:** `remove` or `remove:next` (same meaning)\n- **Specific version:** `remove:<version>` with the major version number (e.g. `remove:2` for version 2.0.0)\n\n## Usage\n\nFor removal in the next release, use `remove` or `remove:next` (equivalent):\n\n```tsx\nexport const YourStory = {\n\ttags: ['remove'],\n\trender: () => <YourComponent />\n}\n```\n\nOr:\n\n```tsx\nexport const YourStory = {\n\ttags: ['remove:next'],\n\trender: () => <YourComponent />\n}\n```\n\nFor removal in a specific version, use a version number:\n\n```tsx\nexport const YourStory = {\n\ttags: ['remove:2'],\n\trender: () => <YourComponent />\n}\n```\n\nThe badge displays the version in the sidebar and docs (e.g. \"☠️ v2\" or \"☠️\" for next).\n",
+          "summary": "# Remove badge Use the **remove** badge (☠️) to indicate that a feature, component, or beh..."
+        }
+      }
+    }
+  }
+}

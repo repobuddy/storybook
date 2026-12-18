@@ -1,0 +1,18 @@
+{
+  "components": {
+    "parameters-storysort--overview": {
+      "id": "parameters-storysort--overview",
+      "name": "parameters-storysort--overview",
+      "docs": {
+        "parameters-storysort--overview": {
+          "id": "parameters-storysort--overview",
+          "name": "Overview",
+          "path": "./src/parameters/story_sort.mdx",
+          "title": "parameters/storySort",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"parameters/storySort\" />\n\n# storySort\n\nThis MDX page shares the same title as `story_sort.stories.tsx`.\nThe declarative `storySort` in `.storybook/preview.tsx` compares titles\nonly, so entries that share a title keep their index order. The index\nlists files by path, and `story_sort.mdx` comes before\n`story_sort.stories.tsx`, so this page is first in the group.\n",
+          "summary": "# storySort This MDX page shares the same title as `story_sort.stories.tsx`. The declarati..."
+        }
+      }
+    }
+  }
+}

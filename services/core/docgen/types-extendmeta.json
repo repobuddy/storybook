@@ -1,0 +1,14 @@
+{
+  "components": {
+    "types-extendmeta": {
+      "id": "types-extendmeta",
+      "path": "./src/types/extends_meta.stories.tsx",
+      "name": "ExtendMeta",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/types/extends_meta.stories.tsx: (12:0)\n> 12 | const meta = preview.meta({\n     | ^\n\n./src/types/extends_meta.stories.tsx:\nimport type { Args } from '@storybook/react-vite'\nimport dedent from 'dedent'\nimport type { Component } from 'react'\nimport { testType } from 'type-plus/testing'\nimport type { ExtendsMeta } from '#repobuddy/storybook'\nimport { defineDocsParam } from '#repobuddy/storybook'\nimport { showSource } from '#repobuddy/storybook/preview'\nimport type { Meta, TagNames } from '#repobuddy/storybook/storybook-addon-tag-badges'\nimport preview from '../../.storybook/preview'\nimport type { ExtractStringLiterals } from './_extract_string_literals.js'\n\nconst meta = preview.meta({\n\ttitle: 'types/ExtendMeta',\n\ttags: ['type', '!snapshot', 'version:2.4'],\n\tdecorators: [showSource()],\n\trender: () => <></>\n})\n\nexport const ExtendsTagLiterals = meta.story({\n\tparameters: defineDocsParam({\n\t\tsource: {\n\t\t\tcode: dedent`\n\t\t\t\t// types.ts\n\t\t\t\timport type { ExtendMeta } from '@repobuddy/storybook'\n\t\t\t\timport type { Args, Meta as M } from '@storybook/your-framework'\n\n\t\t\t\t// create a generic Meta type for your project\n\t\t\t\texport type Meta<TCmpOrArgs = Args> = ExtendMeta<\n\t\t\t\t\tM<TCmpOrArgs>,\n\t\t\t\t\t{ tag: 'new' | 'beta' | 'deprecated' }\n\t\t\t\t>\n\n\t\t\t\t// component.stories.tsx\n\t\t\t\timport type { Meta } from './types'\n\n\t\t\t\tconst meta: Meta<typeof Component> = {\n\t\t\t\t\ttags: ['new'], // <--- gets auto-completion there\n\t\t\t\t\t// ...\n\t\t\t\t}\n\n\t\t\t\texport default meta\n\t\t\t\t`\n\t\t}\n\t}),\n\tasync play() {\n\t\ttype MyMeta<TCmpOrArgs = Args> = ExtendsMeta<Meta<TCmpOrArgs>, { tag: 'custom' }>\n\t\tconst meta: MyMeta<typeof Component> = {\n\t\t\ttitle: '',\n\t\t\ttags: ['custom']\n\t\t}\n\t\ttestType.equal<ExtractStringLiterals<NonNullable<(typeof meta)['tags']>[0]>, TagNames | 'custom'>(true)\n\n\t\ttype YourMeta<TCmpOrArgs = Args> = ExtendsMeta<MyMeta<TCmpOrArgs>, { tag: 'one-more' }>\n\t\ttestType.equal<ExtractStringLiterals<NonNullable<YourMeta['tags']>[0]>, TagNames | 'custom' | 'one-more'>(true)\n\t}\n})\n"
+      }
+    }
+  }
+}

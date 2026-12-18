@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-betabadge": {
+      "id": "storybook-addon-tag-badges-betabadge",
+      "name": "betaBadge",
+      "path": "./src/storybook-addon-tag-badges/beta_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-betabadge--beta-badge": {
+          "id": "storybook-addon-tag-badges-betabadge--beta-badge",
+          "name": "Beta Badge",
+          "snippet": "const BetaBadge = () => <></>;",
+          "template": [
+            "const BetaBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

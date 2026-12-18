@@ -1,0 +1,49 @@
+{
+  "components": {
+    "parameters-defineactionsparam": {
+      "id": "parameters-defineactionsparam",
+      "name": "defineActionsParam",
+      "path": "./src/parameters/define_actions_param.stories.tsx",
+      "import": "import { fn } from 'storybook/test';",
+      "stories": {
+        "parameters-defineactionsparam--with-arg-types-regex": {
+          "id": "parameters-defineactionsparam--with-arg-types-regex",
+          "name": "With Arg Types Regex",
+          "snippet": "const WithArgTypesRegex = () => <></>;",
+          "template": [
+            "const WithArgTypesRegex = () => <></>;"
+          ],
+          "description": "Basic example showing how to configure actions parameters with `argTypesRegex`\nto automatically match event handler props."
+        },
+        "parameters-defineactionsparam--disabled-actions": {
+          "id": "parameters-defineactionsparam--disabled-actions",
+          "name": "Disabled Actions",
+          "snippet": "const DisabledActions = () => <></>;",
+          "template": [
+            "const DisabledActions = () => <></>;"
+          ],
+          "description": "Example showing how to disable actions for a story"
+        },
+        "parameters-defineactionsparam--explicit-handles": {
+          "id": "parameters-defineactionsparam--explicit-handles",
+          "name": "Explicit Handles",
+          "snippet": "const ExplicitHandles = () => <></>;",
+          "template": [
+            "const ExplicitHandles = () => <></>;"
+          ],
+          "description": "Example showing how to explicitly specify action handlers"
+        },
+        "parameters-defineactionsparam--combined-config": {
+          "id": "parameters-defineactionsparam--combined-config",
+          "name": "Combined Config",
+          "snippet": "const CombinedConfig = () => <></>;",
+          "template": [
+            "const CombinedConfig = () => <></>;"
+          ],
+          "description": "Example showing combined configuration options"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

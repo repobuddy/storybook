@@ -1,0 +1,38 @@
+{
+  "components": {
+    "parameters-definedocsparam": {
+      "id": "parameters-definedocsparam",
+      "name": "defineDocsParam",
+      "path": "./src/parameters/define_docs_param.stories.tsx",
+      "stories": {
+        "parameters-definedocsparam--js-doc": {
+          "id": "parameters-definedocsparam--js-doc",
+          "name": "JS Doc",
+          "snippet": "const JSDoc = () => <></>;",
+          "template": [
+            "const JSDoc = () => <></>;"
+          ],
+          "description": "Storybook uses JSDoc to generate documentation for the story."
+        },
+        "parameters-definedocsparam--with-story-description": {
+          "id": "parameters-definedocsparam--with-story-description",
+          "name": "With Story Description",
+          "snippet": "const WithStoryDescription = () => <></>;",
+          "template": [
+            "const WithStoryDescription = () => <></>;"
+          ]
+        },
+        "parameters-definedocsparam--source-code": {
+          "id": "parameters-definedocsparam--source-code",
+          "name": "Source Code",
+          "snippet": "const SourceCode = () => <></>;",
+          "template": [
+            "const SourceCode = () => <></>;"
+          ],
+          "description": "`docs.source.code` can be used to define the source code of the story."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

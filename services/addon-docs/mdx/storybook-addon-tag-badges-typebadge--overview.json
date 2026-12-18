@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-typebadge--overview": {
+      "id": "storybook-addon-tag-badges-typebadge--overview",
+      "name": "storybook-addon-tag-badges-typebadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-typebadge--overview": {
+          "id": "storybook-addon-tag-badges-typebadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/type_badge.mdx",
+          "title": "storybook-addon-tag-badges/typeBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/typeBadge\" />\n\n# Type badge\n\nUse the **type** badge for stories that showcase or document TypeScript types. The badge displays `<T>` with a \"TypeScript Types\" tooltip. This badge is hidden in MDX docs.\n\n## Usage\n\nAdd the `type` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['type'],\n\trender: () => <YourComponent />\n}\n```\n\nStories tagged with `type` will show the `<T>` badge in the sidebar.\n",
+          "summary": "# Type badge Use the **type** badge for stories that showcase or document TypeScript types..."
+        }
+      }
+    }
+  }
+}

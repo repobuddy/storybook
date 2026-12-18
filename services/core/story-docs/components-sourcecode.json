@@ -1,0 +1,155 @@
+{
+  "components": {
+    "components-sourcecode": {
+      "id": "components-sourcecode",
+      "name": "SourceCode",
+      "path": "./src/components/source_code.stories.tsx",
+      "import": "import { SourceCode } from '#repobuddy/storybook/preview';\nimport dedent from 'dedent';\nimport { themes } from 'storybook/theming';",
+      "stories": {
+        "components-sourcecode--basic": {
+          "id": "components-sourcecode--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <SourceCode\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <SourceCode",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-sourcecode--json": {
+          "id": "components-sourcecode--json",
+          "name": "Json",
+          "snippet": "const Json = () => (\n  <SourceCode\n    code={JSON.stringify({ name: 'repobuddy', tags: ['storybook'] }, null, 2)}\n    language=\"json\"\n  />\n);",
+          "template": [
+            "const Json = () => (\n  <SourceCode",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={JSON.stringify({ name: 'repobuddy', tags: ['storybook'] }, null, 2)}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"json\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-sourcecode--dark-theme": {
+          "id": "components-sourcecode--dark-theme",
+          "name": "Dark Theme",
+          "snippet": "const DarkTheme = () => (\n  <SourceCode\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    theme={themes.dark}\n  />\n);",
+          "template": [
+            "const DarkTheme = () => (\n  <SourceCode",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "theme",
+              "text": "\n    theme={themes.dark}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "theme"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-sourcecode--custom-test-id": {
+          "id": "components-sourcecode--custom-test-id",
+          "name": "Custom Test Id",
+          "snippet": "const CustomTestId = () => (\n  <SourceCode\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    data-testid=\"my-code\"\n  />\n);",
+          "template": [
+            "const CustomTestId = () => (\n  <SourceCode",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data-testid",
+              "text": "\n    data-testid=\"my-code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "data-testid"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

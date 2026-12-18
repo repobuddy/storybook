@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-rcbadge": {
+      "id": "storybook-addon-tag-badges-rcbadge",
+      "name": "rcBadge",
+      "path": "./src/storybook-addon-tag-badges/rc_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-rcbadge--rc-badge": {
+          "id": "storybook-addon-tag-badges-rcbadge--rc-badge",
+          "name": "Rc Badge",
+          "snippet": "const RcBadge = () => <></>;",
+          "template": [
+            "const RcBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

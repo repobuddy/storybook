@@ -1,0 +1,14 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-codeonlybadge": {
+      "id": "storybook-addon-tag-badges-codeonlybadge",
+      "path": "./src/storybook-addon-tag-badges/code_only_badge.stories.tsx",
+      "name": "codeOnlyBadge",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/storybook-addon-tag-badges/code_only_badge.stories.tsx: (5:0)\n> 5 | const meta = preview.meta({\n    | ^\n\n./src/storybook-addon-tag-badges/code_only_badge.stories.tsx:\nimport dedent from 'dedent'\nimport { showSource, withStoryCard } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'storybook-addon-tag-badges/codeOnlyBadge',\n\ttags: ['var', '!snapshot', 'version:0.11'],\n\trender: () => <></>\n})\n\nexport const CodeOnlyBadge = meta.story({\n\ttags: ['code-only'],\n\tdecorators: [\n\t\twithStoryCard({\n\t\t\tcontent: (\n\t\t\t\t<p>\n\t\t\t\t\tComponents that only exist in code, and not in design. In the sidebar it appears as <code>📝</code>.\n\t\t\t\t</p>\n\t\t\t)\n\t\t}),\n\t\tshowSource({\n\t\t\tsource: dedent`export const YourStory = {\n\t\t\t\ttags: ['code-only'],\n\t\t\t\trender: () => <YourComponent />\n\t\t\t}`\n\t\t})\n\t]\n})\n"
+      }
+    }
+  }
+}

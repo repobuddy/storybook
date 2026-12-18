@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-alphabadge": {
+      "id": "storybook-addon-tag-badges-alphabadge",
+      "name": "alphaBadge",
+      "path": "./src/storybook-addon-tag-badges/alpha_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-alphabadge--alpha-badge": {
+          "id": "storybook-addon-tag-badges-alphabadge--alpha-badge",
+          "name": "Alpha Badge",
+          "snippet": "const AlphaBadge = () => <></>;",
+          "template": [
+            "const AlphaBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

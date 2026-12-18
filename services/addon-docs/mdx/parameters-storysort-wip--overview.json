@@ -1,0 +1,18 @@
+{
+  "components": {
+    "parameters-storysort-wip--overview": {
+      "id": "parameters-storysort-wip--overview",
+      "name": "parameters-storysort-wip--overview",
+      "docs": {
+        "parameters-storysort-wip--overview": {
+          "id": "parameters-storysort-wip--overview",
+          "name": "Overview",
+          "path": "./src/parameters/story_sort_wip.mdx",
+          "title": "parameters/storySort/wip",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"parameters/storySort/wip\" />\n\n# storySort – wip\n\nA sub-path of `parameters/storySort`. `wip` sorts last among the three\nsub-paths alphabetically.\n",
+          "summary": "# storySort – wip A sub-path of `parameters/storySort`. `wip` sorts last among the three s..."
+        }
+      }
+    }
+  }
+}

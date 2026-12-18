@@ -1,0 +1,36 @@
+{
+  "components": {
+    "parameters-definetestparam": {
+      "id": "parameters-definetestparam",
+      "name": "defineTestParam",
+      "path": "./src/parameters/define_test_param.stories.tsx",
+      "stories": {
+        "parameters-definetestparam--default": {
+          "id": "parameters-definetestparam--default",
+          "name": "Default",
+          "snippet": "const Default = () => <></>;",
+          "template": [
+            "const Default = () => <></>;"
+          ]
+        },
+        "parameters-definetestparam--with-dangerously-ignore-unhandled-errors": {
+          "id": "parameters-definetestparam--with-dangerously-ignore-unhandled-errors",
+          "name": "With Dangerously Ignore Unhandled Errors",
+          "snippet": "const WithDangerouslyIgnoreUnhandledErrors = () => <></>;",
+          "template": [
+            "const WithDangerouslyIgnoreUnhandledErrors = () => <></>;"
+          ]
+        },
+        "parameters-definetestparam--minimal-config": {
+          "id": "parameters-definetestparam--minimal-config",
+          "name": "Minimal Config",
+          "snippet": "const MinimalConfig = () => <></>;",
+          "template": [
+            "const MinimalConfig = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

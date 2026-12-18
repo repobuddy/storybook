@@ -1,0 +1,14 @@
+{
+  "components": {
+    "testing-whenrunningintest": {
+      "id": "testing-whenrunningintest",
+      "path": "./src/testing/decorators/when_running_in_test.stories.tsx",
+      "name": "whenRunningInTest",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/testing/decorators/when_running_in_test.stories.tsx: (8:0)\n> 8 | const meta = preview.meta({\n    | ^\n\n./src/testing/decorators/when_running_in_test.stories.tsx:\nimport { isRunningInTest } from '@repobuddy/vitest'\nimport { expect } from 'storybook/test'\nimport { whenRunningInTest } from '#repobuddy/storybook'\nimport preview from '../../../.storybook/preview'\nimport { showSource } from '../../preview/index.ts'\nimport { ctx } from './when_running_in_text.ctx.js'\n\nconst meta = preview.meta({\n\ttitle: 'testing/whenRunningInTest',\n\ttags: ['new', 'version:1.0'],\n\tbeforeEach: () => {\n\t\tctx.isRunningInTest = () => true\n\t},\n\tdecorators: [showSource()],\n\trender: () => <></>,\n\tafterEach: () => {\n\t\tctx.isRunningInTest = isRunningInTest\n\t}\n})\n\nexport const BasicUsage = meta.story({\n\tdecorators: [\n\t\twhenRunningInTest((Story) => (\n\t\t\t<div>\n\t\t\t\t<div>Decorator will be attached when running in test</div>\n\t\t\t\t<Story />\n\t\t\t</div>\n\t\t))\n\t]\n})\n\nexport const AcceptHandler = meta.story({\n\tloaders: [() => ({ state: { counter: 0 } })],\n\tdecorators: [\n\t\twhenRunningInTest((_, { loaded: { state } }) => {\n\t\t\tstate.counter = 1\n\t\t})\n\t],\n\trender: () => <div>When passing in a handler (which returns nothing), the story will be rendered</div>,\n\tplay: async (ctx) => {\n\t\tconst {\n\t\t\tcanvas,\n\t\t\tloaded: { state }\n\t\t} = ctx\n\t\tawait expect(state.counter).toBe(1)\n\t\tawait expect(canvas.getByText(/When passing in a handler/)).toBeInTheDocument()\n\t}\n})\n\nexport const SkipDecorator = meta.story({\n\ttags: ['unit'],\n\tbeforeEach: () => {\n\t\tctx.isRunningInTest = () => false\n\t},\n\tdecorators: [\n\t\twhenRunningInTest(() => {\n\t\t\tthrow new Error('should not run')\n\t\t})\n\t],\n\trender: () => <>should not run decorator when not in test</>\n})\n"
+      }
+    }
+  }
+}

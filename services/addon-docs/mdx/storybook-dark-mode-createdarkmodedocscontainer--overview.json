@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-dark-mode-createdarkmodedocscontainer--overview": {
+      "id": "storybook-dark-mode-createdarkmodedocscontainer--overview",
+      "name": "storybook-dark-mode-createdarkmodedocscontainer--overview",
+      "docs": {
+        "storybook-dark-mode-createdarkmodedocscontainer--overview": {
+          "id": "storybook-dark-mode-createdarkmodedocscontainer--overview",
+          "name": "Overview",
+          "path": "./src/storybook-dark-mode/dark_mode_docs_container.mdx",
+          "title": "storybook-dark-mode/createDarkModeDocsContainer",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n# `createDarkModeDocsContainer`\n\n<Meta title=\"storybook-dark-mode/createDarkModeDocsContainer\" />\n\nCreates a `DocsContainer` for `storybook` that works with `@storybook-community/storybook-dark-mode`.\n\n## Usage\n\nIt can be called with no arguments to use the default themes from `storybook/theming`.\n\n```tsx\n// .storybook/preview.tsx\nimport { createDarkModeDocsContainer } from '@repobuddy/storybook/storybook-dark-mode'\n\nexport const preview: Preview = {\n\tparameters: {\n\t\tdocs: {\n\t\t\tcontainer: createDarkModeDocsContainer()\n\t\t}\n\t}\n}\n```\n\nIt can also be called with a custom themes.\n\n```tsx\ncontainer: createDarkModeDocsContainer({\n\tlight: customThemes.light,\n\tdark: customThemes.dark\n})\n```\n",
+          "summary": "# `createDarkModeDocsContainer` Creates a `DocsContainer` for `storybook` that works with ..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-playgroundbadge": {
+      "id": "storybook-addon-tag-badges-playgroundbadge",
+      "name": "playgroundBadge",
+      "path": "./src/storybook-addon-tag-badges/playground_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-playgroundbadge--playground-badge": {
+          "id": "storybook-addon-tag-badges-playgroundbadge--playground-badge",
+          "name": "Playground Badge",
+          "snippet": "const PlaygroundBadge = () => <></>;",
+          "template": [
+            "const PlaygroundBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-playgroundbadge": {
+      "id": "storybook-addon-tag-badges-playgroundbadge",
+      "path": "./src/storybook-addon-tag-badges/playground_badge.stories.tsx",
+      "name": "playgroundBadge",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/storybook-addon-tag-badges/playground_badge.stories.tsx: (5:0)\n> 5 | const meta = preview.meta({\n    | ^\n\n./src/storybook-addon-tag-badges/playground_badge.stories.tsx:\nimport dedent from 'dedent'\nimport { showSource, withStoryCard } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'storybook-addon-tag-badges/playgroundBadge',\n\ttags: ['var', 'version:2.24'],\n\trender: () => <></>\n})\n\nexport const PlaygroundBadge = meta.story({\n\ttags: ['playground'],\n\tdecorators: [\n\t\twithStoryCard({\n\t\t\tcontent: (\n\t\t\t\t<p>\n\t\t\t\t\tHigh-quality interactive playground story for users to explore and interact with the component. In the sidebar\n\t\t\t\t\tit appears as <code>▶️</code>.\n\t\t\t\t</p>\n\t\t\t)\n\t\t}),\n\t\tshowSource({\n\t\t\tsource: dedent`export const Playground: Story = {\n\t\t\t\ttags: ['playground'],\n\t\t\t\trender: () => <YourComponentWithControls />\n\t\t\t}`\n\t\t})\n\t]\n})\n"
+      }
+    }
+  }
+}

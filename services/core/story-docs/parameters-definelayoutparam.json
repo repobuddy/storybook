@@ -1,0 +1,36 @@
+{
+  "components": {
+    "parameters-definelayoutparam": {
+      "id": "parameters-definelayoutparam",
+      "name": "defineLayoutParam",
+      "path": "./src/parameters/define_layout_param.stories.tsx",
+      "stories": {
+        "parameters-definelayoutparam--padded": {
+          "id": "parameters-definelayoutparam--padded",
+          "name": "Padded",
+          "snippet": "const Padded = () => <div>Story with padded layout</div>;",
+          "template": [
+            "const Padded = () => <div>Story with padded layout</div>;"
+          ]
+        },
+        "parameters-definelayoutparam--fullscreen": {
+          "id": "parameters-definelayoutparam--fullscreen",
+          "name": "Fullscreen",
+          "snippet": "const Fullscreen = () => <div>Story with fullscreen layout</div>;",
+          "template": [
+            "const Fullscreen = () => <div>Story with fullscreen layout</div>;"
+          ]
+        },
+        "parameters-definelayoutparam--centered": {
+          "id": "parameters-definelayoutparam--centered",
+          "name": "Centered",
+          "snippet": "const Centered = () => <div>Story with centered layout</div>;",
+          "template": [
+            "const Centered = () => <div>Story with centered layout</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

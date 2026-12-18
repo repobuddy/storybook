@@ -1,0 +1,14 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-outdatedbadge": {
+      "id": "storybook-addon-tag-badges-outdatedbadge",
+      "path": "./src/storybook-addon-tag-badges/outdated_badge.stories.tsx",
+      "name": "outdatedBadge",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/storybook-addon-tag-badges/outdated_badge.stories.tsx: (5:0)\n> 5 | const meta = preview.meta({\n    | ^\n\n./src/storybook-addon-tag-badges/outdated_badge.stories.tsx:\nimport dedent from 'dedent'\nimport { showSource, withStoryCard } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'storybook-addon-tag-badges/outdatedBadge',\n\ttags: ['var', '!snapshot', 'version:0.11'],\n\trender: () => <></>\n})\n\nexport const OutdatedBadge = meta.story({\n\ttags: ['outdated'],\n\tdecorators: [\n\t\twithStoryCard({\n\t\t\tcontent: (\n\t\t\t\t<p>\n\t\t\t\t\tComponents with design changes that weren't yet implemented, which can incur extra development costs to your\n\t\t\t\t\tusers. In the sidebar it appears as <code>⚠️</code>.\n\t\t\t\t</p>\n\t\t\t)\n\t\t}),\n\t\tshowSource({\n\t\t\tsource: dedent`export const YourStory = {\n\t\t\t\ttags: ['outdated'],\n\t\t\t\trender: () => <YourComponent />\n\t\t\t}`\n\t\t})\n\t]\n})\n"
+      }
+    }
+  }
+}

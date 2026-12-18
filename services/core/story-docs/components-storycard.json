@@ -1,0 +1,488 @@
+{
+  "components": {
+    "components-storycard": {
+      "id": "components-storycard",
+      "name": "StoryCard",
+      "path": "./src/components/story_card.stories.tsx",
+      "import": "import { StoryCard } from '#repobuddy/storybook/preview';",
+      "stories": {
+        "components-storycard--basic-usage": {
+          "id": "components-storycard--basic-usage",
+          "name": "Basic Usage",
+          "snippet": "const BasicUsage = () => (\n  <StoryCard>\n    This is a basic story card with default info status.\n  </StoryCard>\n);",
+          "template": [
+            "const BasicUsage = () => (\n  <StoryCard",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a basic story card with default info status.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--with-title": {
+          "id": "components-storycard--with-title",
+          "name": "title: provided",
+          "snippet": "const WithTitle = () => (\n  <StoryCard title=\"Card Title\">\n    This card has a title displayed as a heading.\n  </StoryCard>\n);",
+          "template": [
+            "const WithTitle = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Card Title\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This card has a title displayed as a heading.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--status-error": {
+          "id": "components-storycard--status-error",
+          "name": "status: error",
+          "snippet": "const StatusError = () => (\n  <StoryCard status=\"error\" title=\"Error Card\">\n    This card displays an error status with red background styling.\n  </StoryCard>\n);",
+          "template": [
+            "const StatusError = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Error Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This card displays an error status with red background styling.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--status-warn": {
+          "id": "components-storycard--status-warn",
+          "name": "status: warn",
+          "snippet": "const StatusWarn = () => (\n  <StoryCard status=\"warn\" title=\"Warning Card\">\n    This card displays a warning status with yellow background styling.\n  </StoryCard>\n);",
+          "template": [
+            "const StatusWarn = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"warn\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Warning Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This card displays a warning status with yellow background styling.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--status-info": {
+          "id": "components-storycard--status-info",
+          "name": "status: info",
+          "snippet": "const StatusInfo = () => (\n  <StoryCard status=\"info\" title=\"Info Card\">\n    This card displays an info status with blue background styling.\n  </StoryCard>\n);",
+          "template": [
+            "const StatusInfo = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Info Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This card displays an info status with blue background styling.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--appearance-error": {
+          "id": "components-storycard--appearance-error",
+          "name": "appearance: error",
+          "snippet": "const AppearanceError = () => (\n  <StoryCard appearance=\"error\" title=\"Error Card\">\n    Use appearance=\"error\" when the card conveys a failure or critical message.\n  </StoryCard>\n);",
+          "template": [
+            "const AppearanceError = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"error\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Error Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appearance",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Use appearance=\"error\" when the card conveys a failure or critical message.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--appearance-warn": {
+          "id": "components-storycard--appearance-warn",
+          "name": "appearance: warn",
+          "snippet": "const AppearanceWarn = () => (\n  <StoryCard appearance=\"warn\" title=\"Warning Card\">\n    Use appearance=\"warn\" when the card conveys a caution or deprecation.\n  </StoryCard>\n);",
+          "template": [
+            "const AppearanceWarn = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"warn\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Warning Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appearance",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Use appearance=\"warn\" when the card conveys a caution or deprecation.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--appearance-info": {
+          "id": "components-storycard--appearance-info",
+          "name": "appearance: info",
+          "snippet": "const AppearanceInfo = () => (\n  <StoryCard appearance=\"info\" title=\"Info Card\">\n    Use appearance=\"info\" for neutral context or tips (default).\n  </StoryCard>\n);",
+          "template": [
+            "const AppearanceInfo = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"info\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Info Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appearance",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Use appearance=\"info\" for neutral context or tips (default).",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--appearance-source": {
+          "id": "components-storycard--appearance-source",
+          "name": "appearance: source",
+          "snippet": "const AppearanceSource = () => (\n  <StoryCard appearance=\"source\" title=\"Source Card\">\n    Use appearance=\"source\" for code/source blocks that should blend in.\n  </StoryCard>\n);",
+          "template": [
+            "const AppearanceSource = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"source\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Source Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appearance",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Use appearance=\"source\" for code/source blocks that should blend in.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--appearance-output": {
+          "id": "components-storycard--appearance-output",
+          "name": "appearance: output",
+          "snippet": "const AppearanceOutput = () => (\n  <StoryCard appearance=\"output\" title=\"Output Card\">\n    Use appearance=\"output\" for results or success feedback.\n  </StoryCard>\n);",
+          "template": [
+            "const AppearanceOutput = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": " appearance=\"output\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Output Card\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "appearance",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Use appearance=\"output\" for results or success feedback.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--with-complex-content": {
+          "id": "components-storycard--with-complex-content",
+          "name": "children: complex content",
+          "snippet": "const WithComplexContent = () => (\n\t<StoryCard title=\"Complex Content Example\">\n\t\t<div className=\"rbsb:flex rbsb:flex-col rbsb:gap-2\">\n\t\t\t<p>This card contains multiple elements:</p>\n\t\t\t<ul className=\"rbsb:list-disc rbsb:list-inside rbsb:ml-4\">\n\t\t\t\t<li>List item one</li>\n\t\t\t\t<li>List item two</li>\n\t\t\t\t<li>List item three</li>\n\t\t\t</ul>\n\t\t\t<button\n\t\t\t\ttype=\"button\"\n\t\t\t\tclassName=\"rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:px-4 rbsb:py-2 rbsb:self-start\"\n\t\t\t>\n\t\t\t\tAction Button\n\t\t\t</button>\n\t\t</div>\n\t</StoryCard>\n);",
+          "template": [
+            "const WithComplexContent = () => (\n\t<StoryCard title=\"Complex Content Example\">\n\t\t<div className=\"rbsb:flex rbsb:flex-col rbsb:gap-2\">\n\t\t\t<p>This card contains multiple elements:</p>\n\t\t\t<ul className=\"rbsb:list-disc rbsb:list-inside rbsb:ml-4\">\n\t\t\t\t<li>List item one</li>\n\t\t\t\t<li>List item two</li>\n\t\t\t\t<li>List item three</li>\n\t\t\t</ul>\n\t\t\t<button\n\t\t\t\ttype=\"button\"\n\t\t\t\tclassName=\"rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:px-4 rbsb:py-2 rbsb:self-start\"\n\t\t\t>\n\t\t\t\tAction Button\n\t\t\t</button>\n\t\t</div>\n\t</StoryCard>\n);"
+          ]
+        },
+        "components-storycard--custom-class-name": {
+          "id": "components-storycard--custom-class-name",
+          "name": "className: custom",
+          "snippet": "const CustomClassName = () => (\n  <StoryCard\n    title=\"Custom Styled Card\"\n    className=\"rbsb:border-2 rbsb:border-sky-500\"\n  >\n    This card has custom border styling applied via className.\n  </StoryCard>\n);",
+          "template": [
+            "const CustomClassName = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Custom Styled Card\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"rbsb:border-2 rbsb:border-sky-500\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This card has custom border styling applied via className.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        },
+        "components-storycard--custom-class-name-function": {
+          "id": "components-storycard--custom-class-name-function",
+          "name": "className: function",
+          "snippet": "const CustomClassNameFunction = () => (\n\t<StoryCard\n\t\ttitle=\"Function-based className\"\n\t\tappearance=\"warn\"\n\t\tclassName={({ appearance, defaultClassName }) => {\n\t\t\tconst borderColor = appearance === 'warn' ? 'rbsb:border-yellow-500' : 'rbsb:border-gray-500'\n\t\t\treturn `${defaultClassName} rbsb:border-2 ${borderColor} rbsb:shadow-lg`\n\t\t}}\n\t>\n\t\tThis card uses a function to compute className based on the card state.\n\t</StoryCard>\n);",
+          "template": [
+            "const CustomClassNameFunction = () => (\n\t<StoryCard\n\t\ttitle=\"Function-based className\"\n\t\tappearance=\"warn\"\n\t\tclassName={({ appearance, defaultClassName }) => {\n\t\t\tconst borderColor = appearance === 'warn' ? 'rbsb:border-yellow-500' : 'rbsb:border-gray-500'\n\t\t\treturn `${defaultClassName} rbsb:border-2 ${borderColor} rbsb:shadow-lg`\n\t\t}}\n\t>\n\t\tThis card uses a function to compute className based on the card state.\n\t</StoryCard>\n);"
+          ]
+        },
+        "components-storycard--data-test-id": {
+          "id": "components-storycard--data-test-id",
+          "name": "data-testid",
+          "snippet": "const DataTestId = () => (\n  <StoryCard data-testid=\"story-card-example\" title=\"Card with data-testid\">\n    This card has data-testid=\"story-card-example\" on the root section for testing.\n  </StoryCard>\n);",
+          "template": [
+            "const DataTestId = () => (\n  <StoryCard",
+            {
+              "kind": "attr",
+              "arg": "data-testid",
+              "text": " data-testid=\"story-card-example\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Card with data-testid\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "data-testid",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This card has data-testid=\"story-card-example\" on the root section for testing.",
+              "space": "\n    "
+            },
+            "\n  </StoryCard>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

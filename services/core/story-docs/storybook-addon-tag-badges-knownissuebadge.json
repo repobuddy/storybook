@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-knownissuebadge": {
+      "id": "storybook-addon-tag-badges-knownissuebadge",
+      "name": "knownIssueBadge",
+      "path": "./src/storybook-addon-tag-badges/known_issue_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-knownissuebadge--known-issue-badge": {
+          "id": "storybook-addon-tag-badges-knownissuebadge--known-issue-badge",
+          "name": "Known Issue Badge",
+          "snippet": "const KnownIssueBadge = () => <></>;",
+          "template": [
+            "const KnownIssueBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

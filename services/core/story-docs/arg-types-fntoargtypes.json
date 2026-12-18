@@ -1,0 +1,28 @@
+{
+  "components": {
+    "arg-types-fntoargtypes": {
+      "id": "arg-types-fntoargtypes",
+      "name": "FnToArgTypes",
+      "path": "./src/arg-types/fn-to-arg.types.stories.tsx",
+      "stories": {
+        "arg-types-fntoargtypes--basic-usage": {
+          "id": "arg-types-fntoargtypes--basic-usage",
+          "name": "Basic Usage",
+          "snippet": "const BasicUsage = () => <></>;",
+          "template": [
+            "const BasicUsage = () => <></>;"
+          ]
+        },
+        "arg-types-fntoargtypes--variadic-function": {
+          "id": "arg-types-fntoargtypes--variadic-function",
+          "name": "Variadic Function",
+          "snippet": "const VariadicFunction = () => <></>;",
+          "template": [
+            "const VariadicFunction = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

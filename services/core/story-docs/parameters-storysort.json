@@ -1,0 +1,52 @@
+{
+  "components": {
+    "parameters-storysort": {
+      "id": "parameters-storysort",
+      "name": "storySort",
+      "path": "./src/parameters/story_sort.stories.tsx",
+      "stories": {
+        "parameters-storysort--basic-usage": {
+          "id": "parameters-storysort--basic-usage",
+          "name": "Basic Usage",
+          "snippet": "const BasicUsage = () => <></>;",
+          "template": [
+            "const BasicUsage = () => <></>;"
+          ]
+        },
+        "parameters-storysort--order-only": {
+          "id": "parameters-storysort--order-only",
+          "name": "Order Only",
+          "snippet": "const OrderOnly = () => <></>;",
+          "template": [
+            "const OrderOnly = () => <></>;"
+          ]
+        },
+        "parameters-storysort--tag-only": {
+          "id": "parameters-storysort--tag-only",
+          "name": "Tag Only",
+          "snippet": "const TagOnly = () => <></>;",
+          "template": [
+            "const TagOnly = () => <></>;"
+          ]
+        },
+        "parameters-storysort--nested-order": {
+          "id": "parameters-storysort--nested-order",
+          "name": "Nested Order",
+          "snippet": "const NestedOrder = () => <></>;",
+          "template": [
+            "const NestedOrder = () => <></>;"
+          ]
+        },
+        "parameters-storysort--wildcard-positioning": {
+          "id": "parameters-storysort--wildcard-positioning",
+          "name": "Wildcard Positioning",
+          "snippet": "const WildcardPositioning = () => <></>;",
+          "template": [
+            "const WildcardPositioning = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

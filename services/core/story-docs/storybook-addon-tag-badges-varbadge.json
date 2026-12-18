@@ -1,0 +1,28 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-varbadge": {
+      "id": "storybook-addon-tag-badges-varbadge",
+      "name": "varBadge",
+      "path": "./src/storybook-addon-tag-badges/var_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-varbadge--var-badge": {
+          "id": "storybook-addon-tag-badges-varbadge--var-badge",
+          "name": "Variable Badge",
+          "snippet": "const VarBadge = () => <></>;",
+          "template": [
+            "const VarBadge = () => <></>;"
+          ]
+        },
+        "storybook-addon-tag-badges-varbadge--dummy-story": {
+          "id": "storybook-addon-tag-badges-varbadge--dummy-story",
+          "name": "Dummy Story",
+          "snippet": "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;",
+          "template": [
+            "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

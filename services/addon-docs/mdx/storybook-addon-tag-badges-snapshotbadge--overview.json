@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-snapshotbadge--overview": {
+      "id": "storybook-addon-tag-badges-snapshotbadge--overview",
+      "name": "storybook-addon-tag-badges-snapshotbadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-snapshotbadge--overview": {
+          "id": "storybook-addon-tag-badges-snapshotbadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/snapshot_badge.mdx",
+          "title": "storybook-addon-tag-badges/snapshotBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/snapshotBadge\" />\n\n# Snapshot badge\n\nUse the **snapshot** badge for stories with snapshot tests. The badge displays 📸 with a \"Snapshot Test\" tooltip. It is shown in the toolbar on the story canvas, not in the sidebar.\n\n## Usage\n\nAdd the `snapshot` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['snapshot'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Snapshot badge Use the **snapshot** badge for stories with snapshot tests. The badge dis..."
+        }
+      }
+    }
+  }
+}

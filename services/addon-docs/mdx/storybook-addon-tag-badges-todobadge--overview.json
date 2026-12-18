@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-todobadge--overview": {
+      "id": "storybook-addon-tag-badges-todobadge--overview",
+      "name": "storybook-addon-tag-badges-todobadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-todobadge--overview": {
+          "id": "storybook-addon-tag-badges-todobadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/todo_badge.mdx",
+          "title": "storybook-addon-tag-badges/todoBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/todoBadge\" />\n\n# Todo badge\n\nUse the **todo** badge for stories marked as todo or incomplete. The badge displays 📋 with a \"Todo\" tooltip.\n\n## Usage\n\nAdd the `todo` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['todo'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Todo badge Use the **todo** badge for stories marked as todo or incomplete. The badge di..."
+        }
+      }
+    }
+  }
+}

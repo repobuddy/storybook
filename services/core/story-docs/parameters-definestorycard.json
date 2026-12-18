@@ -1,0 +1,84 @@
+{
+  "components": {
+    "parameters-definestorycard": {
+      "id": "parameters-definestorycard",
+      "name": "defineStoryCard",
+      "path": "./src/parameters/define_story_card_param.stories.tsx",
+      "stories": {
+        "parameters-definestorycard--with-title-and-content": {
+          "id": "parameters-definestorycard--with-title-and-content",
+          "name": "With Title And Content",
+          "snippet": "const WithTitleAndContent = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithTitleAndContent = () => <p>This is the story content</p>;"
+          ],
+          "description": "Basic example showing how to configure story card parameters with title and content."
+        },
+        "parameters-definestorycard--with-story-description": {
+          "id": "parameters-definestorycard--with-story-description",
+          "name": "With Story Description",
+          "snippet": "const WithStoryDescription = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithStoryDescription = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing how to use story card with automatic content from story description."
+        },
+        "parameters-definestorycard--with-error-status": {
+          "id": "parameters-definestorycard--with-error-status",
+          "name": "With Error Status",
+          "snippet": "const WithErrorStatus = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithErrorStatus = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing error status card."
+        },
+        "parameters-definestorycard--with-warn-status": {
+          "id": "parameters-definestorycard--with-warn-status",
+          "name": "With Warn Status",
+          "snippet": "const WithWarnStatus = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithWarnStatus = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing warn status card."
+        },
+        "parameters-definestorycard--with-info-status": {
+          "id": "parameters-definestorycard--with-info-status",
+          "name": "With Info Status",
+          "snippet": "const WithInfoStatus = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithInfoStatus = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing info status card (default)."
+        },
+        "parameters-definestorycard--with-custom-class-name": {
+          "id": "parameters-definestorycard--with-custom-class-name",
+          "name": "With Custom Class Name",
+          "snippet": "const WithCustomClassName = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithCustomClassName = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing custom className string."
+        },
+        "parameters-definestorycard--with-class-name-function": {
+          "id": "parameters-definestorycard--with-class-name-function",
+          "name": "With Class Name Function",
+          "snippet": "const WithClassNameFunction = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithClassNameFunction = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing className function."
+        },
+        "parameters-definestorycard--decorator-props-override": {
+          "id": "parameters-definestorycard--decorator-props-override",
+          "name": "Decorator Props Override",
+          "snippet": "const DecoratorPropsOverride = () => <p>This is the story content</p>;",
+          "template": [
+            "const DecoratorPropsOverride = () => <p>This is the story content</p>;"
+          ],
+          "description": "Example showing that decorator props override parameter values."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

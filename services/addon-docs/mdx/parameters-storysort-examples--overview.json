@@ -1,0 +1,18 @@
+{
+  "components": {
+    "parameters-storysort-examples--overview": {
+      "id": "parameters-storysort-examples--overview",
+      "name": "parameters-storysort-examples--overview",
+      "docs": {
+        "parameters-storysort-examples--overview": {
+          "id": "parameters-storysort-examples--overview",
+          "name": "Overview",
+          "path": "./src/parameters/story_sort_examples.mdx",
+          "title": "parameters/storySort/examples",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"parameters/storySort/examples\" />\n\n# storySort – examples\n\nA sub-path of `parameters/storySort`. All three sub-paths (`examples`,\n`migration`, `wip`) are unlisted in the `order` array, so\n`method: 'alphabetical'` sorts them by name. `examples` sorts first.\n",
+          "summary": "# storySort – examples A sub-path of `parameters/storySort`. All three sub-paths (`example..."
+        }
+      }
+    }
+  }
+}

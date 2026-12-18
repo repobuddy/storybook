@@ -1,0 +1,14 @@
+{
+  "components": {
+    "parameters-definelayoutparam": {
+      "id": "parameters-definelayoutparam",
+      "path": "./src/parameters/define_layout_param.stories.tsx",
+      "name": "defineLayoutParam",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/parameters/define_layout_param.stories.tsx: (4:0)\n> 4 | const meta = preview.meta({\n    | ^\n\n./src/parameters/define_layout_param.stories.tsx:\nimport { defineLayoutParam } from '#repobuddy/storybook'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'parameters/defineLayoutParam',\n\ttags: ['func', 'new', 'version:1.0']\n})\n\nexport const Padded = meta.story({\n\tparameters: defineLayoutParam('padded'),\n\trender: () => <div>Story with padded layout</div>\n})\n\nexport const Fullscreen = meta.story({\n\tparameters: defineLayoutParam('fullscreen'),\n\trender: () => <div>Story with fullscreen layout</div>\n})\n\nexport const Centered = meta.story({\n\tparameters: defineLayoutParam('centered'),\n\trender: () => <div>Story with centered layout</div>\n})\n"
+      }
+    }
+  }
+}
