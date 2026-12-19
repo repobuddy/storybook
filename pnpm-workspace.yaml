@@ -49,20 +49,6 @@ minimumReleaseAgeExclude:
   - '@mocktomata/*'
   - '@repobuddy/*'
   - '@unional/*'
-  # min-release-age: exempt storybook@11.0.0 until 2026-12-02T16:00:00Z
-  - 'storybook@11.0.0'
-  # min-release-age: exempt @storybook/addon-a11y@11.0.0 until 2026-12-02T16:00:00Z
-  - '@storybook/addon-a11y@11.0.0'
-  # min-release-age: exempt @storybook/addon-docs@11.0.0 until 2026-12-02T16:00:00Z
-  - '@storybook/addon-docs@11.0.0'
-  # min-release-age: exempt @storybook/addon-vitest@11.0.0 until 2026-12-02T16:00:00Z
-  - '@storybook/addon-vitest@11.0.0'
-  # min-release-age: exempt @storybook/builder-vite@11.0.0 until 2026-12-02T16:00:00Z
-  - '@storybook/builder-vite@11.0.0'
-  # min-release-age: exempt @storybook/react-vite@11.0.0 until 2026-12-02T16:00:00Z
-  - '@storybook/react-vite@11.0.0'
-  # min-release-age: exempt @storybook/react@11.0.0 until 2026-12-02T16:00:00Z
-  - '@storybook/react@11.0.0'
 overrides:
   # GHSA: Rollup 4 arbitrary file write via path traversal, fixed in 4.59.0.
   # rollup is only here as @storybook/csf-plugin's optional `*` peer, so no
