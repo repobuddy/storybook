@@ -297,7 +297,7 @@ importers:
         version: 0.7.1
       htmlfy:
         specifier: ^1.0.0
-        version: 1.1.0
+        version: 1.1.1
       tailwind-merge:
         specifier: ^3.4.0
         version: 3.7.2
@@ -2383,8 +2383,8 @@ packages:
   hookable@6.1.2:
     resolution: {integrity: sha512-+abwxtiEA52GCVIsQqut3S/uKTbUwYIp4Pe/vv+6py5XiXBCqMZHg6pA6Y5qhgLSEys0/cYuPbO0z1QFj5ZCmg==}
 
-  htmlfy@1.1.0:
-    resolution: {integrity: sha512-aZQ5csyoiWd/uOPEtEk7q0c0nR/IbdRELketf9t3c5ZAKlltisQHd1z/iwN5RRI2sgKpUGUc+rkEIA250G9PRQ==}
+  htmlfy@1.1.1:
+    resolution: {integrity: sha512-ou9PN0OhZDcrTwbqykMmrZ3PnJtsYsRhNwGfQv33aIhuSqmZmtFnZ9vvuGKv+0gG+b0e+43hcbGUy+BcrD84cg==}
 
   human-id@4.2.2:
     resolution: {integrity: sha512-Z+8unD6em/MJwyrkWQ2M3wygRGI1+MztbutiNwk1DCuEPXOZRWGjtcMPZYP1exY9iNZMhd7ZOSMQSo9WYtiQRw==}
@@ -4705,7 +4705,7 @@ snapshots:
 
   hookable@6.1.2: {}
 
-  htmlfy@1.1.0: {}
+  htmlfy@1.1.1: {}
 
   human-id@4.2.2: {}
 
