@@ -1,4 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{_ as t,g as n,gt as r,h as i,v as a}from"./iframe-DuaxvtQe.js";function o(e){let t={code:`code`,h1:`h1`,p:`p`,...a(),...e.components};return c.jsxs(c.Fragment,{children:[c.jsx(i,{title:`parameters/storySort/migration`}),`
-`,c.jsx(t.h1,{id:`storysort--migration`,children:`storySort – migration`}),`
-`,c.jsxs(t.p,{children:[`A sub-path of `,c.jsx(t.code,{children:`parameters/storySort`}),`. Sorts after `,c.jsx(t.code,{children:`examples`}),` and before
-`,c.jsx(t.code,{children:`wip`}),` alphabetically.`]})]})}function s(e={}){let{wrapper:t}={...a(),...e.components};return t?c.jsx(t,{...e,children:c.jsx(o,{...e})}):o(e)}var c;function l(){return(l=e((()=>{c=r(),t(),n()})))()}l();export{s as default};

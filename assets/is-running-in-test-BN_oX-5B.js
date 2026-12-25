@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";function t(){return!globalThis.window||globalThis.EdgeRuntime||function(){let n=globalThis;return!!n.__vitest_browser__||!!n.__vitest_worker__}()?!0:/StorybookTestRunner|jsdom|HappyDOM|HeadlessChrome/.test(window.navigator.userAgent)}function e(){return(e=n((()=>{})))()}export{t as n,e as t};
