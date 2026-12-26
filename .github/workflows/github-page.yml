@@ -4,7 +4,9 @@ on:
 jobs:
   docgen:
     permissions:
-      contents: write
-    uses: repobuddy/.github/.github/workflows/pnpm-docs.yml@v2
+      contents: write # push to gh-pages
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-deploy.yml@v2
     with:
       publish-dir: ./libs/storybook/storybook-static
+      build-command: pnpm build && pnpm build:doc
+      node-version: 26
