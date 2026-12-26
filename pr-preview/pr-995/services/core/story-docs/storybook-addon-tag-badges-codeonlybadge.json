@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-codeonlybadge": {
+      "id": "storybook-addon-tag-badges-codeonlybadge",
+      "name": "codeOnlyBadge",
+      "path": "./src/storybook-addon-tag-badges/code_only_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-codeonlybadge--code-only-badge": {
+          "id": "storybook-addon-tag-badges-codeonlybadge--code-only-badge",
+          "name": "Code Only Badge",
+          "snippet": "const CodeOnlyBadge = () => <></>;",
+          "template": [
+            "const CodeOnlyBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

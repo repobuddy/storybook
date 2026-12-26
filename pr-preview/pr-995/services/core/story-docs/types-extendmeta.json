@@ -1,0 +1,20 @@
+{
+  "components": {
+    "types-extendmeta": {
+      "id": "types-extendmeta",
+      "name": "ExtendMeta",
+      "path": "./src/types/extends_meta.stories.tsx",
+      "stories": {
+        "types-extendmeta--extends-tag-literals": {
+          "id": "types-extendmeta--extends-tag-literals",
+          "name": "Extends Tag Literals",
+          "snippet": "const ExtendsTagLiterals = () => <></>;",
+          "template": [
+            "const ExtendsTagLiterals = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
