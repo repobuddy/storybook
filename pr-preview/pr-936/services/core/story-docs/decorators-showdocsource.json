@@ -1,0 +1,132 @@
+{
+  "components": {
+    "decorators-showdocsource": {
+      "id": "decorators-showdocsource",
+      "name": "showDocSource",
+      "path": "./src/decorators/show_doc_source.stories.tsx",
+      "stories": {
+        "decorators-showdocsource--show-docs-source-code": {
+          "id": "decorators-showdocsource--show-docs-source-code",
+          "name": "Show Docs Source Code",
+          "snippet": "const ShowDocsSourceCode = () => <DemoComponent text=\"Hello World\" />;",
+          "template": [
+            "const ShowDocsSourceCode = () => <DemoComponent text=\"Hello World\" />;"
+          ]
+        },
+        "decorators-showdocsource--show-story-source": {
+          "id": "decorators-showdocsource--show-story-source",
+          "name": "Show Story Source",
+          "snippet": "const ShowStorySource = () => <DemoComponent text=\"Hello World\" />;",
+          "template": [
+            "const ShowStorySource = () => <DemoComponent text=\"Hello World\" />;"
+          ]
+        },
+        "decorators-showdocsource--with-language-json": {
+          "id": "decorators-showdocsource--with-language-json",
+          "name": "With docs.source.language: json",
+          "snippet": "const WithLanguageJson = () => <></>;",
+          "template": [
+            "const WithLanguageJson = () => <></>;"
+          ]
+        },
+        "decorators-showdocsource--with-language-md": {
+          "id": "decorators-showdocsource--with-language-md",
+          "name": "With docs.source.language: md",
+          "snippet": "const WithLanguageMd = () => <></>;",
+          "template": [
+            "const WithLanguageMd = () => <></>;"
+          ]
+        },
+        "decorators-showdocsource--with-docs-theme": {
+          "id": "decorators-showdocsource--with-docs-theme",
+          "name": "With docs.theme: dark",
+          "snippet": "const WithDocsTheme = () => <></>;",
+          "template": [
+            "const WithDocsTheme = () => <></>;"
+          ]
+        },
+        "decorators-showdocsource--show-docs-source": {
+          "id": "decorators-showdocsource--show-docs-source",
+          "name": "showOriginalSource: true",
+          "snippet": "const ShowDocsSource = () => <></>;",
+          "template": [
+            "const ShowDocsSource = () => <></>;"
+          ]
+        },
+        "decorators-showdocsource--with-class-name-string": {
+          "id": "decorators-showdocsource--with-class-name-string",
+          "name": "className: string",
+          "snippet": "const WithClassNameString = () => <DemoComponent text=\"Custom border and shadow\" />;",
+          "template": [
+            "const WithClassNameString = () => <DemoComponent text=\"Custom border and shadow\" />;"
+          ]
+        },
+        "decorators-showdocsource--with-class-name-function": {
+          "id": "decorators-showdocsource--with-class-name-function",
+          "name": "className: function",
+          "snippet": "const WithClassNameFunction = () => <DemoComponent text=\"Function-based styling\" />;",
+          "template": [
+            "const WithClassNameFunction = () => <DemoComponent text=\"Function-based styling\" />;"
+          ]
+        },
+        "decorators-showdocsource--with-class-name-conditional": {
+          "id": "decorators-showdocsource--with-class-name-conditional",
+          "name": "className: conditional function",
+          "snippet": "const WithClassNameConditional = () => <DemoComponent text=\"Conditional styling with function\" />;",
+          "template": [
+            "const WithClassNameConditional = () => <DemoComponent text=\"Conditional styling with function\" />;"
+          ]
+        },
+        "decorators-showdocsource--with-source-string": {
+          "id": "decorators-showdocsource--with-source-string",
+          "name": "source: string",
+          "snippet": "const WithSourceString = () => <DemoComponent text=\"Hello World\" />;",
+          "template": [
+            "const WithSourceString = () => <DemoComponent text=\"Hello World\" />;"
+          ]
+        },
+        "decorators-showdocsource--with-source-function": {
+          "id": "decorators-showdocsource--with-source-function",
+          "name": "source: function",
+          "snippet": "const WithSourceFunction = () => <DemoComponent text=\"Hello World\" />;",
+          "template": [
+            "const WithSourceFunction = () => <DemoComponent text=\"Hello World\" />;"
+          ]
+        },
+        "decorators-showdocsource--placement-before": {
+          "id": "decorators-showdocsource--placement-before",
+          "name": "placement: 'before'",
+          "snippet": "const PlacementBefore = () => <DemoComponent text=\"Rendered below the source\" />;",
+          "template": [
+            "const PlacementBefore = () => <DemoComponent text=\"Rendered below the source\" />;"
+          ]
+        },
+        "decorators-showdocsource--two-show-doc-source-before": {
+          "id": "decorators-showdocsource--two-show-doc-source-before",
+          "name": "two showDocSource (placement: 'before')",
+          "snippet": "const TwoShowDocSourceBefore = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const TwoShowDocSourceBefore = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showdocsource--two-show-doc-source-after": {
+          "id": "decorators-showdocsource--two-show-doc-source-after",
+          "name": "two showDocSource (placement: 'after' / default)",
+          "snippet": "const TwoShowDocSourceAfter = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const TwoShowDocSourceAfter = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        },
+        "decorators-showdocsource--two-with-story-card-two-show-doc-source": {
+          "id": "decorators-showdocsource--two-with-story-card-two-show-doc-source",
+          "name": "two withStoryCard + two showDocSource",
+          "snippet": "const TwoWithStoryCardTwoShowDocSource = () => <DemoComponent text=\"Story content\" />;",
+          "template": [
+            "const TwoWithStoryCardTwoShowDocSource = () => <DemoComponent text=\"Story content\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

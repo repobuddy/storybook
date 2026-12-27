@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-knownissuebadge--overview": {
+      "id": "storybook-addon-tag-badges-knownissuebadge--overview",
+      "name": "storybook-addon-tag-badges-knownissuebadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-knownissuebadge--overview": {
+          "id": "storybook-addon-tag-badges-knownissuebadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/known_issue_badge.mdx",
+          "title": "storybook-addon-tag-badges/knownIssueBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/knownIssueBadge\" />\n\n# Known issue badge\n\nUse the **known-issue** badge to mark a story that documents a known, accepted issue and is therefore expected to fail its tests, such as an a11y story that demonstrates a color contrast problem that has not been fixed yet. The badge displays 🩹 with a \"Known Issue\" tooltip.\n\nUse `bug` (🐛) instead when the story reproduces a defect that is meant to be fixed, and `known-issue` when the failure is acknowledged and left in place as documentation.\n\n## Usage\n\nAdd the `known-issue` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['known-issue'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Known issue badge Use the **known-issue** badge to mark a story that documents a known, ..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";import{_ as t,g as e,gt as r,h as i,v as a}from"./iframe-DalNCgxo.js";function o(n){let t={code:`code`,h1:`h1`,p:`p`,...a(),...n.components};return c.jsxs(c.Fragment,{children:[c.jsx(i,{title:`parameters/storySort/examples`}),`
+`,c.jsx(t.h1,{id:`storysort--examples`,children:`storySort – examples`}),`
+`,c.jsxs(t.p,{children:[`A sub-path of `,c.jsx(t.code,{children:`parameters/storySort`}),`. All three sub-paths (`,c.jsx(t.code,{children:`examples`}),`,
+`,c.jsx(t.code,{children:`migration`}),`, `,c.jsx(t.code,{children:`wip`}),`) are unlisted in the `,c.jsx(t.code,{children:`order`}),` array, so
+`,c.jsx(t.code,{children:`method: 'alphabetical'`}),` sorts them by name. `,c.jsx(t.code,{children:`examples`}),` sorts first.`]})]})}function s(n={}){let{wrapper:t}={...a(),...n.components};return t?c.jsx(t,{...n,children:c.jsx(o,{...n})}):o(n)}var c;function l(){return(l=n((()=>{c=r(),t(),e()})))()}l();export{s as default};

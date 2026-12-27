@@ -1,0 +1,28 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-functionbadge": {
+      "id": "storybook-addon-tag-badges-functionbadge",
+      "name": "functionBadge",
+      "path": "./src/storybook-addon-tag-badges/function_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-functionbadge--function-badge": {
+          "id": "storybook-addon-tag-badges-functionbadge--function-badge",
+          "name": "Function Badge",
+          "snippet": "const FunctionBadge = () => <></>;",
+          "template": [
+            "const FunctionBadge = () => <></>;"
+          ]
+        },
+        "storybook-addon-tag-badges-functionbadge--dummy-story": {
+          "id": "storybook-addon-tag-badges-functionbadge--dummy-story",
+          "name": "Dummy Story",
+          "snippet": "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;",
+          "template": [
+            "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
