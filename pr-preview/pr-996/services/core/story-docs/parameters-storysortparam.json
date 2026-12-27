@@ -1,0 +1,44 @@
+{
+  "components": {
+    "parameters-storysortparam": {
+      "id": "parameters-storysortparam",
+      "name": "StorySortParam",
+      "path": "./src/parameters/story_sort_param.stories.tsx",
+      "stories": {
+        "parameters-storysortparam--alphabetical-sort": {
+          "id": "parameters-storysortparam--alphabetical-sort",
+          "name": "Alphabetical Sort",
+          "snippet": "const AlphabeticalSort = () => <></>;",
+          "template": [
+            "const AlphabeticalSort = () => <></>;"
+          ]
+        },
+        "parameters-storysortparam--custom-sort": {
+          "id": "parameters-storysortparam--custom-sort",
+          "name": "Custom Sort",
+          "snippet": "const CustomSort = () => <></>;",
+          "template": [
+            "const CustomSort = () => <></>;"
+          ]
+        },
+        "parameters-storysortparam--alphabetical-by-kind-sort": {
+          "id": "parameters-storysortparam--alphabetical-by-kind-sort",
+          "name": "Alphabetical By Kind Sort",
+          "snippet": "const AlphabeticalByKindSort = () => <></>;",
+          "template": [
+            "const AlphabeticalByKindSort = () => <></>;"
+          ]
+        },
+        "parameters-storysortparam--custom-sort-function": {
+          "id": "parameters-storysortparam--custom-sort-function",
+          "name": "Custom Sort Function",
+          "snippet": "const CustomSortFunction = () => <></>;",
+          "template": [
+            "const CustomSortFunction = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
