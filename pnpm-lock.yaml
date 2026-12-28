@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  rollup: ^4.63.1
+  rollup: ^5.0.0
 
 patchedDependencies:
   storybook-addon-tag-badges@4.1.0: 88e8b27d670244237f427a1ef674e37455fbf45b49f37cae831b64183e9ce43a
