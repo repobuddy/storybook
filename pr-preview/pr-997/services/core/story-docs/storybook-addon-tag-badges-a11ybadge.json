@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-a11ybadge": {
+      "id": "storybook-addon-tag-badges-a11ybadge",
+      "name": "a11yBadge",
+      "path": "./src/storybook-addon-tag-badges/a11y_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-a11ybadge--a-11-y-badge": {
+          "id": "storybook-addon-tag-badges-a11ybadge--a-11-y-badge",
+          "name": "A 11 Y Badge",
+          "snippet": "const A11yBadge = () => <></>;",
+          "template": [
+            "const A11yBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
