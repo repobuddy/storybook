@@ -1,0 +1,192 @@
+{
+  "components": {
+    "components-sourcecode": {
+      "id": "components-sourcecode",
+      "path": "./src/components/source_code.stories.tsx",
+      "name": "SourceCode",
+      "description": "A component that displays source code with Storybook's syntax highlighter.\nIt follows the dark mode of `@storybook-community/storybook-dark-mode` when `theme` is not set.",
+      "jsDocTags": {
+        "param": [
+          "props.code - Source code to display",
+          "props.language - Language used for syntax highlighting",
+          "props.theme - Storybook theme to use",
+          "props.dark - Initial dark mode state"
+        ],
+        "returns": [
+          "The highlighted source code wrapped in a `ThemeProvider`"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SourceCode",
+        "exportName": "SourceCode",
+        "filePath": "src/preview/index.ts",
+        "props": {
+          "code": {
+            "name": "code",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Source code to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "language": {
+            "name": "language",
+            "required": false,
+            "type": {
+              "name": "\"css\" | \"html\" | \"js\" | \"json\" | \"md\" | \"ts\" | (string & {}) | undefined"
+            },
+            "description": "Language used for syntax highlighting.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "theme": {
+            "name": "theme",
+            "required": false,
+            "type": {
+              "name": "ThemeVars"
+            },
+            "description": "Storybook theme to use.\nWhen not set, the light or dark theme is picked based on the current dark mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "dark": {
+            "name": "dark",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.\nUpdates from `@storybook-community/storybook-dark-mode` take over after the first render.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Test identifier for the code block. Defaults to `'source-content'`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "code": {
+          "name": "code",
+          "description": "Source code to display.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "language": {
+          "name": "language",
+          "description": "Language used for syntax highlighting.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"css\" | \"html\" | \"js\" | \"json\" | \"md\" | \"ts\" | (string & {}) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"css\" | \"html\" | \"js\" | \"json\" | \"md\" | \"ts\" | (string & {}) | undefined"
+            }
+          }
+        },
+        "theme": {
+          "name": "theme",
+          "description": "Storybook theme to use.\nWhen not set, the light or dark theme is picked based on the current dark mode.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ThemeVars"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeVars"
+            }
+          }
+        },
+        "dark": {
+          "name": "dark",
+          "description": "Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.\nUpdates from `@storybook-community/storybook-dark-mode` take over after the first render.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "Test identifier for the code block. Defaults to `'source-content'`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

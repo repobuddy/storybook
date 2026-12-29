@@ -1,0 +1,14 @@
+{
+  "components": {
+    "parameters-defineactionsparam": {
+      "id": "parameters-defineactionsparam",
+      "path": "./src/parameters/define_actions_param.stories.tsx",
+      "name": "defineActionsParam",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/parameters/define_actions_param.stories.tsx: (7:0)\n> 7 | const meta = preview.meta({\n    | ^\n\n./src/parameters/define_actions_param.stories.tsx:\nimport dedent from 'dedent'\nimport { fn } from 'storybook/test'\nimport { defineActionsParam, defineDocsParam } from '#repobuddy/storybook'\nimport { showSource } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'Parameters/defineActionsParam',\n\ttags: ['func', '!snapshot', 'new', 'version:1.0'],\n\tdecorators: [showSource()],\n\targs: {\n\t\tonClick: fn()\n\t},\n\trender: () => <></>\n})\n\n/**\n * Basic example showing how to configure actions parameters with `argTypesRegex`\n * to automatically match event handler props.\n */\nexport const WithArgTypesRegex = meta.story({\n\tparameters: {\n\t\t...defineActionsParam({\n\t\t\targTypesRegex: '^on[A-Z].*'\n\t\t}),\n\t\t...defineDocsParam({\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineActionsParam({\n\t\t\t\t\targTypesRegex: '^on[A-Z].*'\n\t\t\t\t})`\n\t\t\t}\n\t\t})\n\t}\n})\n\n/**\n * Example showing how to disable actions for a story\n */\nexport const DisabledActions = meta.story({\n\tparameters: {\n\t\t...defineActionsParam({\n\t\t\tdisable: true\n\t\t}),\n\t\t...defineDocsParam({\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineActionsParam({\n\t\t\t\t\tdisable: true\n\t\t\t\t})`\n\t\t\t}\n\t\t})\n\t}\n})\n\n/**\n * Example showing how to explicitly specify action handlers\n */\nexport const ExplicitHandles = meta.story({\n\tparameters: {\n\t\t...defineActionsParam({\n\t\t\thandles: ['onClick', 'onMouseOver', 'onSubmit']\n\t\t}),\n\t\t...defineDocsParam({\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineActionsParam({\n\t\t\t\t\thandles: ['onClick', 'onMouseOver', 'onSubmit']\n\t\t\t\t})`\n\t\t\t}\n\t\t})\n\t}\n})\n\n/**\n * Example showing combined configuration options\n */\nexport const CombinedConfig = meta.story({\n\tparameters: {\n\t\t...defineActionsParam({\n\t\t\targTypesRegex: '^on[A-Z].*',\n\t\t\thandles: ['customEvent', 'anotherEvent'],\n\t\t\tdisable: false\n\t\t}),\n\t\t...defineDocsParam({\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineActionsParam({\n\t\t\t\targTypesRegex: '^on[A-Z].*',\n\t\t\t\thandles: ['customEvent', 'anotherEvent'],\n\t\t\t\tdisable: false\n\t\t\t})`\n\t\t\t}\n\t\t})\n\t}\n})\n"
+      }
+    }
+  }
+}

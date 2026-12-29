@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-alphabadge--overview": {
+      "id": "storybook-addon-tag-badges-alphabadge--overview",
+      "name": "storybook-addon-tag-badges-alphabadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-alphabadge--overview": {
+          "id": "storybook-addon-tag-badges-alphabadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/alpha_badge.mdx",
+          "title": "storybook-addon-tag-badges/alphaBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/alphaBadge\" />\n\n# Alpha badge\n\nUse the **alpha** badge to mark that a component or prop is experimental. The badge displays 🔴 with an \"Alpha\" tooltip.\n\n## Usage\n\nAdd the `alpha` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['alpha'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Alpha badge Use the **alpha** badge to mark that a component or prop is experimental. Th..."
+        }
+      }
+    }
+  }
+}

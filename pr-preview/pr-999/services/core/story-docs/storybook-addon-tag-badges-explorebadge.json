@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-explorebadge": {
+      "id": "storybook-addon-tag-badges-explorebadge",
+      "name": "exploreBadge",
+      "path": "./src/storybook-addon-tag-badges/explore_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-explorebadge--explore-badge": {
+          "id": "storybook-addon-tag-badges-explorebadge--explore-badge",
+          "name": "Explore Badge",
+          "snippet": "const ExploreBadge = () => <></>;",
+          "template": [
+            "const ExploreBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

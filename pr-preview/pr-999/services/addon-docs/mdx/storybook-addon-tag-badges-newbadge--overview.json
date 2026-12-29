@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-newbadge--overview": {
+      "id": "storybook-addon-tag-badges-newbadge--overview",
+      "name": "storybook-addon-tag-badges-newbadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-newbadge--overview": {
+          "id": "storybook-addon-tag-badges-newbadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/new_badge.mdx",
+          "title": "storybook-addon-tag-badges/newBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/newBadge\" />\n\n# New badge\n\nUse the **new** badge for recently added components or props/features. The badge displays 🆕 with a \"New\" tooltip.\n\n## Usage\n\nAdd the `new` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['new'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# New badge Use the **new** badge for recently added components or props/features. The bad..."
+        }
+      }
+    }
+  }
+}
