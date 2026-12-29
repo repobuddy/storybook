@@ -1,0 +1,48 @@
+{
+  "components": {
+    "parameters-defineviewportparam": {
+      "id": "parameters-defineviewportparam",
+      "name": "defineViewportParam",
+      "path": "./src/parameters/define_viewport_param.stories.tsx",
+      "stories": {
+        "parameters-defineviewportparam--custom-viewports": {
+          "id": "parameters-defineviewportparam--custom-viewports",
+          "name": "Custom Viewports",
+          "snippet": "const CustomViewports = () => <></>;",
+          "template": [
+            "const CustomViewports = () => <></>;"
+          ],
+          "description": "Basic example showing how to configure viewport parameters with custom viewports"
+        },
+        "parameters-defineviewportparam--default-orientation": {
+          "id": "parameters-defineviewportparam--default-orientation",
+          "name": "Default Orientation",
+          "snippet": "const DefaultOrientation = () => <></>;",
+          "template": [
+            "const DefaultOrientation = () => <></>;"
+          ],
+          "description": "Example showing how to set a default viewport orientation"
+        },
+        "parameters-defineviewportparam--disabled-viewport": {
+          "id": "parameters-defineviewportparam--disabled-viewport",
+          "name": "Disabled Viewport",
+          "snippet": "const DisabledViewport = () => <></>;",
+          "template": [
+            "const DisabledViewport = () => <></>;"
+          ],
+          "description": "Example showing how to disable the viewport addon for a specific story"
+        },
+        "parameters-defineviewportparam--specific-viewport": {
+          "id": "parameters-defineviewportparam--specific-viewport",
+          "name": "Specific Viewport",
+          "snippet": "const SpecificViewport = () => <></>;",
+          "template": [
+            "const SpecificViewport = () => <></>;"
+          ],
+          "description": "Example showing how to set a specific default viewport"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

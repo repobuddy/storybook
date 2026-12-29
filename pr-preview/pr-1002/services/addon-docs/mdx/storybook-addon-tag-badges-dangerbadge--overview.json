@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-dangerbadge--overview": {
+      "id": "storybook-addon-tag-badges-dangerbadge--overview",
+      "name": "storybook-addon-tag-badges-dangerbadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-dangerbadge--overview": {
+          "id": "storybook-addon-tag-badges-dangerbadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/danger_badge.mdx",
+          "title": "storybook-addon-tag-badges/dangerBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/dangerBadge\" />\n\n# Danger badge\n\nUse the **danger** badge for components that require particular attention when configuring them (e.g. security concerns). The badge displays 🚨 with a \"Dangerous\" tooltip.\n\n## Usage\n\nAdd the `danger` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['danger'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Danger badge Use the **danger** badge for components that require particular attention w..."
+        }
+      }
+    }
+  }
+}

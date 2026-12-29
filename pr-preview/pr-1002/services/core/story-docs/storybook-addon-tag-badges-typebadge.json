@@ -1,0 +1,28 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-typebadge": {
+      "id": "storybook-addon-tag-badges-typebadge",
+      "name": "typeBadge",
+      "path": "./src/storybook-addon-tag-badges/type_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-typebadge--type-badge": {
+          "id": "storybook-addon-tag-badges-typebadge--type-badge",
+          "name": "Type Badge",
+          "snippet": "const TypeBadge = () => <></>;",
+          "template": [
+            "const TypeBadge = () => <></>;"
+          ]
+        },
+        "storybook-addon-tag-badges-typebadge--dummy-story": {
+          "id": "storybook-addon-tag-badges-typebadge--dummy-story",
+          "name": "Dummy Story",
+          "snippet": "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;",
+          "template": [
+            "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

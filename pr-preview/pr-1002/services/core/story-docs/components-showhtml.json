@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-showhtml": {
+      "id": "components-showhtml",
+      "name": "ShowHtml",
+      "path": "./src/components/show_html.stories.tsx",
+      "import": "import { ShowHtml } from '#repobuddy/storybook/preview';",
+      "stories": {
+        "components-showhtml--default-subject": {
+          "id": "components-showhtml--default-subject",
+          "name": "Default Subject",
+          "snippet": "const DefaultSubject = () => (\n\t<div className=\"rbsb:flex rbsb:flex-col rbsb:gap-4\">\n\t\t<div data-testid=\"subject\">\n\t\t\t<button type=\"button\" className=\"rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:p-2\">\n\t\t\t\tThis is a button\n\t\t\t</button>\n\t\t</div>\n\t\t<ShowHtml />\n\t</div>\n);",
+          "template": [
+            "const DefaultSubject = () => (\n\t<div className=\"rbsb:flex rbsb:flex-col rbsb:gap-4\">\n\t\t<div data-testid=\"subject\">\n\t\t\t<button type=\"button\" className=\"rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:p-2\">\n\t\t\t\tThis is a button\n\t\t\t</button>\n\t\t</div>\n\t\t<ShowHtml />\n\t</div>\n);"
+          ]
+        },
+        "components-showhtml--no-subject-found": {
+          "id": "components-showhtml--no-subject-found",
+          "name": "No Subject Found",
+          "snippet": "const NoSubjectFound = () => <ShowHtml selector=\"not-exist\" />;",
+          "template": [
+            "const NoSubjectFound = () => <ShowHtml selector=\"not-exist\" />;"
+          ]
+        },
+        "components-showhtml--customize-with-class-name": {
+          "id": "components-showhtml--customize-with-class-name",
+          "name": "Customize With Class Name",
+          "snippet": "const CustomizeWithClassName = () => <ShowHtml className=\"rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:p-2\" />;",
+          "template": [
+            "const CustomizeWithClassName = () => <ShowHtml className=\"rbsb:bg-sky-700 rbsb:text-white rbsb:rounded rbsb:p-2\" />;"
+          ]
+        },
+        "components-showhtml--customize-with-style": {
+          "id": "components-showhtml--customize-with-style",
+          "name": "Customize With Style",
+          "snippet": "const CustomizeWithStyle = () => <ShowHtml style={{ backgroundColor: 'darkred', color: 'white' }} />;",
+          "template": [
+            "const CustomizeWithStyle = () => <ShowHtml style={{ backgroundColor: 'darkred', color: 'white' }} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

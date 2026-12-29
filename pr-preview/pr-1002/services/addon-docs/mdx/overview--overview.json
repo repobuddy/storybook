@@ -1,0 +1,17 @@
+{
+  "components": {
+    "overview--overview": {
+      "id": "overview--overview",
+      "name": "overview--overview",
+      "docs": {
+        "overview--overview": {
+          "id": "overview--overview",
+          "name": "Overview",
+          "path": "./src/overview.mdx",
+          "title": "Overview",
+          "content": "import { Meta, Markdown } from \"@storybook/addon-docs/blocks\";\nimport readme from \"../readme.md?raw\";\n\n<Meta title=\"Overview\" />\n\n<Markdown>{readme}</Markdown>\n"
+        }
+      }
+    }
+  }
+}

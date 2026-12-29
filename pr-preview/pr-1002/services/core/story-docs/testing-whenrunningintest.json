@@ -1,0 +1,36 @@
+{
+  "components": {
+    "testing-whenrunningintest": {
+      "id": "testing-whenrunningintest",
+      "name": "whenRunningInTest",
+      "path": "./src/testing/decorators/when_running_in_test.stories.tsx",
+      "stories": {
+        "testing-whenrunningintest--basic-usage": {
+          "id": "testing-whenrunningintest--basic-usage",
+          "name": "Basic Usage",
+          "snippet": "const BasicUsage = () => <></>;",
+          "template": [
+            "const BasicUsage = () => <></>;"
+          ]
+        },
+        "testing-whenrunningintest--accept-handler": {
+          "id": "testing-whenrunningintest--accept-handler",
+          "name": "Accept Handler",
+          "snippet": "const AcceptHandler = () => <div>When passing in a handler (which returns nothing), the story will be rendered</div>;",
+          "template": [
+            "const AcceptHandler = () => <div>When passing in a handler (which returns nothing), the story will be rendered</div>;"
+          ]
+        },
+        "testing-whenrunningintest--skip-decorator": {
+          "id": "testing-whenrunningintest--skip-decorator",
+          "name": "Skip Decorator",
+          "snippet": "const SkipDecorator = () => <>should not run decorator when not in test</>;",
+          "template": [
+            "const SkipDecorator = () => <>should not run decorator when not in test</>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
