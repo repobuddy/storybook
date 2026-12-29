@@ -1,0 +1,164 @@
+{
+  "components": {
+    "components-showhtml": {
+      "id": "components-showhtml",
+      "path": "./src/components/show_html.stories.tsx",
+      "name": "ShowHtml",
+      "description": "A component that displays the HTML of a subject element.\nUses `htmlfy` internally to format and prettify the HTML output.",
+      "jsDocTags": {
+        "param": [
+          "selector - CSS selector to find the subject element. Defaults to '[data-testid=\"subject\"]'",
+          "config - Configuration options passed to htmlfy's prettify function",
+          "props - Additional props (className, style) passed to the pre element"
+        ],
+        "returns": [
+          "A pre element containing the formatted HTML"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ShowHtml",
+        "exportName": "ShowHtml",
+        "filePath": "src/preview/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ClassNameProps",
+              "fileName": "../../node_modules/.pnpm/@just-web+css@0.9.2_typescript@7.1.2/node_modules/@just-web/css/esm/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/.pnpm/@just-web+css@0.9.2_typescript@7.1.2/node_modules/@just-web/css/esm/index.d.mts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "Properties<0 | (string & {}), string & {}>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StyleProps",
+              "fileName": "../../node_modules/.pnpm/@just-web+css@0.9.2_typescript@7.1.2/node_modules/@just-web/css/esm/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../node_modules/.pnpm/@just-web+css@0.9.2_typescript@7.1.2/node_modules/@just-web/css/esm/index.d.mts"
+              }
+            ]
+          },
+          "selector": {
+            "name": "selector",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'[data-testid=\"subject\"]'"
+            },
+            "parent": {
+              "name": "ShowHtmlProps",
+              "fileName": "src/components/show_html.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/show_html.tsx"
+              }
+            ]
+          },
+          "config": {
+            "name": "config",
+            "required": false,
+            "type": {
+              "name": "UserConfig"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ShowHtmlProps",
+              "fileName": "src/components/show_html.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/show_html.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Properties<0 | (string & {}), string & {}>"
+          },
+          "table": {
+            "type": {
+              "summary": "Properties<0 | (string & {}), string & {}>"
+            }
+          }
+        },
+        "selector": {
+          "name": "selector",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'[data-testid=\"subject\"]'"
+            }
+          }
+        },
+        "config": {
+          "name": "config",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "UserConfig"
+          },
+          "table": {
+            "type": {
+              "summary": "UserConfig"
+            }
+          }
+        }
+      }
+    }
+  }
+}

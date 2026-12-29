@@ -1,0 +1,28 @@
+{
+  "components": {
+    "parameters-definebackgroundsparam": {
+      "id": "parameters-definebackgroundsparam",
+      "name": "defineBackgroundsParam",
+      "path": "./src/parameters/define_backgrounds_param.stories.tsx",
+      "stories": {
+        "parameters-definebackgroundsparam--set-default-background": {
+          "id": "parameters-definebackgroundsparam--set-default-background",
+          "name": "Set Default Background",
+          "snippet": "const SetDefaultBackground = () => <></>;",
+          "template": [
+            "const SetDefaultBackground = () => <></>;"
+          ]
+        },
+        "parameters-definebackgroundsparam--set-background-options": {
+          "id": "parameters-definebackgroundsparam--set-background-options",
+          "name": "Set Background Options",
+          "snippet": "const SetBackgroundOptions = () => <></>;",
+          "template": [
+            "const SetBackgroundOptions = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

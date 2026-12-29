@@ -1,0 +1,14 @@
+{
+  "components": {
+    "types-extendstoryobj": {
+      "id": "types-extendstoryobj",
+      "path": "./src/types/extends_story_obj.stories.tsx",
+      "name": "ExtendStoryObj",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/types/extends_story_obj.stories.tsx: (11:0)\n> 11 | const meta = preview.meta({\n     | ^\n\n./src/types/extends_story_obj.stories.tsx:\nimport type { Args, StoryObj } from '@storybook/react-vite'\nimport dedent from 'dedent'\nimport type { Component } from 'react'\nimport { testType } from 'type-plus/testing'\nimport type { ExtendsStoryObj } from '#repobuddy/storybook'\nimport { defineDocsParam } from '#repobuddy/storybook'\nimport { showSource } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\nimport type { ExtractStringLiterals } from './_extract_string_literals.js'\n\nconst meta = preview.meta({\n\ttitle: 'types/ExtendStoryObj',\n\ttags: ['type', '!snapshot', 'version:2.4'],\n\tdecorators: [showSource()],\n\trender: () => <></>\n})\n\nexport const ExtendsTagLiterals = meta.story({\n\tparameters: defineDocsParam({\n\t\tsource: {\n\t\t\tcode: dedent`\n\t\t\t\t// types.ts\n\t\t\t\timport type { ExtendsStoryObj } from '@repobuddy/storybook'\n\t\t\t\timport type { Args, StoryObj as S } from '@storybook/your-framework'\n\n\t\t\t\t// create a generic StoryObj type for your project\n\t\t\t\texport type StoryObj<TMetaOrCmpOrArgs = Args> = ExtendsStoryObj<\n\t\t\t\t\tS<TMetaOrCmpOrArgs>,\n\t\t\t\t\t{ tag: 'new' | 'beta' | 'deprecated' }\n\t\t\t\t>\n\n\t\t\t\t// component.stories.tsx\n\t\t\t\timport type { StoryObj } from './types'\n\n\t\t\t\ttype Story = StoryObj<typeof Component>\n\n\t\t\t\tconst MyStory: Story = {\n\t\t\t\t\ttags: ['new'], // <--- gets auto-completion there\n\t\t\t\t\t// ...\n\t\t\t\t}\n\t\t\t\t`\n\t\t}\n\t}),\n\tasync play() {\n\t\ttype MyStoryObj<TCmpOrArgs = Args> = ExtendsStoryObj<StoryObj<TCmpOrArgs>, { tag: 'new' | 'beta' | 'deprecated' }>\n\t\tconst story: MyStoryObj<typeof Component> = {\n\t\t\ttags: ['new', 'beta', 'deprecated']\n\t\t}\n\t\ttestType.equal<ExtractStringLiterals<NonNullable<(typeof story)['tags']>[0]>, 'new' | 'beta' | 'deprecated'>(true)\n\n\t\ttype YourStoryObj<TCmpOrArgs = Args> = ExtendsStoryObj<MyStoryObj<TCmpOrArgs>, { tag: 'one-more' }>\n\t\ttestType.equal<\n\t\t\tExtractStringLiterals<NonNullable<YourStoryObj['tags']>[0]>,\n\t\t\t'new' | 'beta' | 'deprecated' | 'one-more'\n\t\t>(true)\n\t}\n})\n"
+      }
+    }
+  }
+}
