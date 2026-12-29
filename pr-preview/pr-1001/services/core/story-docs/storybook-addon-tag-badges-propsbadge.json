@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-propsbadge": {
+      "id": "storybook-addon-tag-badges-propsbadge",
+      "name": "propsBadge",
+      "path": "./src/storybook-addon-tag-badges/props_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-propsbadge--props-badge": {
+          "id": "storybook-addon-tag-badges-propsbadge--props-badge",
+          "name": "Props Badge",
+          "snippet": "const PropsBadge = () => <></>;",
+          "template": [
+            "const PropsBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

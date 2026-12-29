@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-betabadge--overview": {
+      "id": "storybook-addon-tag-badges-betabadge--overview",
+      "name": "storybook-addon-tag-badges-betabadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-betabadge--overview": {
+          "id": "storybook-addon-tag-badges-betabadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/beta_badge.mdx",
+          "title": "storybook-addon-tag-badges/betaBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/betaBadge\" />\n\n# Beta badge\n\nUse the **beta** badge to warn that a component or prop is not stable yet. The badge displays 🟡 with a \"Beta\" tooltip.\n\n## Usage\n\nAdd the `beta` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['beta'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Beta badge Use the **beta** badge to warn that a component or prop is not stable yet. Th..."
+        }
+      }
+    }
+  }
+}

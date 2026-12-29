@@ -1,0 +1,325 @@
+{
+  "components": {
+    "components-sourcecodecard": {
+      "id": "components-sourcecodecard",
+      "path": "./src/components/source_code_card.stories.tsx",
+      "name": "SourceCodeCard",
+      "description": "A card that displays source code with Storybook's syntax highlighter.\nIt combines {@link StoryCard} with {@link SourceCode}, using the `'source'` appearance by default.",
+      "jsDocTags": {
+        "param": [
+          "props.code - Source code to display",
+          "props.language - Language used for syntax highlighting",
+          "props.theme - Storybook theme to use for the code",
+          "props.dark - Initial dark mode state",
+          "props.title - Optional title displayed in the card",
+          "props.appearance - Appearance of the card. Defaults to `'source'`",
+          "props.className - Class name to apply to the card",
+          "props['data-testid'] - Test identifier for the card"
+        ],
+        "returns": [
+          "A card containing the highlighted source code"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "SourceCodeCard",
+        "exportName": "SourceCodeCard",
+        "filePath": "src/preview/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional title displayed as a heading in the card.\nCan be any React node (string, JSX, etc.).",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "appearance": {
+            "name": "appearance",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"warn\" | \"info\" | \"source\" | \"output\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"source\""
+                },
+                {
+                  "value": "\"output\""
+                }
+              ]
+            },
+            "description": "Appearance of the card, affecting its background and border color.\n- `'error'`: Red\n- `'warn'`: Yellow\n- `'info'`: Blue (default when neither appearance nor status is set)\n- `'source'`: Transparent\n- `'output'`: Green",
+            "defaultValue": {
+              "value": "'source'"
+            },
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string | ((state: Pick<StoryCardProps, \"appearance\" | \"status\"> & { defaultClassName: string; }) => string) | undefined"
+            },
+            "description": "Additional CSS classes or a function to compute classes.\n\nIf a string is provided, it will be merged with the default classes.\nIf a function is provided, it receives the card state and default className,\nand should return the final className string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Test identifier for the card.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "code": {
+            "name": "code",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Source code to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "language": {
+            "name": "language",
+            "required": false,
+            "type": {
+              "name": "\"css\" | \"html\" | \"js\" | \"json\" | \"md\" | \"ts\" | (string & {}) | undefined"
+            },
+            "description": "Language used for syntax highlighting.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "theme": {
+            "name": "theme",
+            "required": false,
+            "type": {
+              "name": "ThemeVars"
+            },
+            "description": "Storybook theme to use.\nWhen not set, the light or dark theme is picked based on the current dark mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          },
+          "dark": {
+            "name": "dark",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.\nUpdates from `@storybook-community/storybook-dark-mode` take over after the first render.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SourceCodeProps",
+              "fileName": "src/components/source_code.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/source_code.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Optional title displayed as a heading in the card.\nCan be any React node (string, JSX, etc.).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "appearance": {
+          "name": "appearance",
+          "description": "Appearance of the card, affecting its background and border color.\n- `'error'`: Red\n- `'warn'`: Yellow\n- `'info'`: Blue (default when neither appearance nor status is set)\n- `'source'`: Transparent\n- `'output'`: Green",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"warn\" | \"info\" | \"source\" | \"output\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "warn",
+              "info",
+              "source",
+              "output"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"warn\" | \"info\" | \"source\" | \"output\""
+            },
+            "defaultValue": {
+              "summary": "'source'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Additional CSS classes or a function to compute classes.\n\nIf a string is provided, it will be merged with the default classes.\nIf a function is provided, it receives the card state and default className,\nand should return the final className string.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | ((state: Pick<StoryCardProps, \"appearance\" | \"status\"> & { defaultClassName: string; }) => string) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ((state: Pick<StoryCardProps, \"appearance\" | \"status\"> & { defaultClassName: string; }) => string) | undefined"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "Test identifier for the card.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "code": {
+          "name": "code",
+          "description": "Source code to display.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "language": {
+          "name": "language",
+          "description": "Language used for syntax highlighting.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "\"css\" | \"html\" | \"js\" | \"json\" | \"md\" | \"ts\" | (string & {}) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "\"css\" | \"html\" | \"js\" | \"json\" | \"md\" | \"ts\" | (string & {}) | undefined"
+            }
+          }
+        },
+        "theme": {
+          "name": "theme",
+          "description": "Storybook theme to use.\nWhen not set, the light or dark theme is picked based on the current dark mode.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ThemeVars"
+          },
+          "table": {
+            "type": {
+              "summary": "ThemeVars"
+            }
+          }
+        },
+        "dark": {
+          "name": "dark",
+          "description": "Initial dark mode state, used when `theme` is not set and the dark mode cannot be read from storage.\nUpdates from `@storybook-community/storybook-dark-mode` take over after the first render.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

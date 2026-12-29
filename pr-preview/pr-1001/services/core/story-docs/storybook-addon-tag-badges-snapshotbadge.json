@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-snapshotbadge": {
+      "id": "storybook-addon-tag-badges-snapshotbadge",
+      "name": "snapshotBadge",
+      "path": "./src/storybook-addon-tag-badges/snapshot_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-snapshotbadge--snapshot-badge": {
+          "id": "storybook-addon-tag-badges-snapshotbadge--snapshot-badge",
+          "name": "Snapshot Badge",
+          "snippet": "const SnapshotBadge = () => <></>;",
+          "template": [
+            "const SnapshotBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
