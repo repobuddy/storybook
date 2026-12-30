@@ -1,0 +1,28 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-classbadge": {
+      "id": "storybook-addon-tag-badges-classbadge",
+      "name": "classBadge",
+      "path": "./src/storybook-addon-tag-badges/class_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-classbadge--class-badge": {
+          "id": "storybook-addon-tag-badges-classbadge--class-badge",
+          "name": "Class Badge",
+          "snippet": "const ClassBadge = () => <></>;",
+          "template": [
+            "const ClassBadge = () => <></>;"
+          ]
+        },
+        "storybook-addon-tag-badges-classbadge--dummy-story": {
+          "id": "storybook-addon-tag-badges-classbadge--dummy-story",
+          "name": "Dummy Story",
+          "snippet": "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;",
+          "template": [
+            "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

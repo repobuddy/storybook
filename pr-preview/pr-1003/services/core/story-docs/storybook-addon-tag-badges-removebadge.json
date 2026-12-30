@@ -1,0 +1,38 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-removebadge": {
+      "id": "storybook-addon-tag-badges-removebadge",
+      "name": "removeBadge",
+      "path": "./src/storybook-addon-tag-badges/remove_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-removebadge--remove-in-version": {
+          "id": "storybook-addon-tag-badges-removebadge--remove-in-version",
+          "name": "Remove In Version",
+          "snippet": "const RemoveInVersion = () => <></>;",
+          "template": [
+            "const RemoveInVersion = () => <></>;"
+          ]
+        },
+        "storybook-addon-tag-badges-removebadge--remove-plain": {
+          "id": "storybook-addon-tag-badges-removebadge--remove-plain",
+          "name": "Remove Plain",
+          "snippet": "const RemovePlain = () => <></>;",
+          "template": [
+            "const RemovePlain = () => <></>;"
+          ],
+          "description": "Same badge as RemoveInNext; `remove` and `remove:next` are equivalent."
+        },
+        "storybook-addon-tag-badges-removebadge--remove-in-next": {
+          "id": "storybook-addon-tag-badges-removebadge--remove-in-next",
+          "name": "Remove In Next",
+          "snippet": "const RemoveInNext = () => <></>;",
+          "template": [
+            "const RemoveInNext = () => <></>;"
+          ],
+          "description": "Same badge as RemovePlain; `remove` and `remove:next` are equivalent."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

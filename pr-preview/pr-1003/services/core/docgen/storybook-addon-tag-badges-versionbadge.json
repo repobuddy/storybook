@@ -1,0 +1,14 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-versionbadge": {
+      "id": "storybook-addon-tag-badges-versionbadge",
+      "path": "./src/storybook-addon-tag-badges/version_badge.stories.tsx",
+      "name": "versionBadge",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/storybook-addon-tag-badges/version_badge.stories.tsx: (5:0)\n> 5 | const meta = preview.meta({\n    | ^\n\n./src/storybook-addon-tag-badges/version_badge.stories.tsx:\nimport dedent from 'dedent'\nimport { showSource, withStoryCard } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'storybook-addon-tag-badges/versionBadge',\n\ttags: ['var', '!snapshot', 'version:2.4'],\n\trender: () => <></>\n})\n\nexport const VersionBadge = meta.story({\n\ttags: ['version:1.0'],\n\tdecorators: [\n\t\twithStoryCard({\n\t\t\tcontent: (\n\t\t\t\t<p>\n\t\t\t\t\tVersion tag indicates when the component/feature/property becomes available. In the sidebar it appears as the\n\t\t\t\t\tversion label (e.g. <code>1.0</code>).\n\t\t\t\t</p>\n\t\t\t)\n\t\t}),\n\t\tshowSource({\n\t\t\tsource: dedent`export const YourStory = {\n\t\t\t\ttags: ['version:1.0'],\n\t\t\t\trender: () => <YourComponent />\n\t\t\t}`\n\t\t})\n\t]\n})\n"
+      }
+    }
+  }
+}

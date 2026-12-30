@@ -1,0 +1,148 @@
+{
+  "components": {
+    "decorators-withstorycard": {
+      "id": "decorators-withstorycard",
+      "name": "withStoryCard",
+      "path": "./src/decorators/with_story_card.stories.tsx",
+      "stories": {
+        "decorators-withstorycard--shows-component-description": {
+          "id": "decorators-withstorycard--shows-component-description",
+          "name": "Shows Component Description",
+          "snippet": "const ShowsComponentDescription = () => <p>This is the story content</p>;",
+          "template": [
+            "const ShowsComponentDescription = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--shows-story-description": {
+          "id": "decorators-withstorycard--shows-story-description",
+          "name": "Shows Story Description",
+          "snippet": "const ShowsStoryDescription = () => <p>This is the story content</p>;",
+          "template": [
+            "const ShowsStoryDescription = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-content": {
+          "id": "decorators-withstorycard--with-content",
+          "name": "content: ReactNode",
+          "snippet": "const WithContent = () => (\n\t<p>\n\t\tWhen providing a custom <code>`content`</code> value, it will be used over component andy story description.\n\t</p>\n);",
+          "template": [
+            "const WithContent = () => (\n\t<p>\n\t\tWhen providing a custom <code>`content`</code> value, it will be used over component andy story description.\n\t</p>\n);"
+          ]
+        },
+        "decorators-withstorycard--with-title": {
+          "id": "decorators-withstorycard--with-title",
+          "name": "title: ReactNode",
+          "snippet": "const WithTitle = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithTitle = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--data-test-id": {
+          "id": "decorators-withstorycard--data-test-id",
+          "name": "data-testid: provided",
+          "snippet": "const DataTestId = () => <p>This is the story content</p>;",
+          "template": [
+            "const DataTestId = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-info-status": {
+          "id": "decorators-withstorycard--with-info-status",
+          "name": "status: info",
+          "snippet": "const WithInfoStatus = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithInfoStatus = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-warn-status": {
+          "id": "decorators-withstorycard--with-warn-status",
+          "name": "status: warn",
+          "snippet": "const WithWarnStatus = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithWarnStatus = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-error-status": {
+          "id": "decorators-withstorycard--with-error-status",
+          "name": "status: error",
+          "snippet": "const WithErrorStatus = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithErrorStatus = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-appearance-error": {
+          "id": "decorators-withstorycard--with-appearance-error",
+          "name": "appearance: error",
+          "snippet": "const WithAppearanceError = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithAppearanceError = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-appearance-warn": {
+          "id": "decorators-withstorycard--with-appearance-warn",
+          "name": "appearance: warn",
+          "snippet": "const WithAppearanceWarn = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithAppearanceWarn = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-appearance-info": {
+          "id": "decorators-withstorycard--with-appearance-info",
+          "name": "appearance: info",
+          "snippet": "const WithAppearanceInfo = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithAppearanceInfo = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-appearance-source": {
+          "id": "decorators-withstorycard--with-appearance-source",
+          "name": "appearance: source",
+          "snippet": "const WithAppearanceSource = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithAppearanceSource = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-appearance-output": {
+          "id": "decorators-withstorycard--with-appearance-output",
+          "name": "appearance: output",
+          "snippet": "const WithAppearanceOutput = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithAppearanceOutput = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-custom-class-name": {
+          "id": "decorators-withstorycard--with-custom-class-name",
+          "name": "className: string",
+          "snippet": "const WithCustomClassName = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithCustomClassName = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--with-class-name-function": {
+          "id": "decorators-withstorycard--with-class-name-function",
+          "name": "className: function",
+          "snippet": "const WithClassNameFunction = () => <p>This is the story content</p>;",
+          "template": [
+            "const WithClassNameFunction = () => <p>This is the story content</p>;"
+          ]
+        },
+        "decorators-withstorycard--hidden-without-message": {
+          "id": "decorators-withstorycard--hidden-without-message",
+          "name": "Hidden Without Message",
+          "snippet": "const HiddenWithoutMessage = () => (\n\t<p>\n\t\tWhen there are no component or story description, and the `withStoryCard` call does not provide `title` or\n\t\t`children`, it will not render anything.\n\t</p>\n);",
+          "template": [
+            "const HiddenWithoutMessage = () => (\n\t<p>\n\t\tWhen there are no component or story description, and the `withStoryCard` call does not provide `title` or\n\t\t`children`, it will not render anything.\n\t</p>\n);"
+          ]
+        },
+        "decorators-withstorycard--controls-redrawn-when-args-change": {
+          "id": "decorators-withstorycard--controls-redrawn-when-args-change",
+          "name": "Controls: rerenders on args change",
+          "snippet": "const ControlsRedrawnWhenArgsChange = (args) => <p data-testid=\"label\">{String((args as { label: string }).label)}</p>;",
+          "template": [
+            "const ControlsRedrawnWhenArgsChange = (args) => <p data-testid=\"label\">{String((args as { label: string }).label)}</p>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

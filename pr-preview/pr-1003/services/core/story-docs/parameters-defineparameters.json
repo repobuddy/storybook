@@ -1,0 +1,69 @@
+{
+  "components": {
+    "parameters-defineparameters": {
+      "id": "parameters-defineparameters",
+      "name": "defineParameters",
+      "path": "./src/parameters/define_parameters.stories.tsx",
+      "stories": {
+        "parameters-defineparameters--with-layout": {
+          "id": "parameters-defineparameters--with-layout",
+          "name": "With Layout",
+          "snippet": "const WithLayout = () => <></>;",
+          "template": [
+            "const WithLayout = () => <></>;"
+          ]
+        },
+        "parameters-defineparameters--with-backgrounds-param": {
+          "id": "parameters-defineparameters--with-backgrounds-param",
+          "name": "With Backgrounds Param",
+          "snippet": "const WithBackgroundsParam = () => <></>;",
+          "template": [
+            "const WithBackgroundsParam = () => <></>;"
+          ]
+        },
+        "parameters-defineparameters--with-docs-param": {
+          "id": "parameters-defineparameters--with-docs-param",
+          "name": "With Docs Param",
+          "snippet": "const WithDocsParam = () => <></>;",
+          "template": [
+            "const WithDocsParam = () => <></>;"
+          ]
+        },
+        "parameters-defineparameters--with-viewport-param": {
+          "id": "parameters-defineparameters--with-viewport-param",
+          "name": "With Viewport Param",
+          "snippet": "const WithViewportParam = () => <></>;",
+          "template": [
+            "const WithViewportParam = () => <></>;"
+          ]
+        },
+        "parameters-defineparameters--with-other-params": {
+          "id": "parameters-defineparameters--with-other-params",
+          "name": "With Other Params",
+          "snippet": "const WithOtherParams = () => <div>You can use this to configure parameters that are not defined in the type</div>;",
+          "template": [
+            "const WithOtherParams = () => <div>You can use this to configure parameters that are not defined in the type</div>;"
+          ]
+        },
+        "parameters-defineparameters--with-actions-param": {
+          "id": "parameters-defineparameters--with-actions-param",
+          "name": "With Actions Param",
+          "snippet": "const WithActionsParam = () => <></>;",
+          "template": [
+            "const WithActionsParam = () => <></>;"
+          ],
+          "description": "Example showing how to use `defineParameters` to configure actions parameters"
+        },
+        "parameters-defineparameters--composing-parameters": {
+          "id": "parameters-defineparameters--composing-parameters",
+          "name": "Composing Parameters",
+          "snippet": "const ComposingParameters = () => <></>;",
+          "template": [
+            "const ComposingParameters = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "parameters-definedocsparam": {
+      "id": "parameters-definedocsparam",
+      "path": "./src/parameters/define_docs_param.stories.tsx",
+      "name": "defineDocsParam",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/parameters/define_docs_param.stories.tsx: (6:0)\n> 6 | const meta = preview.meta({\n    | ^\n\n./src/parameters/define_docs_param.stories.tsx:\nimport dedent from 'dedent'\nimport { defineDocsParam } from '#repobuddy/storybook'\nimport { showSource } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'Parameters/defineDocsParam',\n\ttags: ['autodocs', 'func', '!snapshot', 'new', 'version:1.0'],\n\tparameters: defineDocsParam({\n\t\tdescription: {\n\t\t\tcomponent:\n\t\t\t\t'`docs.description.component` can be used to describe the component in meta. It has no effect on the stories.'\n\t\t}\n\t}),\n\tdecorators: [showSource()],\n\trender: () => <></>\n})\n\n/**\n * Storybook uses JSDoc to generate documentation for the story.\n */\nexport const JSDoc = meta.story({\n\tparameters: defineDocsParam({\n\t\tsource: {\n\t\t\tcode: dedent`\n\t\t\t/**\n\t\t\t * Storybook uses JSDoc to generate documentation for the story.\n\t\t\t */\n\t\t\texport const JSDoc: Story = {}\n\t\t\t`\n\t\t}\n\t})\n})\n\nexport const WithStoryDescription = meta.story({\n\tparameters: {\n\t\t...defineDocsParam({\n\t\t\tdescription: {\n\t\t\t\tstory: '`docs.description.story` can also be used to describe the story.'\n\t\t\t},\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineDocsParam({\n\t\t\t\t\tdescription: {\n\t\t\t\t\t\tstory: '\\`docs.description.story\\` can also be used to describe the story.'\n\t\t\t\t\t}\n\t\t\t\t})`\n\t\t\t}\n\t\t})\n\t}\n})\n\n/**\n * `docs.source.code` can be used to define the source code of the story.\n */\nexport const SourceCode = meta.story({\n\tparameters: defineDocsParam({\n\t\tsource: {\n\t\t\tcode: dedent`defineDocsParam({\n\t\t\t\tsource: {\n\t\t\t\t\tcode: 'Source code'\n\t\t\t\t}\n\t\t\t})`\n\t\t}\n\t})\n})\n"
+      }
+    }
+  }
+}
