@@ -1,0 +1,28 @@
+{
+  "components": {
+    "types-extendstoryobj": {
+      "id": "types-extendstoryobj",
+      "name": "ExtendStoryObj",
+      "path": "./src/types/extends_story_obj.stories.tsx",
+      "stories": {
+        "types-extendstoryobj--typical-usage": {
+          "id": "types-extendstoryobj--typical-usage",
+          "name": "Typical Usage",
+          "snippet": "const TypicalUsage = () => <></>;",
+          "template": [
+            "const TypicalUsage = () => <></>;"
+          ]
+        },
+        "types-extendstoryobj--extends-tag-literals": {
+          "id": "types-extendstoryobj--extends-tag-literals",
+          "name": "Extends Tag Literals",
+          "snippet": "const ExtendsTagLiterals = () => <></>;",
+          "template": [
+            "const ExtendsTagLiterals = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

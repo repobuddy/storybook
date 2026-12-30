@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-versionbadge": {
+      "id": "storybook-addon-tag-badges-versionbadge",
+      "name": "versionBadge",
+      "path": "./src/storybook-addon-tag-badges/version_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-versionbadge--version-badge": {
+          "id": "storybook-addon-tag-badges-versionbadge--version-badge",
+          "name": "Version Badge",
+          "snippet": "const VersionBadge = () => <></>;",
+          "template": [
+            "const VersionBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

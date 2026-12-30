@@ -1,0 +1,14 @@
+{
+  "components": {
+    "parameters-definebackgroundsparam": {
+      "id": "parameters-definebackgroundsparam",
+      "path": "./src/parameters/define_backgrounds_param.stories.tsx",
+      "name": "defineBackgroundsParam",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/parameters/define_backgrounds_param.stories.tsx: (10:0)\n> 10 | const meta = preview.meta({\n     | ^\n\n./src/parameters/define_backgrounds_param.stories.tsx:\n// These stories document the legacy parameter shapes accepted by the `define*Param` helpers.\n// CSF factories type `parameters` strictly against Storybook's own parameter types, so each\n// `parameters` object is widened with `as Parameters`.\nimport type { Parameters } from '@storybook/react-vite'\nimport dedent from 'dedent'\nimport { defineBackgroundsParam, defineDocsParam } from '#repobuddy/storybook'\nimport { showSource } from '#repobuddy/storybook/preview'\nimport preview from '../../.storybook/preview'\n\nconst meta = preview.meta({\n\ttitle: 'Parameters/defineBackgroundsParam',\n\ttags: ['func', '!snapshot', 'new', 'version:1.0'],\n\tdecorators: [showSource()],\n\trender: () => <></>\n})\n\nexport const SetDefaultBackground = meta.story({\n\tparameters: {\n\t\t...defineBackgroundsParam({\n\t\t\tdefault: 'light'\n\t\t}),\n\t\t...defineDocsParam({\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineBackgroundParam({\n\t\t\t\t\tdefault: 'light'\n\t\t\t\t})`\n\t\t\t}\n\t\t})\n\t} as Parameters\n})\n\nexport const SetBackgroundOptions = meta.story({\n\tparameters: {\n\t\t...defineBackgroundsParam({\n\t\t\toptions: [\n\t\t\t\t{\n\t\t\t\t\tname: 'light',\n\t\t\t\t\tvalue: 'light'\n\t\t\t\t},\n\t\t\t\t{ name: 'dark', value: 'dark' }\n\t\t\t]\n\t\t}),\n\t\t...defineDocsParam({\n\t\t\tsource: {\n\t\t\t\tcode: dedent`defineBackgroundsParam({\n\t\t\t\t\toptions: [\n\t\t\t\t\t\t{ name: 'light', value: 'light' },\n\t\t\t\t\t\t{ name: 'dark', value: 'dark' }\n\t\t\t\t\t]\n\t\t\t\t})`\n\t\t\t}\n\t\t})\n\t} as Parameters\n})\n"
+      }
+    }
+  }
+}

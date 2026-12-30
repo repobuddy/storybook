@@ -1,0 +1,28 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-sourcebadge": {
+      "id": "storybook-addon-tag-badges-sourcebadge",
+      "name": "sourceBadge",
+      "path": "./src/storybook-addon-tag-badges/source_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-sourcebadge--source-badge": {
+          "id": "storybook-addon-tag-badges-sourcebadge--source-badge",
+          "name": "Source Badge",
+          "snippet": "const SourceBadge = () => <></>;",
+          "template": [
+            "const SourceBadge = () => <></>;"
+          ]
+        },
+        "storybook-addon-tag-badges-sourcebadge--dummy-story": {
+          "id": "storybook-addon-tag-badges-sourcebadge--dummy-story",
+          "name": "Dummy Story",
+          "snippet": "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;",
+          "template": [
+            "const DummyStory = () => <div>Dummy story to force badge to show in story and not hoisted up</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
