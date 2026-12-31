@@ -310,7 +310,7 @@ importers:
     devDependencies:
       '@repobuddy/vitest':
         specifier: ^3.0.1
-        version: 3.0.2(@vitest/browser-playwright@5.1.2)(typescript@7.1.2)(vitest@5.1.2)
+        version: 3.1.0(@vitest/browser-playwright@5.1.2)(typescript@7.1.2)(vitest@5.1.2)
       '@storybook-community/storybook-dark-mode':
         specifier: ^8.0.0
         version: 8.0.0(@storybook/addon-docs@11.1.2(@types/react@19.3.4)(storybook@11.1.2(@types/react@19.3.4)(react@19.3.1)))(react@19.3.1)(storybook@11.1.2(@types/react@19.3.4)(react@19.3.1))
@@ -1436,8 +1436,8 @@ packages:
   '@repobuddy/test@1.1.3':
     resolution: {integrity: sha512-NAZ+U8a4Xx0SErJgTI0aSr6On5JFbbpza5X8nqDOiHC06Ojzb4izNv7F7Qf3s9MUkX93dLBV4J+n4Ymy1arCLA==}
 
-  '@repobuddy/vitest@3.0.2':
-    resolution: {integrity: sha512-p0yTjCOo0K/25GvyZhKLfbuOvNgZaobZBRy8fkWNPnkKwwJkgQkvQV+z8pxC3Tky9aOtQzLRyMorTh6BbbPNfQ==}
+  '@repobuddy/vitest@3.1.0':
+    resolution: {integrity: sha512-/MM35JsyP3MQxh+Ul2cdJzegH8iMFFxrOFjQ64wssQsGwe1p7wOxK0PkxP7/FdOBiidlVIqn/WcuHY1pKsF75Q==}
     peerDependencies:
       '@vitest/browser-playwright': ^5.0.0
       vitest: ^5.0.0
@@ -3882,7 +3882,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@repobuddy/vitest@3.0.2(@vitest/browser-playwright@5.1.2)(typescript@7.1.2)(vitest@5.1.2)':
+  '@repobuddy/vitest@3.1.0(@vitest/browser-playwright@5.1.2)(typescript@7.1.2)(vitest@5.1.2)':
     dependencies:
       '@repobuddy/test': 1.1.3(typescript@7.1.2)
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
