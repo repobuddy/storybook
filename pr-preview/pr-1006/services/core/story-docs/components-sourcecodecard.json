@@ -1,0 +1,176 @@
+{
+  "components": {
+    "components-sourcecodecard": {
+      "id": "components-sourcecodecard",
+      "name": "SourceCodeCard",
+      "path": "./src/components/source_code_card.stories.tsx",
+      "import": "import { SourceCodeCard } from '#repobuddy/storybook/preview';\nimport dedent from 'dedent';",
+      "stories": {
+        "components-sourcecodecard--basic": {
+          "id": "components-sourcecodecard--basic",
+          "name": "Basic",
+          "snippet": "const Basic = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    data-testid=\"card\"\n  />\n);",
+          "template": [
+            "const Basic = () => (\n  <SourceCodeCard",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "data-testid",
+              "text": "\n    data-testid=\"card\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "data-testid"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-sourcecodecard--with-title": {
+          "id": "components-sourcecodecard--with-title",
+          "name": "With Title",
+          "snippet": "const WithTitle = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    title=\"hello.ts\"\n  />\n);",
+          "template": [
+            "const WithTitle = () => (\n  <SourceCodeCard",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"hello.ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "title"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-sourcecodecard--info-appearance": {
+          "id": "components-sourcecodecard--info-appearance",
+          "name": "Info Appearance",
+          "snippet": "const InfoAppearance = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    appearance=\"info\"\n    title=\"Info card with code\"\n  />\n);",
+          "template": [
+            "const InfoAppearance = () => (\n  <SourceCodeCard",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "appearance",
+              "text": "\n    appearance=\"info\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Info card with code\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "appearance",
+                "title"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "components-sourcecodecard--custom-class-name": {
+          "id": "components-sourcecodecard--custom-class-name",
+          "name": "Custom Class Name",
+          "snippet": "const CustomClassName = () => (\n  <SourceCodeCard\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}\n    language=\"ts\"\n    className=\"rbsb:border-dashed rbsb:border-2\"\n  />\n);",
+          "template": [
+            "const CustomClassName = () => (\n  <SourceCodeCard",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={dedent`\n\t\t\texport function hello(name: string) {\n\t\t\t\treturn \\`Hello \\${name}\\`\n\t\t\t}\n\t\t`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"ts\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"rbsb:border-dashed rbsb:border-2\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

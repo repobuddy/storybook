@@ -1,0 +1,266 @@
+{
+  "components": {
+    "components-storycard": {
+      "id": "components-storycard",
+      "path": "./src/components/story_card.stories.tsx",
+      "name": "StoryCard",
+      "description": "A card component that displays information with optional title and appearance styling.",
+      "jsDocTags": {
+        "param": [
+          "props - StoryCard component props"
+        ],
+        "returns": [
+          "A section element containing the card content"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "StoryCard",
+        "exportName": "StoryCard",
+        "filePath": "src/preview/index.ts",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional title displayed as a heading in the card.\nCan be any React node (string, JSX, etc.).",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"warn\" | \"info\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"info\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "appearance": {
+            "name": "appearance",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"warn\" | \"info\" | \"source\" | \"output\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"warn\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"source\""
+                },
+                {
+                  "value": "\"output\""
+                }
+              ]
+            },
+            "description": "Appearance of the card, affecting its background and border color.\n- `'error'`: Red\n- `'warn'`: Yellow\n- `'info'`: Blue (default when neither appearance nor status is set)\n- `'source'`: Transparent\n- `'output'`: Green",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string | ((state: Pick<StoryCardProps, \"appearance\" | \"status\"> & { defaultClassName: string; }) => string) | undefined"
+            },
+            "description": "Additional CSS classes or a function to compute classes.\n\nIf a string is provided, it will be merged with the default classes.\nIf a function is provided, it receives the card state and default className,\nand should return the final className string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content to display in the card body.\nCan be any React node (string, JSX, etc.).",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Test identifier for the card.",
+            "defaultValue": null,
+            "parent": {
+              "name": "StoryCardProps",
+              "fileName": "src/components/story_card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/story_card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "Optional title displayed as a heading in the card.\nCan be any React node (string, JSX, etc.).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"warn\" | \"info\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "warn",
+              "info"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"warn\" | \"info\""
+            }
+          }
+        },
+        "appearance": {
+          "name": "appearance",
+          "description": "Appearance of the card, affecting its background and border color.\n- `'error'`: Red\n- `'warn'`: Yellow\n- `'info'`: Blue (default when neither appearance nor status is set)\n- `'source'`: Transparent\n- `'output'`: Green",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"warn\" | \"info\" | \"source\" | \"output\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "warn",
+              "info",
+              "source",
+              "output"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"warn\" | \"info\" | \"source\" | \"output\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Additional CSS classes or a function to compute classes.\n\nIf a string is provided, it will be merged with the default classes.\nIf a function is provided, it receives the card state and default className,\nand should return the final className string.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | ((state: Pick<StoryCardProps, \"appearance\" | \"status\"> & { defaultClassName: string; }) => string) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ((state: Pick<StoryCardProps, \"appearance\" | \"status\"> & { defaultClassName: string; }) => string) | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Content to display in the card body.\nCan be any React node (string, JSX, etc.).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "Test identifier for the card.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

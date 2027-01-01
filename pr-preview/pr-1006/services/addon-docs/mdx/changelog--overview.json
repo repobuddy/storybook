@@ -1,0 +1,17 @@
+{
+  "components": {
+    "changelog--overview": {
+      "id": "changelog--overview",
+      "name": "changelog--overview",
+      "docs": {
+        "changelog--overview": {
+          "id": "changelog--overview",
+          "name": "Overview",
+          "path": "./src/changelog.mdx",
+          "title": "Changelog",
+          "content": "import { Meta, Markdown } from \"@storybook/addon-docs/blocks\";\nimport changelog from \"../CHANGELOG.md?raw\";\n\n<Meta title=\"Changelog\" />\n\n<Markdown>{changelog}</Markdown>\n"
+        }
+      }
+    }
+  }
+}

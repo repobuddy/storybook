@@ -1,0 +1,20 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-outdatedbadge": {
+      "id": "storybook-addon-tag-badges-outdatedbadge",
+      "name": "outdatedBadge",
+      "path": "./src/storybook-addon-tag-badges/outdated_badge.stories.tsx",
+      "stories": {
+        "storybook-addon-tag-badges-outdatedbadge--outdated-badge": {
+          "id": "storybook-addon-tag-badges-outdatedbadge--outdated-badge",
+          "name": "Outdated Badge",
+          "snippet": "const OutdatedBadge = () => <></>;",
+          "template": [
+            "const OutdatedBadge = () => <></>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

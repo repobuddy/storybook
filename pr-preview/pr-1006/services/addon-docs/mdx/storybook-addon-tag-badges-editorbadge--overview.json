@@ -1,0 +1,18 @@
+{
+  "components": {
+    "storybook-addon-tag-badges-editorbadge--overview": {
+      "id": "storybook-addon-tag-badges-editorbadge--overview",
+      "name": "storybook-addon-tag-badges-editorbadge--overview",
+      "docs": {
+        "storybook-addon-tag-badges-editorbadge--overview": {
+          "id": "storybook-addon-tag-badges-editorbadge--overview",
+          "name": "Overview",
+          "path": "./src/storybook-addon-tag-badges/editor_badge.mdx",
+          "title": "storybook-addon-tag-badges/editorBadge",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks'\n\n<Meta title=\"storybook-addon-tag-badges/editorBadge\" />\n\n# Editor badge\n\nUse the **editor** badge for stories with a live editor. The badge displays ✏️ with an \"Editor\" tooltip.\n\n## Usage\n\nAdd the `editor` tag to your story.\n\n```tsx\nexport const YourStory = {\n\ttags: ['editor'],\n\trender: () => <YourComponent />\n}\n```\n",
+          "summary": "# Editor badge Use the **editor** badge for stories with a live editor. The badge displays..."
+        }
+      }
+    }
+  }
+}
